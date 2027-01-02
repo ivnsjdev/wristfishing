@@ -2,7 +2,7 @@
 
 **Effective date:** 31 December 2026
 
-**Last updated:** 31 December 2026
+**Last updated:** 3 January 2027
 
 ## The short version
 
@@ -28,10 +28,10 @@ watch. We never receive any of it.
 
 | What WristFishing stores | Primary storage | Sent automatically to us? |
 | --- | --- | --- |
-| Your aquarium — for each kind of fish caught: how many, the biggest size, and the date and time of the first catch | On your watch | No |
-| Your totals — number of catches, number of fishing sessions, and your best Timed score | On your watch | No |
-| Your settings — Sound, Haptics, Controls, Sensitivity, Twist to reel, and whether you have seen the tutorial | On your watch | No |
-| Calibration — one number: how much your wrist moved while you held it still | On your watch | No |
+| Your aquarium, kept separately for Relaxed, Timed and Catch Bar — for each kind of fish caught: how many, the biggest size, and the date and time of the first catch | On your watch | No |
+| Your totals — number of catches in each of those modes, number of fishing sessions, and your best Timed score | On your watch | No |
+| Your tackle — unspent points and your rod and bait levels | On your watch | No |
+| Your settings — Language, Sound, Haptics, Controls, Sensitivity, Twist to reel, the mode you last chose, and whether you have seen the tutorial | On your watch | No |
 
 That is the complete list. If the app ever finds its saved progress unreadable, it keeps
 that file aside on your watch rather than writing over it. There is no profile about you,
@@ -44,13 +44,12 @@ With **Controls** set to **Wrist + Crown**, WristFishing reads your watch's moti
 (rotation, tilt and movement) for these things only:
 
 - noticing a flick when you are ready to cast
-- noticing a wrist lift when a fish bites
+- noticing a wrist lift when a fish bites or jumps
 - measuring your wrist's twist while you reel, if **Twist to reel** is on
-- calibrating, while you hold your wrist still
 
 The readings are used on the spot and discarded. They are not recorded, not saved and not
-transmitted. The one thing kept is the calibration number in the table above. The sensors
-are stopped when the game is paused and when no gesture is being waited for.
+transmitted. The sensors are stopped when the game is paused and when no gesture is being
+waited for.
 
 With **Controls** set to **Crown + touch**, the game does not read the motion sensors.
 
@@ -94,8 +93,10 @@ and the App Store purchase by the
 
 ## Random catches are not gambling
 
-Which fish bites, and its size, are picked at random on your watch. No money, currency or
-item is ever wagered, nothing can be bought, and nothing has any cash value.
+Which fish bites, its size and how it fights are picked at random on your watch. Nothing
+is ever wagered. The points you spend in the **Tackle shop** are earned only by catching
+fish: they cannot be bought, exchanged or cashed out, and nothing in the game has any cash
+value.
 
 ## Support communications
 
@@ -145,7 +146,7 @@ WristFishing's App Store privacy label reflects this: **Data Not Collected**.
 WristFishing keeps your data until you delete it.
 
 - **Your aquarium and records:** use **Settings → Reset progress**, then **Erase**. This
-  erases fish, totals and best score. Your settings stay.
+  erases fish, totals, best score, points and tackle levels. Your settings stay.
 - **Everything:** delete the app from your watch. This removes the app's data, including
   your settings and any file kept aside as unreadable.
 
