@@ -1,11 +1,11 @@
 # Sokongan WristFishing
 
-**Kemas kini terakhir:** 31 Disember 2026
+**Kemas kini terakhir:** 3 Januari 2027
 
-WristFishing ialah permainan memancing untuk Apple Watch: lontar, tunggu sambaran, sangkut
-ikan itu dan gulung talinya. Ia berjalan pada jam sahaja dan berfungsi di luar talian.
-Tangkapan anda kekal pada jam anda — tiada akaun, tiada pelayan, tiada pengiklanan, tiada
-analitik dan tiada penjejakan.
+WristFishing ialah permainan memancing untuk Apple Watch: lontar, tunggu ikan memakan
+umpan, sentap ikan dan lawan sehingga ia naik. Ia berjalan pada jam sahaja dan berfungsi
+di luar talian. Tangkapan anda kekal pada jam anda — tiada akaun, tiada pelayan, tiada
+pengiklanan, tiada analitik dan tiada penjejakan.
 
 <a id="contact"></a>
 ## Hubungi
@@ -14,166 +14,209 @@ Cara terpantas untuk menghubungi kami ialah melalui e-mel:
 
 **ivnsjdev@gmail.com**
 
-Kami berusaha untuk membalas dalam masa 2–3 hari bekerja. Untuk membantu kami membantu
-anda dengan lebih cepat, sila sertakan:
+Kami berusaha membalas dalam 2–3 hari bekerja. Untuk membantu kami membantu anda dengan
+lebih cepat, sila sertakan:
 
-- model Apple Watch dan versi watchOS anda (**Settings → General → About** pada jam)
-- versi WristFishing, yang dipaparkan di bahagian bawah **Settings** dalam aplikasi
-- tetapan **Controls** anda, mod dan kolam tempat anda berada
+- model Apple Watch anda dan versi watchOS (**Tetapan → Umum → Perihal** pada jam)
+- versi WristFishing, ditunjukkan di bahagian bawah **Tetapan** dalam aplikasi
+- tetapan **Kawalan** anda, **Bahasa** anda, mod dan kolam tempat anda berada
 - apa yang anda jangkakan akan berlaku, dan apa yang berlaku sebaliknya
 
 ## Soalan lazim
 
 ### Apa yang disertakan?
 
-- Dua belas ikan, empat dalam setiap satu daripada tiga kolam: **Lily Pond**,
-  **Moss Lake** dan **Moon Lagoon**
-- Ikan **Common**, **Rare** dan **Legendary**
-- Mod **Relaxed**, **Timed 90s** dan **Practice**
-- Sebuah **Aquarium** yang menunjukkan apa yang telah anda tangkap dan ikan terbesar anda
+- 21 ekor ikan, tujuh di setiap satu daripada tiga kolam: **Kolam Teratai**,
+  **Tasik Berlumut** dan **Lagun Bulan**
+- Ikan **Biasa**, **Jarang** dan **Lagenda**
+- Mod **Santai**, **Masa 90 saat**, **Latihan** dan **Bar tangkapan**
+- **Akuarium** yang menunjukkan apa yang telah anda tangkap dan ikan terbesar anda
+- **Kedai pancing** tempat mata daripada tangkapan anda membeli joran dan umpan yang
+  lebih baik
 
-### Peranti apakah yang diperlukan?
+### Peranti apa yang diperlukan?
 
 Apple Watch yang menjalankan **watchOS 10 atau lebih baharu**. Tiada aplikasi iPhone
 diperlukan, dan anda boleh memancing tanpa telefon atau sambungan internet.
 
 ### Berapakah harganya, dan adakah saya akan dicaj lagi?
 
-Ia ialah muat turun berbayar, pada harga yang dipaparkan di App Store untuk negara anda.
-Anda membayar sekali sahaja. Tiada pembelian dalam aplikasi, tiada langganan dan tiada
+Ia ialah muat turun berbayar, pada harga yang ditunjukkan di App Store untuk negara
+anda. Anda membayar sekali. Tiada pembelian dalam aplikasi, tiada langganan dan tiada
 pengiklanan. Anda boleh memuat turunnya semula tanpa caj dengan Akaun Apple yang sama.
 
-### Bagaimanakah cara mendapatkan bayaran balik?
+### Bagaimanakah saya mendapatkan bayaran balik?
 
-Apple mengendalikan semua pengebilan App Store, jadi kami sendiri tidak boleh mengeluarkan
-bayaran balik. Untuk mempersoalkan caj atau meminta bayaran balik, gunakan
+Apple mengendalikan semua pengebilan App Store, jadi kami tidak boleh mengeluarkan
+bayaran balik sendiri. Untuk mempersoalkan caj atau meminta bayaran balik, gunakan
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 ## Memancing
 
-### Bagaimanakah cara menangkap ikan?
+### Bagaimanakah saya menangkap ikan?
 
-1. **Lontar:** ketik **Cast** atau air, atau jentikkan pergelangan tangan anda sedikit.
-2. **Tunggu** sambaran. Anda akan merasai ketikan jika **Haptics** dihidupkan.
-3. **Sangkut:** ketik **Hook** atau air, atau angkat pergelangan tangan anda. Melakukannya
-   terlalu awal akan menakutkan ikan itu, dan menunggu terlalu lama membolehkannya
-   terlepas.
-4. **Gulung:** pusingkan Digital Crown, atau ketik **Reel**.
+1. **Lontar:** ketik **Lontar** atau air, atau buat jentikan kecil dengan pergelangan
+   tangan.
+2. **Tunggu** ikan memakan umpan. Anda akan merasai ketikan jika **Haptik** dihidupkan.
+3. **Sentap:** ketik **Sentap** atau air, atau angkat pergelangan tangan anda.
+   Melakukannya terlalu awal akan menakutkan ikan, dan menunggu terlalu lama
+   membiarkannya terlepas.
+4. **Gelung:** penuhkan gelang di sekeliling skrin. Pusingkan Digital Crown, tahan
+   skrin, buat bulatan dengan jari padanya, atau ketik **Gelung**.
 
-Pada jam yang menyokong Double Tap dengan watchOS 11 atau lebih baharu, gerak isyarat itu
-menekan butang utama.
+Pada jam yang menyokong Double Tap dengan watchOS 11 atau lebih baharu, ia menekan
+butang utama.
 
-### Apakah maksud dua bar itu?
+### Ikan melawan. Apa yang perlu saya lakukan?
 
-Bar dengan ikan menunjukkan sejauh mana anda telah menggulung. Bar dengan kilat ialah
-tegangan tali. Apabila ia bertukar merah, kendurkan sedikit: pada tegangan yang sangat
-tinggi, menggulung tidak menghasilkan apa-apa kemajuan, dan dalam **Timed 90s** tali boleh
-putus. Tali juga meluncur kembali perlahan-lahan semasa anda berehat.
+| Pada skrin | Apa yang perlu dilakukan |
+| --- | --- |
+| **Tahan atau pusing Crown** | Gelung dengan sekata |
+| **Gulung kuat!** | Gulung lebih laju sehingga bar penuh dan bertukar hijau |
+| **Berhenti! Biar lari** | Berhenti menggelung |
+| **Melompat! Ketik!** | Ketik, atau angkat pergelangan tangan anda |
+| **Terlalu laju!** | Perlahankan sebelum tali putus |
 
-### Bagaimanakah mod-mod itu berbeza?
+Ikan biasa menarik. Ikan jarang juga melarikan diri. Ikan lagenda juga melompat, dan
+boleh terus beralih daripada satu gerakan kepada gerakan seterusnya.
 
-- **Relaxed** memberi anda kira-kira 2 saat untuk menyangkut sambaran, dan tali tidak
-  putus.
-- **Timed 90s** ialah pusingan 90 saat untuk mengutip mata, dengan sambaran yang lebih
-  cepat, tempoh menyangkut yang lebih singkat dan tali yang boleh putus. Skor terbaik anda
-  disimpan.
-- **Practice** memberi anda 4 saat untuk menyangkut. Tiada apa yang anda tangkap disimpan.
+### Mengapakah tali saya putus?
 
-### Bagaimanakah cara membuka kolam yang lain?
+Menggelung semasa ikan melarikan diri, atau menggulung terlalu laju semasa ia keletihan,
+menegangkan tali. Bar merah menunjukkan ketegangan, dan apabila bar itu penuh, tali
+putus. Dalam **Latihan**, tali tidak pernah putus. Joran yang lebih baik memperlahankan
+ketegangan.
 
-**Moss Lake** dibuka selepas 5 tangkapan tersimpan dan **Moon Lagoon** selepas 12.
-Tangkapan Practice tidak dikira.
+### Bagaimanakah Bar tangkapan berfungsi?
 
-### Bagaimanakah ikan dipilih? Adakah lontaran yang lebih kuat membantu?
+Pilih **Bar tangkapan** di bawah **Mod** pada skrin **Kolam**. Tahan skrin untuk
+menaikkan bar dan lepaskan untuk menurunkannya, atau pusingkan Digital Crown. Kekalkan
+bar pada ikan sehingga meter sisi penuh; jika meter kosong, ikan terlepas. Ikan yang
+lebih jarang berenang lebih laju dan memberi anda bar yang lebih kecil.
 
-Ikan dipilih secara rawak apabila ia menyambar umpan. Jentikan yang lebih kuat
-meningkatkan sedikit peluang:
+### Apakah perbezaan antara mod?
 
-| Lontaran | Common | Rare | Legendary |
+| Mod | Masa untuk menyentap ikan | Nota |
+| --- | --- | --- |
+| **Santai** | kira-kira 2 saat | Lompatan yang terlepas menyebabkan anda kehilangan sedikit tali |
+| **Masa 90 saat** | 1.5 saat | Pusingan 90 saat untuk mata, dengan ikan memakan umpan lebih cepat dan pertarungan lebih singkat. Lompatan yang terlepas menyebabkan ikan terlepas. Skor terbaik anda disimpan |
+| **Latihan** | 4 saat | Tiada apa yang anda tangkap disimpan |
+| **Bar tangkapan** | kira-kira 2 saat | Jenis pertarungan yang berbeza, diterangkan di atas |
+
+**Santai**, **Masa 90 saat** dan **Bar tangkapan** masing-masing menyimpan akuarium
+sendiri dan membuka kunci kolam sendiri. Mata dan kelengkapan memancing dikongsi antara
+mod tersebut.
+
+### Bagaimanakah saya membuka kunci kolam lain?
+
+**Tasik Berlumut** dibuka selepas 5 tangkapan dan **Lagun Bulan** selepas 12, dikira
+secara berasingan dalam **Santai**, **Masa 90 saat** dan **Bar tangkapan**. Tangkapan
+Latihan tidak dikira, tetapi Latihan membuka mana-mana kolam yang telah anda buka
+kuncinya dalam mod lain.
+
+### Apakah fungsi Kedai pancing?
+
+Setiap tangkapan memperoleh mata: ikan yang lebih jarang dan lebih besar memperoleh
+lebih banyak. Belanjakan mata itu pada tiga tahap **Joran** (pertarungan lebih singkat,
+kurang ketegangan tali, bar tangkapan lebih besar) dan **Umpan** (ikan jarang dan
+lagenda lebih kerap memakan umpan). Mata tidak boleh dibeli dengan wang.
+
+### Bagaimanakah ikan dipilih? Adakah melontar lebih kuat membantu?
+
+Ikan dipilih secara rawak apabila ia memakan umpan. Jentikan yang lebih kuat
+meningkatkan peluang sedikit. Tanpa sebarang naik taraf umpan:
+
+| Lontaran | Biasa | Jarang | Lagenda |
 | --- | --- | --- | --- |
 | Jentikan lembut | 84% | 14% | 2% |
 | Jentikan sederhana, atau ketikan | 76% | 20% | 4% |
 | Jentikan kuat | 68% | 25% | 7% |
 
-Saiznya rawak dalam julat ikan tersebut. Melihat ikan yang sama beberapa kali berturut-turut
-adalah perkara biasa bagi pilihan rawak. Tiada apa-apa boleh dibeli untuk mengubah peluang.
+Setiap tahap **Umpan** memindahkan 9 mata daripada Biasa kepada yang lain: 6 kepada
+Jarang dan 3 kepada Lagenda. Saiz ikan adalah rawak dalam julatnya.
 
 ## Kawalan
 
 ### Adakah saya perlu menggerakkan pergelangan tangan?
 
 Tidak. Crown dan sentuhan sentiasa berfungsi. Untuk mematikan gerakan, tetapkan
-**Settings → Controls** kepada **Crown + touch**.
+**Tetapan → Kawalan** kepada **Crown + sentuh**.
 
 ### Jentikan atau angkatan saya tidak dikesan
 
-- Pastikan **Settings → Controls** ialah **Wrist + Crown**.
-- Naikkan **Settings → Sensitivity** kepada **High**.
-- Ketik **Recalibrate** dan pegang pergelangan tangan anda dalam keadaan diam sehingga ia
-  memaparkan **All set**.
-- Buat jentikan yang pendek, kemudian berhenti. Berjalan atau pusingan perlahan tidak
+- Semak bahawa **Tetapan → Kawalan** ialah **Tangan + Crown**.
+- Naikkan **Tetapan → Kepekaan** kepada **Tinggi**.
+- Buat jentikan yang pendek kemudian berhenti. Berjalan atau pusingan perlahan tidak
   dibaca sebagai lontaran.
 
-### Ia melontar atau menyangkut secara tidak sengaja
+### Ia melontar atau menyentap secara tidak sengaja
 
-Tetapkan **Sensitivity** kepada **Low**, atau pilih **Crown + touch**.
+Tetapkan **Kepekaan** kepada **Rendah**, atau pilih **Crown + sentuh**.
 
-### Bolehkah saya menggulung dengan memulas pergelangan tangan?
+### Bolehkah saya menggelung dengan memusingkan pergelangan tangan?
 
-Ya. Hidupkan **Settings → Twist to reel**, yang muncul dengan **Wrist + Crown**.
+Ya. Hidupkan **Tetapan → Pusing untuk gelung**, yang muncul dengan **Tangan + Crown**.
 
-### Bagaimanakah cara menjeda?
+### Bagaimanakah saya menjeda?
 
-Ketik butang jeda di bahagian atas sebelah kiri. Permainan juga dijeda apabila aplikasi
-tidak lagi berada di hadapan. Skrin jeda mempunyai **Resume**, **Restart** dan **Quit**.
+Ketik butang jeda di bahagian kiri atas. Permainan juga dijeda apabila aplikasi tidak
+lagi berada di hadapan. Skrin jeda mempunyai **Sambung**, **Mula semula** dan
+**Keluar**.
 
 ## Tetapan, bunyi dan kebolehcapaian
 
 ### Saya tidak mendengar bunyi
 
-Pastikan **Sound** dihidupkan dalam aplikasi, dan jam anda tidak berada dalam Silent Mode.
+Semak bahawa **Bunyi** dihidupkan dalam aplikasi, dan jam anda tidak berada dalam Mod
+Senyap.
 
 ### Bolehkah saya mematikan getaran?
 
-Ya: **Settings → Haptics**.
+Ya: **Tetapan → Haptik**.
 
-### Adakah Reduce Motion disokong?
+### Adakah Kurangkan Gerakan disokong?
 
-Apabila Reduce Motion dihidupkan, pemandangan kolam kekal pegun di tempat ia biasanya
-bergerak hanyut, dan kad tangkapan muncul tanpa buih atau lompatan.
+Apabila Kurangkan Gerakan dihidupkan, pemandangan kolam kekal pegun di tempat yang
+sepatutnya ia hanyut, dan kad tangkapan muncul tanpa buih atau lompatan.
 
 ### Bahasa apakah yang disokong?
 
-Bahasa Inggeris.
+32: Inggeris, Cina (Ringkas dan Tradisional), Hindi, Sepanyol, Perancis, Arab, Benggali,
+Rusia, Portugis, Urdu, Jepun, Jerman, Ibrani, Belanda, Turki, Sweden, Denmark, Norway,
+Ukraine, Korea, Itali, Poland, Vietnam, Thai, Indonesia, Greek, Czech, Finland, Romania,
+Hungary dan Melayu.
+
+Aplikasi bermula dalam bahasa jam anda. Untuk menukarnya, gunakan **Tetapan → Bahasa**.
+Nama butang pada halaman ini ialah nama butang aplikasi dalam bahasa ini.
 
 ## Data anda
 
-### Adakah WristFishing bersifat peribadi?
+### Adakah WristFishing peribadi?
 
 Ya. Tangkapan dan tetapan anda kekal pada jam anda, dan bacaan gerakan tidak pernah
 disimpan atau dihantar. Lihat [Dasar Privasi](../../privacy/ms/).
 
-### Bagaimanakah cara bermula semula?
+### Bagaimanakah saya bermula semula?
 
-**Settings → Reset progress**, kemudian **Erase**. Ikan dan rekod anda dipadamkan; tetapan
-anda kekal.
+**Tetapan → Set semula kemajuan**, kemudian **Padam**. Ikan, rekod, mata dan kelengkapan
+memancing anda dipadamkan; tetapan anda kekal.
 
-### Saya memasang semula aplikasi dan ikan saya telah hilang
+### Saya memasang semula dan ikan saya hilang
 
-Kemajuan berada pada jam, tanpa akaun atau penyegerakan iCloud di belakangnya, jadi
-memadamkan aplikasi akan membuangnya. Sandaran peranti mungkin membawanya kembali apabila
-anda memulihkan keseluruhan jam.
+Kemajuan disimpan pada jam, tanpa akaun atau penyegerakan iCloud di belakangnya, jadi
+memadamkan aplikasi akan membuangnya. Sandaran peranti mungkin mengembalikannya apabila
+anda memulihkan seluruh jam.
 
 ## Pepijat dan permintaan ciri
 
-Sila hantar e-mel ke **ivnsjdev@gmail.com**. Laporan pepijat dengan butiran yang
-disenaraikan di bawah [Hubungi](#contact) di atas adalah yang paling berguna.
+Sila e-mel **ivnsjdev@gmail.com**. Laporan pepijat dengan butiran yang disenaraikan di
+bawah [Hubungi](#contact) di atas adalah paling berguna.
 
 ## Terma Penggunaan
 
 WristFishing dilesenkan di bawah
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Pembelian di App Store juga dikawal oleh
+Pembelian App Store turut dikawal oleh
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Dasar Privasi

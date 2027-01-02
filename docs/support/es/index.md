@@ -1,10 +1,11 @@
 # Soporte de WristFishing
 
-**Última actualización:** 31 de diciembre de 2026
+**Última actualización:** 3 de enero de 2027
 
-WristFishing es un juego de pesca para Apple Watch: lanza, espera a que piquen, engancha el
-pez y recoge el sedal. Funciona solo en el reloj y sin conexión. Tus capturas se quedan en
-tu reloj: no hay cuenta, ni servidor, ni publicidad, ni analíticas, ni rastreo.
+WristFishing es un juego de pesca para Apple Watch: lanza, espera a que piquen, clava el
+pez y pelea hasta sacarlo. Funciona solo en el reloj y sin conexión. Tus capturas se
+quedan en tu reloj: no hay cuenta, ni servidor, ni publicidad, ni analíticas, ni
+rastreo.
 
 <a id="contact"></a>
 ## Contacto
@@ -16,21 +17,23 @@ La forma más rápida de contactarnos es por correo electrónico:
 Intentamos responder en un plazo de 2–3 días laborables. Para que podamos ayudarte más
 rápido, incluye:
 
-- el modelo de tu Apple Watch y la versión de watchOS (**Ajustes → General → Información**
-  en el reloj)
-- la versión de WristFishing, que aparece al final de **Settings** en la app
-- tu ajuste de **Controls**, el modo y el estanque en el que estabas
+- el modelo de tu Apple Watch y la versión de watchOS (**Ajustes → General →
+  Información** en el reloj)
+- la versión de WristFishing, que aparece al final de **Ajustes** en la app
+- tu ajuste de **Controles**, tu **Idioma**, el modo y el estanque en el que estabas
 - qué esperabas que ocurriera y qué ocurrió en su lugar
 
 ## Preguntas frecuentes
 
 ### ¿Qué incluye?
 
-- Doce peces, cuatro en cada uno de los tres estanques: **Lily Pond**, **Moss Lake** y
-  **Moon Lagoon**
-- Peces **Common**, **Rare** y **Legendary**
-- Los modos **Relaxed**, **Timed 90s** y **Practice**
-- Un **Aquarium** que muestra lo que has capturado y tu pez más grande
+- 21 peces, siete en cada uno de los tres estanques: **Estanque de lirios**, **Lago
+  musgoso** y **Laguna lunar**
+- Peces **Común**, **Raro** y **Legendario**
+- Los modos **Relajado**, **Contrarreloj 90 s**, **Práctica** y **Barra de pesca**
+- Un **Acuario** que muestra lo que has capturado y tu pez más grande
+- Una **Tienda de pesca** donde los puntos de tus capturas sirven para comprar una caña
+  y un cebo mejores
 
 ### ¿Qué dispositivos necesita?
 
@@ -39,141 +42,181 @@ puedes pescar sin tu teléfono ni conexión a internet.
 
 ### ¿Cuánto cuesta? ¿Me volverán a cobrar?
 
-Es una descarga de pago, al precio que aparece en el App Store de tu país. Pagas una sola
-vez. No hay compras dentro de la app, ni suscripción, ni publicidad. Puedes volver a
-descargarla sin coste con la misma cuenta de Apple.
+Es una descarga de pago, al precio que aparece en el App Store de tu país. Pagas una
+sola vez. No hay compras dentro de la app, ni suscripción, ni publicidad. Puedes volver
+a descargarlo sin coste con la misma cuenta de Apple.
 
 ### ¿Cómo consigo un reembolso?
 
-Apple gestiona toda la facturación del App Store, así que nosotros no podemos hacer
-reembolsos. Para consultar un cargo o solicitar un reembolso, usa
+Apple gestiona toda la facturación del App Store, así que no podemos emitir reembolsos
+nosotros mismos. Para consultar un cargo o solicitar un reembolso, usa
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 ## Pesca
 
 ### ¿Cómo capturo un pez?
 
-1. **Lanzar:** toca **Cast** o el agua, o da un pequeño golpe de muñeca.
-2. **Espera** a que piquen. Notarás un toque si **Haptics** está activado.
-3. **Enganchar:** toca **Hook** o el agua, o levanta la muñeca. Hacerlo demasiado pronto
+1. **Lanzar:** toca **Lanzar** o el agua, o da un pequeño golpe de muñeca.
+2. **Espera** a que pique. Notarás un toque si **Vibración** está activada.
+3. **Clavar:** toca **Clavar** o el agua, o levanta la muñeca. Hacerlo demasiado pronto
    espanta al pez, y esperar demasiado deja que se escape.
-4. **Recoger:** gira la Digital Crown o toca **Reel**.
+4. **Recoger:** llena el anillo que rodea la pantalla. Gira la Digital Crown, mantén
+   pulsada la pantalla, traza círculos sobre ella con el dedo o toca **Recoger**.
 
-En los relojes compatibles con el doble toque con watchOS 11 o posterior, este gesto pulsa
+En los relojes compatibles con Doble toque con watchOS 11 o posterior, este gesto pulsa
 el botón principal.
 
-### ¿Qué significan las dos barras?
+### El pez se resiste. ¿Qué hago?
 
-La barra con el pez indica cuánto sedal has recogido. La barra con el rayo es la tensión
-del sedal. Cuando se ponga roja, afloja: con una tensión muy alta, recoger no sirve de nada,
-y en **Timed 90s** el sedal puede romperse. El sedal también retrocede lentamente mientras
-descansas.
+| En pantalla | Qué hacer |
+| --- | --- |
+| **Mantén o gira la corona** | Recoge de forma constante |
+| **¡Recoge fuerte!** | Recoge más rápido hasta que la barra se llene y se ponga verde |
+| **¡Para! Déjalo ir** | Deja de recoger |
+| **¡Ha saltado! ¡Toca!** | Toca, o levanta la muñeca |
+| **¡Muy rápido!** | Afloja antes de que se rompa el sedal |
+
+Los peces comunes tiran. Los peces raros además se lanzan a la carrera. Los peces
+legendarios además saltan, y pueden pasar de un movimiento directamente al siguiente.
+
+### ¿Por qué se ha roto el sedal?
+
+Recoger mientras el pez corre, o recoger demasiado rápido mientras se cansa, fuerza el
+sedal. Una barra roja muestra la tensión, y cuando se llena el sedal se rompe. En
+**Práctica** el sedal nunca se rompe. Una caña mejor hace que la tensión suba más
+despacio.
+
+### ¿Cómo funciona Barra de pesca?
+
+Elige **Barra de pesca** en **Modo**, en la pantalla **Estanques**. Mantén pulsada la
+pantalla para subir la barra y suéltala para bajarla, o gira la Digital Crown. Mantén la
+barra sobre el pez hasta que el medidor lateral se llene; si el medidor se vacía, el pez
+se escapa. Los peces más raros nadan más rápido y te dejan una barra más pequeña.
 
 ### ¿En qué se diferencian los modos?
 
-- **Relaxed** te da unos 2 segundos para enganchar cuando pican, y el sedal no se rompe.
-- **Timed 90s** es una ronda de 90 segundos para conseguir puntos, con picadas más rápidas,
-  menos tiempo para enganchar y un sedal que puede romperse. Se conserva tu mejor
-  puntuación.
-- **Practice** te da 4 segundos para enganchar. No se guarda nada de lo que captures.
+| Modo | Tiempo para clavar tras la picada | Notas |
+| --- | --- | --- |
+| **Relajado** | unos 2 segundos | Un salto fallado te cuesta algo de sedal |
+| **Contrarreloj 90 s** | 1,5 segundos | Una ronda de 90 segundos por puntos, con picadas más rápidas y peleas más cortas. Un salto fallado pierde el pez. Se guarda tu mejor puntuación |
+| **Práctica** | 4 segundos | Nada de lo que captures se guarda |
+| **Barra de pesca** | unos 2 segundos | Un tipo de pelea distinto, descrito arriba |
+
+**Relajado**, **Contrarreloj 90 s** y **Barra de pesca** tienen cada uno su propio
+acuario y desbloquean sus propios estanques. Los puntos y el equipo se comparten entre
+ellos.
 
 ### ¿Cómo desbloqueo los otros estanques?
 
-**Moss Lake** se abre tras 5 capturas guardadas y **Moon Lagoon** tras 12. Las capturas en
-Practice no cuentan.
+**Lago musgoso** se abre tras 5 capturas y **Laguna lunar** tras 12, contadas por
+separado en **Relajado**, **Contrarreloj 90 s** y **Barra de pesca**. Las capturas en
+Práctica no cuentan, pero Práctica abre cualquier estanque que ya hayas desbloqueado en
+otro modo.
+
+### ¿Para qué sirve la Tienda de pesca?
+
+Cada captura da puntos: los peces más raros y más grandes dan más. Gástalos en tres
+niveles de **Caña** (peleas más cortas, menos tensión en el sedal, una barra de pesca
+más grande) y tres de **Cebo** (los peces raros y legendarios pican más a menudo). Los
+puntos no se pueden comprar con dinero.
 
 ### ¿Cómo se eligen los peces? ¿Ayuda lanzar más fuerte?
 
 El pez se elige al azar cuando pica. Un golpe de muñeca más fuerte mejora un poco las
-probabilidades:
+probabilidades. Sin ninguna mejora de cebo:
 
-| Lanzamiento | Common | Rare | Legendary |
+| Lanzamiento | Común | Raro | Legendario |
 | --- | --- | --- | --- |
-| Golpe de muñeca suave | 84% | 14% | 2% |
-| Golpe de muñeca medio, o un toque | 76% | 20% | 4% |
-| Golpe de muñeca fuerte | 68% | 25% | 7% |
+| Golpe suave | 84% | 14% | 2% |
+| Golpe medio, o un toque | 76% | 20% | 4% |
+| Golpe fuerte | 68% | 25% | 7% |
 
-Su tamaño es aleatorio dentro del rango de ese pez. Ver el mismo pez varias veces seguidas
-es normal en las elecciones al azar. No se puede comprar nada para cambiar las
-probabilidades.
+Cada nivel de **Cebo** traslada 9 puntos de Común a los demás: 6 a Raro y 3 a
+Legendario. El tamaño del pez es aleatorio dentro de su rango.
 
 ## Controles
 
 ### ¿Tengo que mover la muñeca?
 
-No. La Crown y la pantalla táctil funcionan siempre. Para desactivar el movimiento, ajusta
-**Settings → Controls** en **Crown + touch**.
+No. La corona y el toque siempre funcionan. Para desactivar el movimiento, pon **Ajustes
+→ Controles** en **Corona + toque**.
 
-### No se detecta mi golpe de muñeca o que levanto la muñeca
+### No detecta mi golpe de muñeca o cuando la levanto
 
-- Comprueba que **Settings → Controls** esté en **Wrist + Crown**.
-- Sube **Settings → Sensitivity** a **High**.
-- Toca **Recalibrate** y mantén la muñeca quieta hasta que aparezca **All set**.
-- Haz un golpe de muñeca corto y después detente. Caminar o un giro lento no se interpretan
-  como un lanzamiento.
+- Comprueba que **Ajustes → Controles** esté en **Muñeca + corona**.
+- Sube **Ajustes → Sensibilidad** a **Alta**.
+- Haz un golpe corto y después detente. Caminar o un giro lento no se interpretan como
+  un lanzamiento.
 
-### Lanza o engancha sin querer
+### Lanza o clava sin querer
 
-Ajusta **Sensitivity** en **Low** o elige **Crown + touch**.
+Pon **Sensibilidad** en **Baja**, o elige **Corona + toque**.
 
-### ¿Puedo recoger sedal girando la muñeca?
+### ¿Puedo recoger girando la muñeca?
 
-Sí. Activa **Settings → Twist to reel**, que aparece con **Wrist + Crown**.
+Sí. Activa **Ajustes → Girar para recoger**, que aparece con **Muñeca + corona**.
 
 ### ¿Cómo pongo el juego en pausa?
 
-Toca el botón de pausa arriba a la izquierda. El juego también se pausa cuando la app deja
-de estar en primer plano. La pantalla de pausa tiene **Resume**, **Restart** y **Quit**.
+Toca el botón de pausa arriba a la izquierda. El juego también se pausa cuando la app
+deja de estar en primer plano. La pantalla de pausa tiene **Seguir**, **Reiniciar** y
+**Salir**.
 
 ## Ajustes, sonido y accesibilidad
 
-### No oigo ningún sonido
+### No oigo nada
 
-Comprueba que **Sound** esté activado en la app y que tu reloj no esté en modo Silencio.
+Comprueba que **Sonido** esté activado en la app y que tu reloj no esté en modo
+Silencio.
 
 ### ¿Puedo desactivar la vibración?
 
-Sí: **Settings → Haptics**.
+Sí: **Ajustes → Vibración**.
 
 ### ¿Es compatible con Reducir movimiento?
 
-Con Reducir movimiento activado, la escena del estanque permanece quieta donde de otro modo
-se desplazaría, y la tarjeta de captura aparece sin burbujas ni saltos.
+Con Reducir movimiento activado, la escena del estanque permanece quieta donde de otro
+modo se desplazaría, y la tarjeta de captura aparece sin burbujas ni saltos.
 
 ### ¿Qué idiomas admite?
 
-Inglés.
+32: inglés, chino (simplificado y tradicional), hindi, español, francés, árabe, bengalí,
+ruso, portugués, urdu, japonés, alemán, hebreo, neerlandés, turco, sueco, danés,
+noruego, ucraniano, coreano, italiano, polaco, vietnamita, tailandés, indonesio, griego,
+checo, finés, rumano, húngaro y malayo.
+
+La app se inicia en el idioma de tu reloj. Para cambiarlo, usa **Ajustes → Idioma**. Los
+nombres de los botones de esta página son los de la app en este idioma.
 
 ## Tus datos
 
-### ¿WristFishing es privada?
+### ¿WristFishing es privado?
 
 Sí. Tus capturas y ajustes se quedan en tu reloj, y las lecturas de movimiento nunca se
-guardan ni se envían. Consulta la
-[Política de privacidad](../../privacy/es/).
+guardan ni se envían. Consulta la [Política de privacidad](../../privacy/es/).
 
-### ¿Cómo empiezo de cero?
+### ¿Cómo empiezo de nuevo?
 
-**Settings → Reset progress** y después **Erase**. Tus peces y récords se borran; tus
-ajustes se conservan.
+**Ajustes → Borrar progreso** y después **Borrar**. Se borran tus peces, récords, puntos
+y equipo; tus ajustes se mantienen.
 
 ### He reinstalado la app y mis peces han desaparecido
 
-El progreso está en el reloj, sin cuenta ni sincronización con iCloud detrás, así que al
-eliminar la app se borra. Una copia de seguridad del dispositivo puede recuperarlo cuando
-restauras un reloj completo.
+El progreso vive en el reloj, sin cuenta ni sincronización con iCloud que lo respalde,
+así que al eliminar la app se borra. Una copia de seguridad del dispositivo puede
+recuperarlo cuando restauras un reloj entero.
 
 ## Errores y sugerencias de funciones
 
-Escribe a **ivnsjdev@gmail.com**. Los informes de errores con los datos indicados en la
-sección [Contacto](#contact) más arriba son los más útiles.
+Escríbenos a **ivnsjdev@gmail.com**. Los informes de errores con los datos que se
+indican en [Contacto](#contact), arriba, son los más útiles.
 
-## Condiciones de uso
+## Términos de uso
 
-WristFishing se ofrece bajo licencia conforme al
-[Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-La compra en el App Store se rige además por los
-[Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
+WristFishing se ofrece con licencia según el [Apple Standard End User License
+Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). La compra
+en el App Store se rige además por los [Apple Media Services Terms and
+Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Política de privacidad
 

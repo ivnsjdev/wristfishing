@@ -2,138 +2,138 @@
 
 **Ingangsdatum:** 31 december 2026
 
-**Laatst bijgewerkt:** 31 december 2026
+**Laatst bijgewerkt:** 3 januari 2027
 
-## In het kort
+## Kort samengevat
 
 WristFishing verzamelt of verzendt je gegevens niet. Het is een game voor Apple Watch
-zonder eigen netwerkcode: geen server, geen account, geen analyse, geen advertenties,
-geen tracking en geen SDK van derden. Je vangsten en instellingen worden op je watch
-bewaard en blijven daar. De app kan de bewegingssensoren van je watch uitlezen, zodat
-een polsbeweging de lijn uitwerpt; dat uitlezen gebeurt op de watch en wordt nooit
-ergens naartoe verzonden. De app is een betaalde download die door Apple wordt verkocht,
-zonder iets dat je erin kunt kopen. De webpagina’s waarnaar de app linkt, zijn dit
-privacybeleid en de ondersteuningspagina, en ze worden alleen geopend als je erop tikt.
+zonder eigen netwerkcode: geen server, geen account, geen analytics, geen advertenties,
+geen tracking en geen SDK van derden. Je vangsten en instellingen worden op je horloge
+bewaard en blijven daar. De app kan de bewegingssensoren van je horloge uitlezen, zodat
+een polsbeweging de lijn uitwerpt; dat uitlezen gebeurt op het horloge en wordt nooit
+ergens naartoe gestuurd. De app is een betaalde download die door Apple wordt verkocht,
+zonder iets om in de app te kopen. De webpagina's waarnaar hij verwijst, zijn dit
+privacybeleid en de supportpagina, en die openen alleen als je erop tikt.
 
 ## Wie we zijn
 
-WristFishing (‘de app’) is ontwikkeld door **IVAN CAYABYAB** (‘we’, ‘ons’).
+WristFishing ("de app") is ontwikkeld door **IVAN CAYABYAB** ("wij", "ons").
 
-Voor vragen over dit beleid of je privacy kun je contact met ons opnemen via
+Neem voor vragen over dit beleid of je privacy contact met ons op via
 **ivnsjdev@gmail.com**.
 
 ## Wat WristFishing bewaart, en waar
 
 Om je voortgang te bewaren, slaat WristFishing het volgende op in de eigen opslag van de
-app op je watch. Wij ontvangen er nooit iets van.
+app op je horloge. Wij ontvangen daar nooit iets van.
 
 | Wat WristFishing bewaart | Primaire opslag | Automatisch naar ons verzonden? |
 | --- | --- | --- |
-| Je aquarium — voor elke gevangen vissoort: hoeveel, het grootste formaat en de datum en tijd van de eerste vangst | Op je watch | Nee |
-| Je totalen — aantal vangsten, aantal vissessies en je beste Timed-score | Op je watch | Nee |
-| Je instellingen — Sound, Haptics, Controls, Sensitivity, Twist to reel en of je de uitleg hebt gezien | Op je watch | Nee |
-| Kalibratie — één getal: hoeveel je pols bewoog terwijl je die stil hield | Op je watch | Nee |
+| Je aquarium, apart bijgehouden voor Ontspannen, Tijd en Vangbalk — per gevangen vissoort: hoeveel, de grootste maat, en de datum en tijd van de eerste vangst | Op je horloge | Nee |
+| Je totalen — het aantal vangsten in elk van die modi, het aantal vissessies en je beste score op Tijd | Op je horloge | Nee |
+| Je visgerei — niet-uitgegeven punten en de niveaus van je hengel en aas | Op je horloge | Nee |
+| Je instellingen — Taal, Geluid, Haptiek, Bediening, Gevoeligheid, Draaien om te halen, de laatst gekozen modus en of je de uitleg hebt gezien | Op je horloge | Nee |
 
 Dat is de volledige lijst. Als de app ooit merkt dat de bewaarde voortgang onleesbaar
-is, zet hij dat bestand apart op je watch in plaats van het te overschrijven. Er is geen
-profiel over jou, geen identificatiecode en geen gebruikslogboek. We verzamelen,
+is, zet hij dat bestand apart op je horloge in plaats van eroverheen te schrijven. Er is
+geen profiel over jou, geen identificatiecode en geen gebruikslogboek. We verzamelen,
 verkopen, verhuren of delen niets hiervan. Reservekopieën van het apparaat worden
 beheerd door het besturingssysteem en niet door WristFishing gestart.
 
 ## Bewegingssensoren
 
-Als **Controls** op **Wrist + Crown** staat, leest WristFishing de bewegingssensoren van
-je watch (rotatie, kanteling en beweging) uitsluitend voor het volgende:
+Als **Bediening** op **Pols + kroon** staat, leest WristFishing de bewegingssensoren van
+je horloge uit (rotatie, kanteling en beweging), uitsluitend hiervoor:
 
 - een polsbeweging opmerken wanneer je klaar bent om uit te werpen
-- opmerken dat je je pols optilt wanneer een vis bijt
-- de draaiing van je pols meten terwijl je inhaalt, als **Twist to reel** aanstaat
-- kalibreren, terwijl je je pols stil houdt
+- een opgetilde pols opmerken wanneer een vis bijt of springt
+- het draaien van je pols meten terwijl je binnenhaalt, als **Draaien om te halen**
+  aanstaat
 
-De metingen worden ter plekke gebruikt en weggegooid. Ze worden niet geregistreerd, niet
-bewaard en niet verzonden. Het enige dat wordt bewaard, is het kalibratiegetal in de
-tabel hierboven. De sensoren worden gestopt wanneer de game is gepauzeerd en wanneer er
-op geen enkel gebaar wordt gewacht.
+De meetwaarden worden ter plekke gebruikt en weggegooid. Ze worden niet geregistreerd,
+niet bewaard en niet verzonden. De sensoren worden gestopt wanneer het spel gepauzeerd
+is en wanneer er niet op een gebaar wordt gewacht.
 
-Als **Controls** op **Crown + touch** staat, leest de game de bewegingssensoren niet
+Als **Bediening** op **Kroon + tikken** staat, leest het spel de bewegingssensoren niet
 uit.
 
-WristFishing leest geen gezondheids-, fitness- of trainingsgegevens en telt je stappen
-niet en volgt je activiteit niet.
+WristFishing leest geen gezondheids-, fitness- of trainingsgegevens, telt geen stappen
+en houdt je activiteit niet bij.
 
 ## Oefenmodus
 
-Vissen die je in **Practice** vangt, worden niet bewaard. Ze verschijnen niet in je
+Vissen die je in **Oefenen** vangt, worden niet bewaard. Ze verschijnen niet in je
 aquarium en tellen niet mee voor je totalen.
 
-## Geen account, geen login, geen cloud
+## Geen account, geen aanmelding, geen cloud
 
 WristFishing heeft geen gebruikersaccounts en er is niets om je voor te registreren. De
 app vraagt niet om een e-mailadres, telefoonnummer, geboortedatum of andere
-accountidentiteit. Hij gebruikt geen iCloud, CloudKit of een andere eigen
-synchronisatiedienst, dus je aquarium reist niet mee tussen apparaten. Het is een
-zelfstandige watch-app zonder bijbehorende iPhone-app. De reservekopie van je apparaat
-die het besturingssysteem maakt, kan de gegevens van WristFishing bevatten als je ervoor
-hebt gekozen een reservekopie van het apparaat te maken.
+accountidentiteit. Hij gebruikt geen iCloud, CloudKit of andere eigen
+synchronisatiedienst, dus je aquarium gaat niet mee van het ene apparaat naar het
+andere. Het is een zelfstandige horloge-app zonder bijbehorende iPhone-app. De
+reservekopie van je apparaat door het besturingssysteem kan de gegevens van WristFishing
+bevatten als je ervoor hebt gekozen een reservekopie van het apparaat te maken.
 
 ## Toestemmingen
 
-WristFishing toont **geen toestemmingsverzoeken**. De app heeft geen toegang tot je
-camera, fotobibliotheek, microfoon, locatie, contacten, agenda, gezondheids- of
+WristFishing toont **geen toestemmingsvragen**. De app heeft geen toegang tot je camera,
+fotobibliotheek, microfoon, locatie, contacten, agenda, gezondheids- of
 trainingsgegevens, meldingen of Siri. De hierboven beschreven bewegingsmetingen zijn de
 enige sensorgegevens die hij gebruikt.
 
 ## Aankopen
 
-WristFishing is een **betaalde download**: je betaalt de prijs die in de App Store wordt
-getoond, één keer, voordat de app wordt geïnstalleerd. Er zijn geen in-app aankopen,
+WristFishing is een **betaalde download**: je betaalt de prijs die in de App Store
+staat, één keer, voordat de app wordt geïnstalleerd. Er zijn geen aankopen in de app,
 geen abonnement, geen proefperiode, geen advertenties en niets dat wordt verlengd of
 later in rekening wordt gebracht.
 
 De aankoop wordt volledig door Apple via de App Store verwerkt. De app zelf bevat geen
-aankoopcode. We ontvangen nooit de inloggegevens van je Apple Account, je
-betaalgegevens, kaartnummer of factuuradres, en we beheren geen aankoopserver. De
-verwerking door Apple valt onder de kennisgeving [App Store &
-Privacy](https://www.apple.com/legal/privacy/data/en/appstore/). Op het gebruik van de
-app is Apple’s [Standard End User License
-Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) van
-toepassing, en op de aankoop in de App Store de [Apple Media Services Terms and
-Conditions](https://www.apple.com/legal/internet-services/itunes/).
+aankoopcode. We ontvangen nooit de inloggegevens van je Apple Account, betaalgegevens,
+kaartnummer of factuuradres, en we beheren geen aankoopserver. De verwerking door Apple
+valt onder de kennisgeving
+[App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/). Op het
+gebruik van de app is Apples
+[Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+van toepassing, en op de aankoop in de App Store de
+[Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Willekeurige vangsten zijn geen gokken
 
-Welke vis bijt, en hoe groot die is, wordt willekeurig op je watch bepaald. Er wordt
-nooit geld, valuta of een voorwerp ingezet, er kan niets worden gekocht en niets heeft
-geldwaarde.
+Welke vis bijt, hoe groot hij is en hoe hij vecht, wordt willekeurig op je horloge
+bepaald. Er wordt nooit iets ingezet. De punten die je in de **Hengelwinkel** uitgeeft,
+verdien je alleen door vissen te vangen: ze kunnen niet worden gekocht, geruild of
+uitbetaald, en niets in het spel heeft enige geldwaarde.
 
-## Communicatie met ondersteuning
+## Communicatie met support
 
-Als je ons e-mailt voor ondersteuning, ontvangen we je e-mailadres, je bericht en alle
-informatie over je apparaat, de appversie, schermafbeeldingen of andere informatie die
-je ervoor kiest mee te sturen. We gebruiken die alleen om te reageren, het probleem te
+Als je ons voor support een e-mail stuurt, ontvangen we je e-mailadres, je bericht en
+alle informatie over je apparaat, de appversie, schermafbeeldingen of andere gegevens
+die je zelf meestuurt. We gebruiken dit alleen om te antwoorden, het probleem te
 onderzoeken en WristFishing te verbeteren. Stuur geen informatie mee die niet nodig is
-voor je verzoek.
+voor je vraag.
 
-Waar de AVG of de Britse GDPR van toepassing is, behandelen we ondersteuningsmail op
-basis van ons gerechtvaardigd belang om de mensen die ons schrijven te antwoorden en de
-problemen die ze melden op te lossen.
+Waar de AVG (GDPR) of de UK GDPR van toepassing is, verwerken we supportmail op grond
+van ons gerechtvaardigd belang om de mensen die ons schrijven te antwoorden en de
+problemen die zij melden op te lossen.
 
-E-mail voor ondersteuning is optioneel en vindt buiten WristFishing plaats. Die wordt
-verwerkt door je e-mailprovider en door Google, dat onze ondersteuningsmailbox host,
-onder het [privacybeleid van Google](https://policies.google.com/privacy). De
-mailservers van Google staan in de Verenigde Staten, dus een ondersteuningsbericht dat
-je ons stuurt, wordt daar verwerkt. We bewaren ondersteuningsberichten maximaal 24
-maanden, en alleen langer wanneer een wettelijke verplichting, beveiliging of
-administratieplicht dat vereist. Je kunt ons vragen je ondersteuningscorrespondentie te
-verwijderen door te e-mailen naar het onderstaande adres.
+E-mail naar support is optioneel en gebeurt buiten WristFishing. Hij wordt verwerkt door
+je e-mailprovider en door Google, dat onze supportmailbox host, volgens het
+[Privacybeleid van Google](https://policies.google.com/privacy). De mailservers van
+Google staan in de Verenigde Staten, dus een supportbericht dat je ons stuurt, wordt
+daar verwerkt. We bewaren supportberichten maximaal 24 maanden, en alleen langer als een
+wettelijke, beveiligings- of administratieve verplichting dat vereist. Je kunt ons
+vragen je supportcorrespondentie te verwijderen door een e-mail te sturen naar het
+onderstaande adres.
 
 ## Externe links
 
-WristFishing linkt vanuit **Settings → About** naar dit privacybeleid en naar de
-ondersteuningspagina. Elk adres wordt daar ook als tekst getoond, zodat je het op een
-ander apparaat kunt typen. Deze pagina’s worden aangeboden via GitHub Pages, dat het
-bezoek afhandelt volgens de [privacyverklaring van
-GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+WristFishing verwijst vanuit **Instellingen → Over** naar dit privacybeleid en naar de
+supportpagina. Elk adres staat daar ook als tekst, zodat je het op een ander apparaat
+kunt intypen. Deze pagina's worden aangeboden door GitHub Pages, dat het bezoek
+afhandelt volgens de
+[Privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 WristFishing voegt aan deze links geen identificatiecode van jou of van jouw exemplaar
 van de app toe.
 
@@ -142,52 +142,50 @@ van de app toe.
 Voor alle duidelijkheid: WristFishing doet het volgende **niet**:
 
 - je vangsten, scores, instellingen, bewegingsmetingen of iets anders ergens naartoe
-  verzenden — de app bevat geen eigen netwerkcode
-- diensten voor analyse, crashrapportage of telemetrie gebruiken
+  sturen — de app bevat geen eigen netwerkcode
+- diensten voor analytics, crashrapportage of telemetrie gebruiken
 - advertenties of advertentie-identificatiecodes bevatten
-- je volgen in apps of op websites, of gegevens delen met databrokers
-- gebruikersaccounts aanmaken of een e-mailadres, telefoonnummer of login vereisen
+- je volgen tussen apps of websites, of gegevens delen met datahandelaren
+- gebruikersaccounts aanmaken, of een e-mailadres, telefoonnummer of aanmelding vereisen
 - synchroniseren via iCloud of een andere eigen clouddienst
-- je camera, foto’s, microfoon, contacten, locatie, agenda of gezondheidsgegevens
-  uitlezen
-- je gegevens gebruiken om modellen voor machine learning te trainen
+- je camera, foto's, microfoon, contacten, locatie, agenda of gezondheidsgegevens uitlezen
+- je gegevens gebruiken om modellen voor machinaal leren te trainen
 - een SDK van derden bevatten
 
-Het privacylabel van WristFishing in de App Store weerspiegelt dit: **Data Not Collected
-(geen gegevens verzameld)**.
+Het privacylabel van WristFishing in de App Store weerspiegelt dit:
+**Data Not Collected (geen gegevens verzameld)**.
 
 ## Bewaren en verwijderen van gegevens
 
 WristFishing bewaart je gegevens totdat je ze verwijdert.
 
-- **Je aquarium en records:** gebruik **Settings → Reset progress** en daarna **Erase**.
-  Dit wist vissen, totalen en de beste score. Je instellingen blijven behouden.
-- **Alles:** verwijder de app van je watch. Hiermee worden de gegevens van de app
-  verwijderd, inclusief je instellingen en elk bestand dat apart is gezet omdat het
-  onleesbaar was.
+- **Je aquarium en records:** gebruik **Instellingen → Voortgang wissen** en daarna
+  **Wis**. Dit wist vissen, totalen, beste score, punten en de niveaus van je visgerei.
+  Je instellingen blijven bewaard.
+- **Alles:** verwijder de app van je horloge. Dit verwijdert de gegevens van de app,
+  inclusief je instellingen en elk bestand dat als onleesbaar apart is gezet.
 
-Er bestaat nergens een kopie op een server. Reservekopieën van het apparaat worden
-afzonderlijk beheerd door jou en Apple en kunnen nog appgegevens bevatten; Apple legt
-uit hoe je [iCloud-reservekopieën beheert](https://support.apple.com/en-us/108922).
+Er bestaat nergens een kopie op een server. Reservekopieën van het apparaat worden apart
+beheerd door jou en Apple en kunnen nog appgegevens bevatten; Apple legt uit hoe je
+[iCloud-reservekopieën beheert](https://support.apple.com/en-us/108922).
 
-E-mails voor ondersteuning staan los van appgegevens. Je kunt vragen om verwijdering van
-ondersteuningscorrespondentie zoals hierboven beschreven, met uitzondering van
-informatie die we om wettelijke, beveiligings- of administratieve redenen moeten
-bewaren.
+Supportmails staan los van de appgegevens. Je kunt vragen om verwijdering van
+supportcorrespondentie zoals hierboven beschreven, met uitzondering van informatie die
+we om wettelijke, beveiligings- of administratieve redenen moeten bewaren.
 
 ## Je rechten
 
-Afhankelijk van waar je woont, heb je mogelijk rechten op grond van de AVG, de Britse
-GDPR, de CCPA/CPRA of vergelijkbare wetten — waaronder het recht op inzage, correctie,
-export of verwijdering van je persoonsgegevens, en het recht om niet te worden
-gediscrimineerd omdat je die rechten uitoefent.
+Afhankelijk van waar je woont, kun je rechten hebben op grond van de AVG (GDPR), de UK
+GDPR, de CCPA/CPRA of vergelijkbare wetten — waaronder het recht om je persoonsgegevens
+in te zien, te corrigeren, te exporteren of te verwijderen, en het recht om niet te
+worden gediscrimineerd omdat je die rechten uitoefent.
 
 Voor alles binnen WristFishing oefen je deze rechten rechtstreeks uit: je gegevens staan
-in de opslag van de app op je watch, je kunt je aquarium in de app bekijken en wissen,
-en als je de app verwijdert, worden ze verwijderd. Wij hebben geen kopie die we namens
-jou kunnen verstrekken, wijzigen of wissen. Voor ondersteuningscorrespondentie die je
-ons hebt gestuurd, kun je contact met ons opnemen om inzage, correctie of verwijdering
-te vragen. We verkopen of delen geen persoonsgegevens voor advertenties, en hebben dat
+in de opslag van de app op je horloge, je kunt je aquarium in de app bekijken en wissen,
+en als je de app verwijdert, is het weg. Wij hebben geen kopie die we namens jou kunnen
+verstrekken, wijzigen of wissen. Voor supportcorrespondentie die je ons hebt gestuurd,
+kun je contact met ons opnemen om inzage, correctie of verwijdering te vragen. We
+verkopen of delen geen persoonlijke informatie voor advertentiedoeleinden, en hebben dat
 nooit gedaan.
 
 Als je vindt dat we onze verplichtingen niet zijn nagekomen, kun je contact met ons
@@ -196,18 +194,18 @@ lokale toezichthouder voor gegevensbescherming.
 
 ## Kinderen
 
-WristFishing is een game voor een algemeen publiek en niet een die op kinderen is
-gericht. De app verzamelt niet bewust persoonsgegevens van wie dan ook, ook niet van
-kinderen jonger dan 13 jaar (of de overeenkomstige minimumleeftijd in hun land) — hij
-verzamelt ze van niemand. Er is geen chat, delen, sociale functie, in-app aankoop of
-advertentie waarmee een kind bereikt zou kunnen worden. Een ouder of voogd moet een
-e-mail voor ondersteuning namens een kind versturen.
+WristFishing is een game voor een algemeen publiek en is niet op kinderen gericht. De
+app verzamelt niet bewust persoonlijke informatie van wie dan ook, ook niet van kinderen
+jonger dan 13 jaar (of de overeenkomstige minimumleeftijd in hun land) — hij verzamelt
+van niemand iets. Er is geen chat, delen, sociale functie, aankoop in de app of reclame
+waarlangs een kind bereikt zou kunnen worden. Een ouder of voogd hoort een e-mail naar
+support namens een kind te sturen.
 
 ## Wijzigingen in dit beleid
 
-Als dit beleid wijzigt, werken we deze pagina bij en passen we de datum bij ‘Laatst
-bijgewerkt’ hierboven aan. Belangrijke wijzigingen worden ook vermeld in de
-release-opmerkingen van de app.
+Als dit beleid verandert, werken we deze pagina bij en passen we de datum bij "Laatst
+bijgewerkt" hierboven aan. Belangrijke wijzigingen worden ook vermeld in de
+releaseopmerkingen van de app.
 
 ## Contact
 

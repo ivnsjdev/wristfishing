@@ -1,6 +1,6 @@
 # Assistance WristFishing
 
-**Dernière mise à jour :** 31 décembre 2026
+**Dernière mise à jour :** 3 janvier 2027
 
 WristFishing est un jeu de pêche pour Apple Watch : lancez, attendez une touche, ferrez le
 poisson et ramenez-le. Il fonctionne uniquement sur la montre et sans connexion. Vos prises
@@ -17,28 +17,30 @@ Le moyen le plus rapide de nous joindre est l’e-mail :
 Nous nous efforçons de répondre sous 2 à 3 jours ouvrés. Pour nous aider à vous aider plus
 vite, veuillez indiquer :
 
-- le modèle de votre Apple Watch et la version de watchOS (**Réglages → Général → Informations**
-  sur la montre)
-- la version de WristFishing, affichée en bas de **Settings** dans l’application
-- votre réglage **Controls**, le mode et l’étang dans lequel vous étiez
+- le modèle de votre Apple Watch et la version de watchOS (**Réglages → Général →
+  Informations** sur la montre)
+- la version de WristFishing, affichée en bas de **Réglages** dans l’application
+- votre réglage **Commandes**, votre **Langue**, le mode et l’étang dans lequel vous étiez
 - ce que vous vous attendiez à voir se produire, et ce qui s’est produit à la place
 
 ## Questions fréquentes
 
-### Qu’est-ce qui est inclus ?
+### Qu’est-ce qui est inclus ?
 
-- Douze poissons, quatre dans chacun des trois étangs : **Lily Pond**, **Moss Lake** et
-  **Moon Lagoon**
-- Des poissons **Common**, **Rare** et **Legendary**
-- Les modes **Relaxed**, **Timed 90s** et **Practice**
+- 21 poissons, sept dans chacun des trois étangs : **Étang aux lys**, **Lac moussu** et
+  **Lagon lunaire**
+- Des poissons **Commun**, **Rare** et **Légendaire**
+- Les modes **Détente**, **Chrono 90 s**, **Entraînement** et **Barre de prise**
 - Un **Aquarium** qui montre ce que vous avez attrapé et votre plus gros poisson
+- Une **Boutique pêche** où les points de vos prises servent à acheter une meilleure canne
+  et un meilleur appât
 
-### De quels appareils avez-vous besoin ?
+### De quels appareils avez-vous besoin ?
 
 Une Apple Watch sous **watchOS 10 ou version ultérieure**. Aucune application iPhone n’est
 nécessaire, et vous pouvez pêcher sans votre téléphone ni connexion internet.
 
-### Combien ça coûte, et serai-je débité à nouveau ?
+### Combien ça coûte, et serai-je débité à nouveau ?
 
 C’est un téléchargement payant, au prix indiqué sur l’App Store pour votre pays. Vous payez
 une seule fois. Il n’y a aucun achat intégré, aucun abonnement et aucune publicité. Vous
@@ -52,120 +54,158 @@ remboursements nous-mêmes. Pour contester un débit ou demander un remboursemen
 
 ## La pêche
 
-### Comment attraper un poisson ?
+### Comment attraper un poisson ?
 
-1. **Lancer :** touchez **Cast** ou l’eau, ou donnez un petit coup de poignet.
-2. **Attendez** la touche. Vous sentirez une vibration si **Haptics** est activé.
-3. **Ferrer :** touchez **Hook** ou l’eau, ou levez le poignet. Le faire trop tôt effraie
+1. **Lancer :** touchez **Lancer** ou l’eau, ou donnez un petit coup de poignet.
+2. **Attendez** la touche. Vous sentirez une vibration si **Retour haptique** est activé.
+3. **Ferrer :** touchez **Ferrer** ou l’eau, ou levez le poignet. Le faire trop tôt effraie
    le poisson, et attendre trop longtemps le laisse s’échapper.
-4. **Mouliner :** tournez la Digital Crown, ou touchez **Reel**.
+4. **Mouliner :** remplissez l’anneau autour de l’écran. Tournez la Digital Crown,
+   maintenez l’écran, tracez des cercles dessus avec un doigt, ou touchez **Mouliner**.
 
 Sur les montres compatibles avec Double Tap sous watchOS 11 ou version ultérieure, ce geste
 actionne le bouton principal.
 
-### Que signifient les deux barres ?
+### Le poisson se débat. Que dois-je faire ?
 
-La barre avec le poisson indique la longueur que vous avez déjà ramenée. La barre avec
-l’éclair indique la tension de la ligne. Quand elle devient rouge, relâchez : à très forte
-tension, mouliner ne fait rien gagner, et en mode **Timed 90s** la ligne peut casser. La
-ligne repart aussi lentement en arrière pendant que vous vous reposez.
+| À l’écran | Que faire |
+| --- | --- |
+| **Maintiens ou tourne** | Moulinez régulièrement |
+| **Mouline fort !** | Moulinez plus vite jusqu’à ce que la barre se remplisse et devienne verte |
+| **Stop ! Laisse filer** | Arrêtez de mouliner |
+| **Il saute ! Touche !** | Touchez l’écran, ou levez le poignet |
+| **Trop vite !** | Ralentissez avant que la ligne casse |
 
-### En quoi les modes sont-ils différents ?
+Les poissons communs tirent. Les poissons rares filent aussi. Les poissons légendaires
+sautent également, et peuvent enchaîner directement un mouvement après l’autre.
 
-- **Relaxed** vous laisse environ 2 secondes pour ferrer une touche, et la ligne ne casse
-  pas.
-- **Timed 90s** est une manche de 90 secondes pour marquer des points, avec des touches
-  plus rapides, un délai de ferrage plus court et une ligne qui peut casser. Votre meilleur
-  score est conservé.
-- **Practice** vous laisse 4 secondes pour ferrer. Rien de ce que vous attrapez n’est
-  enregistré.
+### Pourquoi ma ligne a-t-elle cassé ?
 
-### Comment débloquer les autres étangs ?
+Mouliner pendant qu’un poisson file, ou mouliner trop vite pendant qu’il se fatigue, met la
+ligne sous tension. Une barre rouge indique la tension, et quand elle est pleine, la ligne
+casse. En mode **Entraînement**, la ligne ne casse jamais. Une meilleure canne ralentit la
+montée de la tension.
 
-**Moss Lake** s’ouvre après 5 prises enregistrées et **Moon Lagoon** après 12. Les prises
-en mode Practice ne comptent pas.
+### Comment fonctionne la Barre de prise ?
 
-### Comment les poissons sont-ils choisis ? Lancer plus fort aide-t-il ?
+Choisissez **Barre de prise** sous **Mode** sur l’écran **Étangs**. Maintenez l’écran pour
+faire monter la barre et relâchez pour la faire descendre, ou tournez la Digital Crown.
+Gardez la barre sur le poisson jusqu’à ce que la jauge latérale soit pleine ; si la jauge
+se vide, le poisson s’échappe. Les poissons plus rares nagent plus vite et vous laissent
+une barre plus petite.
+
+### En quoi les modes sont-ils différents ?
+
+| Mode | Temps pour ferrer une touche | Remarques |
+| --- | --- | --- |
+| **Détente** | environ 2 secondes | Un saut manqué vous coûte un peu de ligne |
+| **Chrono 90 s** | 1,5 seconde | Une manche de 90 secondes pour marquer des points, avec des touches plus rapides et des combats plus courts. Un saut manqué fait perdre le poisson. Votre meilleur score est conservé |
+| **Entraînement** | 4 secondes | Rien de ce que vous attrapez n’est enregistré |
+| **Barre de prise** | environ 2 secondes | Un autre type de combat, décrit ci-dessus |
+
+**Détente**, **Chrono 90 s** et **Barre de prise** ont chacun leur propre aquarium et
+débloquent leurs propres étangs. Les points et le matériel de pêche sont communs à ces
+modes.
+
+### Comment débloquer les autres étangs ?
+
+**Lac moussu** s’ouvre après 5 prises et **Lagon lunaire** après 12, comptées séparément en
+modes **Détente**, **Chrono 90 s** et **Barre de prise**. Les prises en mode Entraînement
+ne comptent pas, mais le mode Entraînement ouvre tout étang que vous avez déjà débloqué
+dans un autre mode.
+
+### À quoi sert la Boutique pêche ?
+
+Chaque prise rapporte des points : les poissons plus rares et plus gros en rapportent
+davantage. Dépensez-les dans les trois niveaux de **Canne** (combats plus courts, moins de
+tension sur la ligne, une barre de prise plus grande) et d’**Appât** (les poissons rares et
+légendaires mordent plus souvent). Les points ne peuvent pas être achetés avec de l’argent.
+
+### Comment les poissons sont-ils choisis ? Lancer plus fort aide-t-il ?
 
 Le poisson est choisi au hasard au moment où il mord. Un coup de poignet plus fort améliore
-un peu les chances :
+un peu les chances. Sans aucune amélioration de l’appât :
 
-| Lancer | Common | Rare | Legendary |
+| Lancer | Commun | Rare | Légendaire |
 | --- | --- | --- | --- |
 | Coup de poignet léger | 84% | 14% | 2% |
 | Coup de poignet moyen, ou un toucher | 76% | 20% | 4% |
 | Coup de poignet fort | 68% | 25% | 7% |
 
-Sa taille est aléatoire dans la plage propre à ce poisson. Voir le même poisson plusieurs
-fois de suite est normal avec des tirages aléatoires. Rien ne peut être acheté pour changer
-les chances.
+Chaque niveau d’**Appât** transfère 9 points de Commun vers les autres : 6 vers Rare et 3
+vers Légendaire. La taille d’un poisson est aléatoire dans sa plage.
 
 ## Commandes
 
-### Dois-je bouger le poignet ?
+### Dois-je bouger le poignet ?
 
 Non. La Crown et l’écran tactile fonctionnent toujours. Pour désactiver les mouvements,
-réglez **Settings → Controls** sur **Crown + touch**.
+réglez **Réglages → Commandes** sur **Couronne + écran**.
 
 ### Mon coup de poignet ou mon lever de poignet n’est pas détecté
 
-- Vérifiez que **Settings → Controls** est réglé sur **Wrist + Crown**.
-- Montez **Settings → Sensitivity** sur **High**.
-- Touchez **Recalibrate** et tenez votre poignet immobile jusqu’à ce que **All set**
-  s’affiche.
+- Vérifiez que **Réglages → Commandes** est réglé sur **Poignet + couronne**.
+- Montez **Réglages → Sensibilité** sur **Élevée**.
 - Faites un coup de poignet bref, puis arrêtez-vous. La marche ou une rotation lente ne
   sont pas interprétées comme un lancer.
 
 ### La ligne se lance ou le ferrage se fait par accident
 
-Réglez **Sensitivity** sur **Low**, ou choisissez **Crown + touch**.
+Réglez **Sensibilité** sur **Faible**, ou choisissez **Couronne + écran**.
 
-### Puis-je mouliner en tournant le poignet ?
+### Puis-je mouliner en tournant le poignet ?
 
-Oui. Activez **Settings → Twist to reel**, qui apparaît avec **Wrist + Crown**.
+Oui. Activez **Réglages → Pivoter pour mouliner**, qui apparaît avec **Poignet +
+couronne**.
 
-### Comment mettre en pause ?
+### Comment mettre en pause ?
 
 Touchez le bouton de pause en haut à gauche. Le jeu se met aussi en pause lorsque
-l’application n’est plus au premier plan. L’écran de pause propose **Resume**, **Restart**
-et **Quit**.
+l’application n’est plus au premier plan. L’écran de pause propose **Reprendre**,
+**Recommencer** et **Quitter**.
 
 ## Réglages, son et accessibilité
 
 ### Je n’entends aucun son
 
-Vérifiez que **Sound** est activé dans l’application et que votre montre n’est pas en mode
+Vérifiez que **Son** est activé dans l’application et que votre montre n’est pas en mode
 Silencieux.
 
-### Puis-je désactiver les vibrations ?
+### Puis-je désactiver les vibrations ?
 
-Oui : **Settings → Haptics**.
+Oui : **Réglages → Retour haptique**.
 
-### La réduction des animations est-elle prise en charge ?
+### La réduction des animations est-elle prise en charge ?
 
-Lorsque « Réduire les animations » est activé, le décor de l’étang reste immobile là où il
+Lorsque « Réduire les animations » est activé, le décor de l’étang reste immobile là où il
 dériverait autrement, et la fiche de prise apparaît sans bulles ni saut.
 
-### Quelles langues sont prises en charge ?
+### Quelles langues sont prises en charge ?
 
-L’anglais.
+32 : anglais, chinois (simplifié et traditionnel), hindi, espagnol, français, arabe,
+bengali, russe, portugais, ourdou, japonais, allemand, hébreu, néerlandais, turc, suédois,
+danois, norvégien, ukrainien, coréen, italien, polonais, vietnamien, thaï, indonésien,
+grec, tchèque, finnois, roumain, hongrois et malais.
+
+L’application démarre dans la langue de votre montre. Pour la changer, utilisez
+**Réglages → Langue**. Les noms des boutons sur cette page sont les noms français.
 
 ## Vos données
 
-### WristFishing respecte-t-il la confidentialité ?
+### WristFishing respecte-t-il la confidentialité ?
 
 Oui. Vos prises et vos réglages restent sur votre montre, et les mesures de mouvement ne
 sont jamais enregistrées ni envoyées. Consultez la
 [Politique de confidentialité](../../privacy/fr/).
 
-### Comment recommencer à zéro ?
+### Comment recommencer à zéro ?
 
-**Settings → Reset progress**, puis **Erase**. Vos poissons et vos records sont effacés ;
-vos réglages sont conservés.
+**Réglages → Réinitialiser**, puis **Effacer**. Vos poissons, vos records, vos points et
+votre matériel de pêche sont effacés ; vos réglages sont conservés.
 
 ### J’ai réinstallé l’application et mes poissons ont disparu
 
-La progression est conservée sur la montre, sans compte ni synchronisation iCloud derrière ;
+La progression est conservée sur la montre, sans compte ni synchronisation iCloud derrière ;
 supprimer l’application l’efface donc. Une sauvegarde de l’appareil peut la rétablir lorsque
 vous restaurez une montre entière.
 

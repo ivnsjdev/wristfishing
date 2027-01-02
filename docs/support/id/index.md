@@ -1,183 +1,219 @@
 # Dukungan WristFishing
 
-**Terakhir diperbarui:** 31 Desember 2026
+**Terakhir diperbarui:** 3 Januari 2027
 
-WristFishing adalah game memancing untuk Apple Watch: lempar kail, tunggu gigitan,
-sentak kail agar ikan tersangkut, lalu gulung senarnya. Game ini berjalan hanya di jam
-dan berfungsi offline. Hasil tangkapan Anda tetap di jam Anda — tidak ada akun, server,
-iklan, analitik, maupun pelacakan.
+WristFishing adalah game memancing untuk Apple Watch: lempar, tunggu gigitan, sentak
+ikannya, lalu tarik sampai dapat. Game ini berjalan di jam saja dan bekerja secara offline.
+Tangkapan Anda tetap berada di jam Anda — tidak ada akun, tidak ada server, tidak ada
+iklan, tidak ada analitik, dan tidak ada pelacakan.
 
 <a id="contact"></a>
 ## Kontak
 
-Cara tercepat menghubungi kami adalah lewat email:
+Cara tercepat untuk menghubungi kami adalah lewat email:
 
 **ivnsjdev@gmail.com**
 
 Kami berupaya membalas dalam 2–3 hari kerja. Agar kami dapat membantu Anda lebih cepat,
-mohon sertakan:
+harap sertakan:
 
 - model Apple Watch dan versi watchOS Anda (**Pengaturan → Umum → Mengenai** di jam)
-- versi WristFishing, yang ditampilkan di bagian bawah **Settings** dalam aplikasi
-- pengaturan **Controls** Anda, mode, dan kolam tempat Anda berada
-- apa yang Anda harapkan terjadi, dan apa yang justru terjadi
+- versi WristFishing, ditampilkan di bagian bawah **Pengaturan** dalam aplikasi
+- pengaturan **Kontrol** Anda, **Bahasa** Anda, mode, dan kolam tempat Anda berada
+- apa yang Anda harapkan terjadi, dan apa yang terjadi sebagai gantinya
 
 ## Pertanyaan yang sering diajukan
 
-### Apa saja yang disertakan?
+### Apa saja yang tersedia?
 
-- Dua belas ikan, empat di masing-masing dari tiga kolam: **Lily Pond**, **Moss Lake**,
-  dan **Moon Lagoon**
-- Ikan **Common**, **Rare**, dan **Legendary**
-- Mode **Relaxed**, **Timed 90s**, dan **Practice**
-- **Aquarium** yang menampilkan tangkapan Anda dan ikan terbesar Anda
+- 21 ikan, tujuh di masing-masing dari tiga perairan: **Kolam Teratai**, **Danau Lumut**,
+  dan **Laguna Bulan**
+- Ikan **Biasa**, **Langka**, dan **Legendaris**
+- Mode **Santai**, **Waktu 90 dtk**, **Latihan**, dan **Bilah tangkap**
+- **Akuarium** yang menampilkan apa yang sudah Anda tangkap dan ikan terbesar Anda
+- **Toko pancing** tempat poin dari tangkapan Anda dipakai membeli joran dan umpan yang
+  lebih baik
 
-### Perangkat apa yang diperlukan?
+### Perangkat apa yang dibutuhkan?
 
 Apple Watch dengan **watchOS 10 atau lebih baru**. Tidak perlu aplikasi iPhone, dan Anda
-dapat memancing tanpa ponsel atau koneksi internet.
+bisa memancing tanpa ponsel atau koneksi internet.
 
 ### Berapa harganya, dan apakah saya akan ditagih lagi?
 
-Ini unduhan berbayar, dengan harga yang tertera di App Store untuk negara Anda. Anda
-membayar satu kali. Tidak ada pembelian dalam aplikasi, langganan, maupun iklan. Anda
-dapat mengunduhnya lagi tanpa biaya dengan Akun Apple yang sama.
+Ini adalah unduhan berbayar, dengan harga yang tertera di App Store untuk negara Anda.
+Anda membayar sekali. Tidak ada pembelian dalam aplikasi, tidak ada langganan, dan tidak
+ada iklan. Anda dapat mengunduhnya lagi tanpa biaya dengan Akun Apple yang sama.
 
 ### Bagaimana cara mendapatkan pengembalian dana?
 
-Apple menangani semua penagihan App Store, sehingga kami tidak dapat mengembalikan dana
-sendiri. Untuk menanyakan suatu tagihan atau meminta pengembalian dana, gunakan
+Apple menangani semua penagihan App Store, sehingga kami sendiri tidak dapat memberikan
+pengembalian dana. Untuk menanyakan suatu tagihan atau meminta pengembalian dana, gunakan
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 ## Memancing
 
 ### Bagaimana cara menangkap ikan?
 
-1. **Lempar:** ketuk **Cast** atau airnya, atau sentakkan sedikit pergelangan tangan
-   Anda.
-2. **Tunggu** gigitan. Anda akan merasakan ketukan jika **Haptics** aktif.
-3. **Kaitkan:** ketuk **Hook** atau airnya, atau angkat pergelangan tangan Anda. Jika
-   terlalu cepat, ikan akan kabur ketakutan, dan jika terlalu lama menunggu, ikan akan
-   lolos.
-4. **Gulung:** putar Digital Crown, atau ketuk **Reel**.
+1. **Lempar:** ketuk **Lempar** atau airnya, atau beri sentakan kecil dengan pergelangan.
+2. **Tunggu** gigitan. Anda akan merasakan ketukan jika **Haptik** aktif.
+3. **Sentak:** ketuk **Sentak** atau airnya, atau angkat pergelangan Anda. Terlalu cepat
+   melakukannya akan menakuti ikan, dan menunggu terlalu lama membuatnya lolos.
+4. **Gulung:** penuhi cincin di sekeliling layar. Putar Digital Crown, tahan layar,
+   lingkarkan jari di atasnya, atau ketuk **Gulung**.
 
-Pada jam yang mendukung Double Tap dengan watchOS 11 atau lebih baru, gerakan ini
+Pada jam yang mendukung Ketuk Dua Kali dengan watchOS 11 atau lebih baru, gerakan itu
 menekan tombol utama.
 
-### Apa arti kedua bilah itu?
+### Ikannya melawan. Apa yang harus saya lakukan?
 
-Bilah dengan ikan menunjukkan seberapa jauh Anda sudah menggulung. Bilah dengan petir
-adalah tegangan senar. Saat berubah merah, kendurkan: pada tegangan yang sangat tinggi,
-menggulung tidak menambah apa pun, dan dalam **Timed 90s** senar bisa putus. Senar juga
-perlahan mengulur kembali saat Anda berhenti.
+| Di layar | Yang harus dilakukan |
+| --- | --- |
+| **Tahan atau putar Crown** | Gulung dengan stabil |
+| **Gulung kuat!** | Gulung lebih cepat sampai bilah penuh dan berubah hijau |
+| **Stop! Biarkan lari** | Berhenti menggulung |
+| **Melompat! Ketuk!** | Ketuk, atau angkat pergelangan Anda |
+| **Terlalu cepat!** | Kendurkan sebelum senar putus |
 
-### Apa perbedaan antarmode?
+Ikan biasa menarik. Ikan langka juga berlari. Ikan legendaris juga melompat, dan bisa
+beralih dari satu gerakan langsung ke gerakan berikutnya.
 
-- **Relaxed** memberi Anda sekitar 2 detik untuk mengaitkan ikan yang menggigit, dan
-  senar tidak putus.
-- **Timed 90s** adalah ronde 90 detik untuk mengumpulkan poin, dengan gigitan lebih
-  cepat, waktu mengait lebih singkat, dan senar yang bisa putus. Skor terbaik Anda
-  disimpan.
-- **Practice** memberi Anda 4 detik untuk mengait. Tidak ada tangkapan Anda yang
-  disimpan.
+### Mengapa senar saya putus?
 
-### Bagaimana cara membuka kolam lainnya?
+Menggulung saat ikan berlari, atau menggulung terlalu cepat saat ikan mulai lelah, membebani
+senar. Bilah merah menunjukkan beban tersebut, dan saat penuh, senar putus. Dalam mode
+**Latihan**, senar tidak pernah putus. Joran yang lebih baik memperlambat beban.
 
-**Moss Lake** terbuka setelah 5 tangkapan tersimpan dan **Moon Lagoon** setelah 12.
-Tangkapan Practice tidak dihitung.
+### Bagaimana cara kerja Bilah tangkap?
+
+Pilih **Bilah tangkap** di bawah **Mode** pada layar **Kolam**. Tahan layar untuk menaikkan
+bilah dan lepaskan untuk menurunkannya, atau putar Digital Crown. Pertahankan bilah pada
+ikan sampai pengukur di samping penuh; jika pengukur kosong, ikan lolos. Ikan yang lebih
+langka berenang lebih cepat dan memberi Anda bilah yang lebih kecil.
+
+### Apa perbedaan antar mode?
+
+| Mode | Waktu untuk menyentak gigitan | Catatan |
+| --- | --- | --- |
+| **Santai** | sekitar 2 detik | Lompatan yang terlewat membuat Anda kehilangan sebagian senar |
+| **Waktu 90 dtk** | 1,5 detik | Satu ronde 90 detik untuk mengumpulkan poin, dengan gigitan lebih cepat dan pertarungan lebih singkat. Lompatan yang terlewat membuat ikan lepas. Skor terbaik Anda disimpan |
+| **Latihan** | 4 detik | Tidak ada tangkapan yang disimpan |
+| **Bilah tangkap** | sekitar 2 detik | Jenis pertarungan yang berbeda, dijelaskan di atas |
+
+**Santai**, **Waktu 90 dtk**, dan **Bilah tangkap** masing-masing memiliki akuarium sendiri
+dan membuka kolamnya sendiri. Poin dan peralatan pancing digunakan bersama di antara mode
+tersebut.
+
+### Bagaimana cara membuka perairan lainnya?
+
+**Danau Lumut** terbuka setelah 5 tangkapan dan **Laguna Bulan** setelah 12, dihitung
+terpisah di **Santai**, **Waktu 90 dtk**, dan **Bilah tangkap**. Tangkapan Latihan tidak
+dihitung, tetapi mode Latihan membuka perairan mana pun yang sudah Anda buka di mode lain.
+
+### Apa fungsi Toko pancing?
+
+Setiap tangkapan menghasilkan poin: ikan yang lebih langka dan lebih besar menghasilkan
+lebih banyak. Belanjakan poin untuk tiga level masing-masing dari **Joran** (pertarungan
+lebih singkat, beban senar lebih kecil, bilah tangkap lebih besar) dan **Umpan** (ikan
+langka dan legendaris lebih sering menggigit). Poin tidak bisa dibeli dengan uang.
 
 ### Bagaimana ikan dipilih? Apakah melempar lebih kuat membantu?
 
 Ikan dipilih secara acak saat menggigit. Sentakan yang lebih kuat sedikit meningkatkan
-peluang:
+peluang. Tanpa peningkatan umpan apa pun:
 
-| Lemparan | Common | Rare | Legendary |
+| Lemparan | Biasa | Langka | Legendaris |
 | --- | --- | --- | --- |
-| Sentakan pelan | 84% | 14% | 2% |
+| Sentakan lembut | 84% | 14% | 2% |
 | Sentakan sedang, atau ketukan | 76% | 20% | 4% |
 | Sentakan kuat | 68% | 25% | 7% |
 
-Ukurannya acak dalam rentang ikan tersebut. Melihat ikan yang sama beberapa kali
-berturut-turut itu wajar pada pilihan acak. Tidak ada yang bisa dibeli untuk mengubah
-peluang.
+Setiap level **Umpan** memindahkan 9 poin dari Biasa ke yang lain: 6 ke Langka dan 3 ke
+Legendaris. Ukuran ikan acak dalam rentangnya.
 
 ## Kontrol
 
-### Apakah saya harus menggerakkan pergelangan tangan?
+### Apakah saya harus menggerakkan pergelangan?
 
-Tidak. Crown dan sentuhan selalu berfungsi. Untuk mematikan gerakan, setel
-**Settings → Controls** ke **Crown + touch**.
+Tidak. Crown dan sentuhan selalu berfungsi. Untuk mematikan gerakan, atur
+**Pengaturan → Kontrol** ke **Crown + sentuh**.
 
-### Sentakan atau angkatan tangan saya tidak terdeteksi
+### Sentakan atau angkatan saya tidak terdeteksi
 
-- Pastikan **Settings → Controls** adalah **Wrist + Crown**.
-- Naikkan **Settings → Sensitivity** ke **High**.
-- Ketuk **Recalibrate** dan tahan pergelangan tangan Anda tetap diam sampai muncul
-  **All set**.
-- Buat sentakan yang pendek lalu berhenti. Berjalan atau putaran pelan tidak dibaca
-  sebagai lemparan.
+- Periksa bahwa **Pengaturan → Kontrol** diatur ke **Tangan + Crown**.
+- Naikkan **Pengaturan → Sensitivitas** ke **Tinggi**.
+- Buat sentakan singkat lalu berhenti. Berjalan atau putaran pelan tidak dibaca sebagai
+  lemparan.
 
-### Kail terlempar atau mengait tanpa sengaja
+### Lemparan atau sentakan terjadi tanpa sengaja
 
-Setel **Sensitivity** ke **Low**, atau pilih **Crown + touch**.
+Atur **Sensitivitas** ke **Rendah**, atau pilih **Crown + sentuh**.
 
-### Bisakah saya menggulung dengan memuntir pergelangan tangan?
+### Bisakah saya menggulung dengan memutar pergelangan?
 
-Ya. Aktifkan **Settings → Twist to reel**, yang muncul dengan **Wrist + Crown**.
+Ya. Aktifkan **Pengaturan → Putar untuk menggulung**, yang muncul dengan
+**Tangan + Crown**.
 
 ### Bagaimana cara menjeda?
 
-Ketuk tombol jeda di kiri atas. Game juga dijeda saat aplikasi tidak lagi berada di
-depan. Layar jeda memiliki **Resume**, **Restart**, dan **Quit**.
+Ketuk tombol jeda di kiri atas. Game juga dijeda saat aplikasi tidak lagi berada di depan.
+Layar jeda memiliki **Lanjutkan**, **Mulai ulang**, dan **Keluar**.
 
 ## Pengaturan, suara, dan aksesibilitas
 
 ### Saya tidak mendengar suara
 
-Pastikan **Sound** aktif di aplikasi, dan jam Anda tidak dalam Mode Senyap.
+Periksa bahwa **Suara** aktif di aplikasi, dan jam Anda tidak dalam Mode Hening.
 
-### Bisakah getaran dimatikan?
+### Bisakah saya mematikan getaran?
 
-Ya: **Settings → Haptics**.
+Ya: **Pengaturan → Haptik**.
 
 ### Apakah Kurangi Gerakan didukung?
 
-Dengan Kurangi Gerakan aktif, pemandangan kolam tetap diam di bagian yang biasanya
-bergerak pelan, dan kartu tangkapan muncul tanpa gelembung atau lompatan.
+Saat Kurangi Gerakan aktif, pemandangan kolam tetap diam di bagian yang biasanya
+mengambang, dan kartu tangkapan muncul tanpa gelembung atau lompatan.
 
 ### Bahasa apa saja yang didukung?
 
-Bahasa Inggris.
+32: Inggris, Tionghoa (Sederhana dan Tradisional), Hindi, Spanyol, Prancis, Arab, Bengali,
+Rusia, Portugis, Urdu, Jepang, Jerman, Ibrani, Belanda, Turki, Swedia, Denmark, Norwegia,
+Ukraina, Korea, Italia, Polandia, Vietnam, Thai, Indonesia, Yunani, Ceko, Finlandia,
+Rumania, Hungaria, dan Melayu.
+
+Aplikasi dimulai dalam bahasa jam Anda. Untuk mengubahnya, gunakan
+**Pengaturan → Bahasa**. Nama tombol di halaman ini adalah nama yang ada di aplikasi dalam
+bahasa Indonesia.
 
 ## Data Anda
 
-### Apakah WristFishing menjaga privasi?
+### Apakah WristFishing privat?
 
-Ya. Hasil tangkapan dan pengaturan Anda tetap di jam Anda, dan pembacaan gerak tidak
+Ya. Tangkapan dan pengaturan Anda tetap berada di jam Anda, dan pembacaan gerak tidak
 pernah disimpan atau dikirim. Lihat [Kebijakan Privasi](../../privacy/id/).
 
 ### Bagaimana cara memulai dari awal?
 
-**Settings → Reset progress**, lalu **Erase**. Ikan dan rekor Anda dihapus; pengaturan
-Anda tetap ada.
+**Pengaturan → Atur ulang progres**, lalu **Hapus**. Ikan, rekor, poin, dan peralatan
+pancing Anda dihapus; pengaturan Anda tetap ada.
 
 ### Saya memasang ulang dan ikan saya hilang
 
-Kemajuan tersimpan di jam, tanpa akun atau sinkronisasi iCloud di belakangnya, sehingga
-menghapus aplikasi akan menghilangkannya. Cadangan perangkat mungkin mengembalikannya
-saat Anda memulihkan seluruh jam.
+Progres tersimpan di jam, tanpa akun atau sinkronisasi iCloud di belakangnya, sehingga
+menghapus aplikasi akan menghilangkannya. Cadangan perangkat mungkin mengembalikannya saat
+Anda memulihkan jam secara keseluruhan.
 
 ## Bug dan permintaan fitur
 
-Silakan kirim email ke **ivnsjdev@gmail.com**. Laporan bug dengan detail yang tercantum
-di bagian [Kontak](#contact) di atas adalah yang paling berguna.
+Silakan kirim email ke **ivnsjdev@gmail.com**. Laporan bug dengan rincian yang tercantum di
+bagian [Kontak](#contact) di atas adalah yang paling berguna.
 
 ## Ketentuan Penggunaan
 
-WristFishing dilisensikan berdasarkan [Apple Standard End User License
-Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Pembelian
-di App Store juga diatur oleh [Apple Media Services Terms and
-Conditions](https://www.apple.com/legal/internet-services/itunes/).
+WristFishing dilisensikan berdasarkan
+[Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+Pembelian di App Store juga diatur oleh
+[Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Kebijakan Privasi
 

@@ -1,10 +1,10 @@
 # WristFishing Support
 
-**Zuletzt aktualisiert:** 31. Dezember 2026
+**Zuletzt aktualisiert:** 3. Januar 2027
 
-WristFishing ist ein Angelspiel für die Apple Watch: Auswerfen, auf einen Biss warten, den
-Fisch anhaken und einholen. Es läuft allein auf der Uhr und funktioniert offline. Ihre
-Fänge bleiben auf Ihrer Uhr – es gibt kein Konto, keinen Server, keine Werbung, keine
+WristFishing ist ein Angelspiel für die Apple Watch: auswerfen, auf einen Biss warten, den
+Fisch anschlagen und einholen. Es läuft allein auf der Uhr und funktioniert offline. Ihre
+Fänge bleiben auf Ihrer Uhr — es gibt kein Konto, keinen Server, keine Werbung, keine
 Analyse und kein Tracking.
 
 <a id="contact"></a>
@@ -19,18 +19,21 @@ können, geben Sie bitte Folgendes an:
 
 - Ihr Apple-Watch-Modell und die watchOS-Version (**Einstellungen → Allgemein → Info** auf
   der Uhr)
-- die WristFishing-Version, die in der App unten in **Settings** angezeigt wird
-- Ihre **Controls**-Einstellung, den Modus und den Teich, in dem Sie waren
+- die WristFishing-Version, die in der App unten in **Einstellungen** angezeigt wird
+- Ihre Einstellung bei **Steuerung**, Ihre **Sprache**, den Modus und den Teich, in dem Sie
+  waren
 - was Sie erwartet haben und was stattdessen passiert ist
 
 ## Häufig gestellte Fragen
 
 ### Was ist enthalten?
 
-- Zwölf Fische, je vier in drei Teichen: **Lily Pond**, **Moss Lake** und **Moon Lagoon**
-- **Common**-, **Rare**- und **Legendary**-Fische
-- Die Modi **Relaxed**, **Timed 90s** und **Practice**
-- Ein **Aquarium**, das zeigt, was Sie gefangen haben, und Ihren größten Fisch
+- 21 Fische, je sieben in drei Teichen: **Seerosenteich**, **Moossee** und **Mondlagune**
+- Fische der Stufen **Häufig**, **Selten** und **Legendär**
+- Die Modi **Entspannt**, **Zeit: 90 s**, **Übung** und **Fangbalken**
+- Ein **Aquarium**, das zeigt, was Sie gefangen haben, und Ihre größten Fische
+- Einen **Angelladen**, in dem Sie mit Punkten aus Ihren Fängen eine bessere Rute und
+  besseren Köder kaufen
 
 ### Welche Geräte werden benötigt?
 
@@ -53,131 +56,170 @@ beantragen, nutzen Sie [reportaproblem.apple.com](https://reportaproblem.apple.c
 
 ### Wie fange ich einen Fisch?
 
-1. **Auswerfen:** Tippen Sie auf **Cast** oder das Wasser, oder bewegen Sie kurz Ihr
-   Handgelenk.
-2. **Warten** Sie auf den Biss. Sie spüren ein Antippen, wenn **Haptics** eingeschaltet ist.
-3. **Anhaken:** Tippen Sie auf **Hook** oder das Wasser, oder heben Sie Ihr Handgelenk an.
-   Wenn Sie es zu früh tun, verscheuchen Sie den Fisch, und wenn Sie zu lange warten,
-   entkommt er.
-4. **Einholen:** Drehen Sie die Digital Crown, oder tippen Sie auf **Reel**.
+1. **Auswerfen:** Tippen Sie auf **Auswerfen** oder auf das Wasser, oder schnipsen Sie kurz
+   mit dem Handgelenk.
+2. **Warten** Sie auf den Biss. Sie spüren ein Antippen, wenn **Haptik** eingeschaltet ist.
+3. **Anschlagen:** Tippen Sie auf **Anschlagen** oder auf das Wasser, oder heben Sie Ihr
+   Handgelenk an. Wenn Sie es zu früh tun, verscheuchen Sie den Fisch, und wenn Sie zu
+   lange warten, entkommt er.
+4. **Einholen:** Füllen Sie den Ring um das Display. Drehen Sie die Digital Crown, halten
+   Sie das Display gedrückt, kreisen Sie mit einem Finger darauf oder tippen Sie auf
+   **Einholen**.
 
-Auf Uhren, die Doppeltipp mit watchOS 11 oder neuer unterstützen, betätigt diese Geste die
-Haupttaste.
+Auf Uhren, die Doppeltippen unterstützen, mit watchOS 11 oder neuer betätigt diese Geste
+die Haupttaste.
 
-### Was bedeuten die beiden Balken?
+### Der Fisch wehrt sich. Was soll ich tun?
 
-Der Balken mit dem Fisch zeigt, wie weit Sie eingeholt haben. Der Balken mit dem Blitz
-zeigt die Schnurspannung. Wenn er rot wird, lassen Sie nach: Bei sehr hoher Spannung bringt
-das Einholen nichts, und in **Timed 90s** kann die Schnur reißen. Außerdem rutscht die
-Schnur langsam zurück, während Sie pausieren.
+| Auf dem Display | Was zu tun ist |
+| --- | --- |
+| **Halten oder Krone drehen** | Gleichmäßig einholen |
+| **Kräftig kurbeln!** | Schneller kurbeln, bis der Balken voll ist und grün wird |
+| **Stopp! Lass ihn ziehen** | Nicht mehr einholen |
+| **Sprung! Tippen!** | Tippen oder das Handgelenk anheben |
+| **Zu schnell!** | Nachlassen, bevor die Schnur reißt |
+
+Häufige Fische ziehen. Seltene Fische flüchten außerdem. Legendäre Fische springen
+außerdem und können von einer Aktion direkt in die nächste übergehen.
+
+### Warum ist meine Schnur gerissen?
+
+Einholen, während ein Fisch flüchtet, oder zu schnelles Kurbeln, während er ermüdet,
+belastet die Schnur. Ein roter Balken zeigt die Belastung an, und wenn er voll ist, reißt
+die Schnur. Im Modus **Übung** reißt die Schnur nie. Eine bessere Rute verlangsamt die
+Belastung.
+
+### Wie funktioniert Fangbalken?
+
+Wählen Sie **Fangbalken** unter **Modus** auf dem Bildschirm **Teiche**. Halten Sie das
+Display gedrückt, um den Balken anzuheben, und lassen Sie los, um ihn zu senken, oder
+drehen Sie die Digital Crown. Halten Sie den Balken auf dem Fisch, bis die seitliche
+Anzeige voll ist; wenn sie sich leert, entkommt der Fisch. Seltenere Fische schwimmen
+schneller und lassen Ihnen einen kleineren Balken.
 
 ### Wie unterscheiden sich die Modi?
 
-- **Relaxed** gibt Ihnen etwa 2 Sekunden, um einen Biss anzuhaken, und die Schnur reißt
-  nicht.
-- **Timed 90s** ist eine 90-Sekunden-Runde um Punkte, mit schnelleren Bissen, einem
-  kürzeren Zeitfenster zum Anhaken und einer Schnur, die reißen kann. Ihre beste Punktzahl
-  wird behalten.
-- **Practice** gibt Ihnen 4 Sekunden zum Anhaken. Nichts, was Sie fangen, wird gespeichert.
+| Modus | Zeit zum Anschlagen eines Bisses | Hinweise |
+| --- | --- | --- |
+| **Entspannt** | etwa 2 Sekunden | Ein verpasster Sprung kostet Sie etwas Schnur |
+| **Zeit: 90 s** | 1,5 Sekunden | Eine Runde von 90 Sekunden um Punkte, mit schnelleren Bissen und kürzeren Kämpfen. Bei einem verpassten Sprung geht der Fisch verloren. Ihre beste Punktzahl wird gespeichert |
+| **Übung** | 4 Sekunden | Nichts, was Sie fangen, wird gespeichert |
+| **Fangbalken** | etwa 2 Sekunden | Eine andere Art von Kampf, oben beschrieben |
+
+**Entspannt**, **Zeit: 90 s** und **Fangbalken** führen jeweils ein eigenes Aquarium und
+schalten eigene Teiche frei. Punkte und Ausrüstung teilen sie sich.
 
 ### Wie schalte ich die anderen Teiche frei?
 
-**Moss Lake** öffnet sich nach 5 gespeicherten Fängen und **Moon Lagoon** nach 12. Fänge in
-Practice zählen nicht.
+**Moossee** öffnet sich nach 5 Fängen und **Mondlagune** nach 12, getrennt gezählt in
+**Entspannt**, **Zeit: 90 s** und **Fangbalken**. Fänge im Übungsmodus zählen nicht, aber
+im Modus Übung steht jeder Teich offen, den Sie bereits in einem anderen Modus
+freigeschaltet haben.
+
+### Was bietet der Angelladen?
+
+Jeder Fang bringt Punkte: Seltenere und größere Fische bringen mehr. Geben Sie sie für
+jeweils drei Stufen von **Rute** (kürzere Kämpfe, weniger Belastung der Schnur, ein
+größerer Fangbalken) und **Köder** (seltene und legendäre Fische beißen häufiger) aus.
+Punkte können nicht mit Geld gekauft werden.
 
 ### Wie werden die Fische ausgewählt? Hilft kräftigeres Auswerfen?
 
-Der Fisch wird beim Anbeißen zufällig ausgewählt. Eine kräftigere Handgelenkbewegung
-verbessert die Chancen ein wenig:
+Der Fisch wird zufällig bestimmt, wenn er beißt. Ein kräftigeres Schnipsen verbessert die
+Chancen ein wenig. Ohne Köder-Verbesserungen:
 
-| Wurf | Common | Rare | Legendary |
+| Wurf | Häufig | Selten | Legendär |
 | --- | --- | --- | --- |
-| Sanfte Bewegung | 84% | 14% | 2% |
-| Mittlere Bewegung oder ein Antippen | 76% | 20% | 4% |
-| Kräftige Bewegung | 68% | 25% | 7% |
+| Sanftes Schnipsen | 84% | 14% | 2% |
+| Mittleres Schnipsen oder Tippen | 76% | 20% | 4% |
+| Kräftiges Schnipsen | 68% | 25% | 7% |
 
-Seine Größe ist zufällig innerhalb des Bereichs dieses Fisches. Denselben Fisch mehrmals
-hintereinander zu sehen, ist bei zufälliger Auswahl normal. Es kann nichts gekauft werden,
-um die Chancen zu ändern.
+Jede Stufe von **Köder** verschiebt 9 Punkte von Häufig zu den anderen: 6 zu Selten und 3
+zu Legendär. Die Größe eines Fisches ist innerhalb seines Bereichs zufällig.
 
 ## Steuerung
 
 ### Muss ich mein Handgelenk bewegen?
 
-Nein. Die Crown und die Touch-Bedienung funktionieren immer. Um die Bewegungssteuerung
-auszuschalten, stellen Sie **Settings → Controls** auf **Crown + touch**.
+Nein. Krone und Tippen funktionieren immer. Um die Bewegungssteuerung auszuschalten, stellen
+Sie **Einstellungen → Steuerung** auf **Krone + Tippen**.
 
-### Meine Wurfbewegung oder das Anheben wird nicht erkannt
+### Mein Schnipsen oder Anheben wird nicht erkannt
 
-- Prüfen Sie, ob **Settings → Controls** auf **Wrist + Crown** steht.
-- Stellen Sie **Settings → Sensitivity** auf **High**.
-- Tippen Sie auf **Recalibrate** und halten Sie Ihr Handgelenk still, bis **All set**
-  angezeigt wird.
-- Machen Sie die Bewegung kurz und halten Sie dann an. Gehen oder eine langsame Drehung
-  werden nicht als Wurf erkannt.
+- Prüfen Sie, ob **Einstellungen → Steuerung** auf **Handgelenk + Krone** steht.
+- Stellen Sie **Einstellungen → Empfindlichkeit** auf **Hoch**.
+- Schnipsen Sie kurz und halten Sie dann an. Gehen oder eine langsame Drehung wird nicht als
+  Wurf gewertet.
 
-### Es wird versehentlich ausgeworfen oder angehakt
+### Es wirft oder schlägt versehentlich an
 
-Stellen Sie **Sensitivity** auf **Low**, oder wählen Sie **Crown + touch**.
+Stellen Sie **Empfindlichkeit** auf **Niedrig** oder wählen Sie **Krone + Tippen**.
 
-### Kann ich durch Drehen des Handgelenks einholen?
+### Kann ich einholen, indem ich mein Handgelenk drehe?
 
-Ja. Schalten Sie **Settings → Twist to reel** ein; die Option erscheint bei
-**Wrist + Crown**.
+Ja. Schalten Sie **Einstellungen → Zum Einholen drehen** ein; diese Option erscheint bei
+**Handgelenk + Krone**.
 
 ### Wie pausiere ich?
 
-Tippen Sie oben links auf die Pausentaste. Das Spiel pausiert auch, wenn die App nicht mehr
-im Vordergrund ist. Der Pausenbildschirm bietet **Resume**, **Restart** und **Quit**.
+Tippen Sie auf die Pausentaste oben links. Das Spiel pausiert auch, wenn die App nicht mehr
+im Vordergrund ist. Der Pausenbildschirm bietet **Weiter**, **Neustart** und **Beenden**.
 
 ## Einstellungen, Ton und Bedienungshilfen
 
 ### Ich höre keinen Ton
 
-Prüfen Sie, ob **Sound** in der App eingeschaltet ist und ob sich Ihre Uhr nicht im
-Stummmodus befindet.
+Prüfen Sie, ob **Ton** in der App eingeschaltet ist und Ihre Uhr nicht im Stummmodus ist.
 
 ### Kann ich die Vibration ausschalten?
 
-Ja: **Settings → Haptics**.
+Ja: **Einstellungen → Haptik**.
 
 ### Wird „Bewegung reduzieren“ unterstützt?
 
-Wenn „Bewegung reduzieren“ eingeschaltet ist, bleibt die Teichszene dort unbewegt, wo sie
-sonst treiben würde, und die Fangkarte erscheint ohne Blasen und ohne Sprung.
+Bei aktiviertem „Bewegung reduzieren“ bleibt die Teichszene dort still, wo sie sonst
+treiben würde, und die Fangkarte erscheint ohne Blasen und ohne Sprung.
 
 ### Welche Sprachen werden unterstützt?
 
-Englisch.
+32: Englisch, Chinesisch (vereinfacht und traditionell), Hindi, Spanisch, Französisch,
+Arabisch, Bengalisch, Russisch, Portugiesisch, Urdu, Japanisch, Deutsch, Hebräisch,
+Niederländisch, Türkisch, Schwedisch, Dänisch, Norwegisch, Ukrainisch, Koreanisch,
+Italienisch, Polnisch, Vietnamesisch, Thai, Indonesisch, Griechisch, Tschechisch,
+Finnisch, Rumänisch, Ungarisch und Malaiisch.
+
+Die App startet in der Sprache Ihrer Uhr. Um sie zu ändern, verwenden Sie
+**Einstellungen → Sprache**. Die Namen der Tasten auf dieser Seite sind die der App in
+dieser Sprache.
 
 ## Ihre Daten
 
 ### Ist WristFishing privat?
 
-Ja. Ihre Fänge und Einstellungen bleiben auf Ihrer Uhr, und Bewegungsmesswerte werden
-niemals gespeichert oder gesendet. Siehe die [Datenschutzerklärung](../../privacy/de/).
+Ja. Ihre Fänge und Einstellungen bleiben auf Ihrer Uhr, und Bewegungsmesswerte werden nie
+gespeichert oder gesendet. Siehe die [Datenschutzerklärung](../../privacy/de/).
 
-### Wie fange ich von vorne an?
+### Wie fange ich von vorn an?
 
-**Settings → Reset progress**, dann **Erase**. Ihre Fische und Rekorde werden gelöscht;
-Ihre Einstellungen bleiben erhalten.
+**Einstellungen → Fortschritt löschen**, dann **Löschen**. Ihre Fische, Rekorde, Punkte und
+Ausrüstung werden gelöscht; Ihre Einstellungen bleiben erhalten.
 
-### Ich habe die App neu installiert, und meine Fische sind weg
+### Ich habe die App neu installiert und meine Fische sind weg
 
-Der Fortschritt liegt auf der Uhr, ohne Konto oder iCloud-Synchronisierung dahinter, daher
+Der Fortschritt liegt auf der Uhr, ohne Konto oder iCloud-Synchronisation dahinter, daher
 wird er beim Löschen der App entfernt. Ein Gerätebackup kann ihn zurückbringen, wenn Sie
 eine ganze Uhr wiederherstellen.
 
 ## Fehler und Funktionswünsche
 
-Bitte schreiben Sie an **ivnsjdev@gmail.com**. Am nützlichsten sind Fehlerberichte mit den
-oben unter [Kontakt](#contact) aufgeführten Angaben.
+Bitte schreiben Sie an **ivnsjdev@gmail.com**. Fehlerberichte mit den unter
+[Kontakt](#contact) oben aufgeführten Angaben sind am hilfreichsten.
 
 ## Nutzungsbedingungen
 
-WristFishing wird unter dem
+WristFishing wird im Rahmen des
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
-lizenziert. Der Kauf im App Store unterliegt zusätzlich den
+lizenziert. Für den Kauf im App Store gelten zusätzlich die
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Datenschutzerklärung

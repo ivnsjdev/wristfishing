@@ -2,182 +2,180 @@
 
 **Datum účinnosti:** 31. prosince 2026
 
-**Poslední aktualizace:** 31. prosince 2026
+**Poslední aktualizace:** 3. ledna 2027
 
-## Ve zkratce
+## Stručně
 
 WristFishing neshromažďuje ani nepřenáší vaše údaje. Je to hra pro Apple Watch bez
-vlastního síťového kódu: žádný server, žádný účet, žádná analytika, žádná reklama, žádné
-sledování a žádné SDK třetích stran. Vaše úlovky a nastavení se ukládají do vašich
-hodinek a zůstávají tam. Aplikace může číst pohybové senzory hodinek, aby švihnutí
-zápěstím nahodilo vlasec; toto čtení probíhá v hodinkách a nikdy se nikam neodesílá.
-Aplikace je placené stažení prodávané společností Apple a uvnitř není nic k zakoupení.
-Webové stránky, na které odkazuje, jsou tyto zásady ochrany osobních údajů a stránka
-podpory, a otevřou se jen tehdy, když na ně klepnete.
+vlastního síťového kódu: žádný server, žádný účet, žádná analytika, žádné reklamy, žádné
+sledování a žádné SDK třetích stran. Vaše úlovky a nastavení se ukládají do hodinek a
+zůstávají tam. Aplikace může číst pohybové senzory hodinek, aby švihnutí zápěstím nahodilo
+vlasec; toto čtení probíhá v hodinkách a nikdy se nikam neodesílá. Aplikace je placené
+stažení prodávané společností Apple a uvnitř není nic ke koupi. Webové stránky, na které
+odkazuje, jsou tyto zásady ochrany osobních údajů a stránka podpory a otevřou se jen tehdy,
+když na ně klepnete.
 
 ## Kdo jsme
 
-WristFishing („aplikace“) vyvíjí **IVAN CAYABYAB** („my“, „nás“).
+Aplikaci WristFishing („aplikace“) vyvíjí **IVAN CAYABYAB** („my“, „nás“).
 
-S jakýmkoli dotazem k těmto zásadám nebo k vašemu soukromí nás kontaktujte na adrese
-**ivnsjdev@gmail.com**.
+S jakoukoli otázkou k těmto zásadám nebo k ochraně vašeho soukromí nás kontaktujte na
+adrese **ivnsjdev@gmail.com**.
 
 ## Co WristFishing ukládá a kde
 
-Aby se uchoval váš postup, ukládá WristFishing do vlastního úložiště aplikace ve vašich
-hodinkách následující údaje. Nic z toho nikdy nedostáváme.
+Aby se zachoval váš postup, ukládá WristFishing do vlastního úložiště aplikace v hodinkách
+následující. My nic z toho nikdy nedostáváme.
 
 | Co WristFishing ukládá | Primární úložiště | Odesílá se nám automaticky? |
 | --- | --- | --- |
-| Vaše akvárium — u každého druhu chycené ryby: počet, největší velikost a datum a čas prvního úlovku | Ve vašich hodinkách | Ne |
-| Vaše součty — počet úlovků, počet rybářských relací a vaše nejlepší skóre v režimu Timed | Ve vašich hodinkách | Ne |
-| Vaše nastavení — Sound, Haptics, Controls, Sensitivity, Twist to reel a to, zda jste viděli výukového průvodce | Ve vašich hodinkách | Ne |
-| Kalibrace — jedno číslo: jak moc se vaše zápěstí hýbalo, když jste ho drželi v klidu | Ve vašich hodinkách | Ne |
+| Vaše akvárium, vedené zvlášť pro Pohodový, Na čas a Lovicí pruh — pro každý chycený druh ryby: počet, největší velikost a datum a čas prvního úlovku | V hodinkách | Ne |
+| Vaše součty — počet úlovků v každém z těchto režimů, počet rybářských výprav a vaše nejlepší skóre v režimu Na čas | V hodinkách | Ne |
+| Vaše vybavení — neutracené body a úrovně prutu a návnady | V hodinkách | Ne |
+| Vaše nastavení — Jazyk, Zvuk, Haptika, Ovládání, Citlivost, Navíjet otáčením, naposledy zvolený režim a to, zda jste viděli úvodního průvodce | V hodinkách | Ne |
 
 To je úplný seznam. Pokud aplikace někdy zjistí, že uložený postup nelze přečíst, odloží
-daný soubor ve vašich hodinkách stranou, místo aby ho přepsala. Neexistuje o vás žádný
-profil, žádný identifikátor ani záznam o používání. Nic z toho neshromažďujeme,
-neprodáváme, nepronajímáme ani nesdílíme. Zálohy zařízení řídí operační systém,
-WristFishing je nespouští.
+tento soubor v hodinkách stranou, místo aby ho přepsala. Neexistuje žádný profil o vás,
+žádný identifikátor ani záznam o používání. Nic z toho neshromažďujeme, neprodáváme,
+nepronajímáme ani nesdílíme. Zálohy zařízení řídí operační systém, WristFishing je
+nespouští.
 
 ## Pohybové senzory
 
-Když je **Controls** nastaveno na **Wrist + Crown**, čte WristFishing pohybové senzory
-hodinek (otáčení, náklon a pohyb) pouze pro tyto účely:
+Když je **Ovládání** nastaveno na **Zápěstí + korunka**, čte WristFishing pohybové senzory
+hodinek (rotaci, náklon a pohyb) pouze k těmto účelům:
 
-- rozpoznání švihnutí zápěstím, když jste připraveni nahodit
-- rozpoznání zvednutí zápěstí, když ryba zabere
-- měření otáčení zápěstí při navíjení, pokud je zapnuto **Twist to reel**
-- kalibrace, zatímco držíte zápěstí v klidu
+- rozpoznání švihnutí, když jste připraveni nahodit
+- rozpoznání zvednutí zápěstí, když ryba zabere nebo vyskočí
+- měření otáčení zápěstí během navíjení, pokud je zapnuto **Navíjet otáčením**
 
 Naměřené hodnoty se použijí na místě a zahodí. Nezaznamenávají se, neukládají se a
-nepřenášejí se. Jediné, co se uchová, je kalibrační číslo v tabulce výše. Senzory se
-zastaví, když je hra pozastavena a když se nečeká na žádné gesto.
+nepřenášejí se. Senzory se zastaví, když je hra pozastavená a když se nečeká na žádné gesto.
 
-Když je **Controls** nastaveno na **Crown + touch**, hra pohybové senzory nečte.
+Když je **Ovládání** nastaveno na **Korunka + dotyk**, hra pohybové senzory nečte.
 
-WristFishing nečte údaje o zdraví, kondici ani cvičení a nepočítá kroky ani nesleduje
-vaši aktivitu.
+WristFishing nečte údaje o zdraví, kondici ani cvičení, nepočítá kroky a nesleduje vaši
+aktivitu.
 
-## Režim Practice
+## Tréninkový režim
 
-Ryby chycené v režimu **Practice** se neukládají. Neobjeví se ve vašem akváriu a
+Ryby chycené v režimu **Trénink** se neukládají. Neobjeví se ve vašem akváriu a
 nezapočítávají se do vašich součtů.
 
-## Žádný účet, žádné přihlášení, žádný cloud
+## Žádný účet, žádné přihlašování, žádný cloud
 
 WristFishing nemá uživatelské účty a není se k čemu registrovat. Nežádá o e-mailovou
-adresu, telefonní číslo, datum narození ani jiné identifikační údaje účtu. Nepoužívá
-iCloud, CloudKit ani žádnou jinou vlastní synchronizační službu, takže vaše akvárium se
-mezi zařízeními nepřenáší. Je to samostatná aplikace pro hodinky bez doprovodné aplikace
-pro iPhone. Záloha zařízení prováděná operačním systémem může data aplikace WristFishing
-obsahovat, pokud jste se rozhodli zařízení zálohovat.
+adresu, telefonní číslo, datum narození ani žádnou jinou identitu účtu. Nepoužívá iCloud,
+CloudKit ani žádnou jinou vlastní synchronizační službu, takže vaše akvárium se mezi
+zařízeními nepřenáší. Je to samostatná aplikace pro hodinky bez doprovodné aplikace pro
+iPhone. Záloha zařízení vytvářená operačním systémem může data aplikace WristFishing
+obsahovat, pokud jste si zálohování zařízení zvolili.
 
 ## Oprávnění
 
 WristFishing nezobrazuje **žádné žádosti o oprávnění**. Nepřistupuje k fotoaparátu,
 knihovně fotek, mikrofonu, poloze, kontaktům, kalendáři, údajům o zdraví či cvičení,
-oznámením ani Siri. Výše popsané údaje o pohybu jsou jediná data ze senzorů, která
+oznámením ani Siri. Výše popsané pohybové hodnoty jsou jediná data ze senzorů, která
 používá.
 
 ## Nákupy
 
-WristFishing je **placené stažení**: cenu uvedenou v App Storu zaplatíte jednou, před
+WristFishing je **placené stažení**: cenu uvedenou v App Store zaplatíte jednou, ještě před
 instalací aplikace. Nejsou tu žádné nákupy v aplikaci, žádné předplatné, žádná zkušební
-verze, žádná reklama a nic, co by se obnovovalo nebo účtovalo později.
+doba, žádné reklamy a nic, co by se obnovovalo nebo účtovalo později.
 
-Nákup zpracovává výhradně Apple prostřednictvím App Storu. Samotná aplikace neobsahuje
-žádný nákupní kód. Nikdy nedostáváme přihlašovací údaje k vašemu účtu Apple, platební
-údaje, číslo karty ani fakturační adresu a neprovozujeme žádný nákupní server. Na
-zpracování ze strany Applu se vztahuje jeho oznámení
+Nákup zpracovává výhradně společnost Apple prostřednictvím App Store. Samotná aplikace
+neobsahuje žádný nákupní kód. Nikdy nedostáváme přihlašovací údaje k vašemu účtu Apple,
+platební údaje, číslo karty ani fakturační adresu a neprovozujeme žádný nákupní server. Na
+zpracování společností Apple se vztahuje oznámení
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/). Používání
-aplikace se řídí licenční smlouvou společnosti Apple
+aplikace se řídí dokumentem společnosti Apple
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
-a nákup v App Storu podmínkami
+a nákup v App Store dokumentem
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Náhodné úlovky nejsou hazard
 
-Která ryba zabere a jak je velká, se vybírá náhodně ve vašich hodinkách. Nikdy se nesází
-žádné peníze, měna ani předměty, nic nelze koupit a nic nemá peněžní hodnotu.
+Která ryba zabere, jak je velká a jak bojuje, se v hodinkách určuje náhodně. Nikdy se nic
+nesází. Body, které utrácíte v obchodě **Rybářské potřeby**, se získávají pouze chytáním
+ryb: nelze je koupit, vyměnit ani vyplatit a nic ve hře nemá žádnou peněžní hodnotu.
 
 ## Komunikace s podporou
 
-Pokud nám napíšete e-mail kvůli podpoře, obdržíme vaši e-mailovou adresu, vaši zprávu a
-případné údaje o zařízení, verzi aplikace, snímek obrazovky nebo jiné informace, které
-se rozhodnete přiložit. Použijeme je pouze k odpovědi, prošetření problému a vylepšení
-aplikace WristFishing. Neposílejte prosím informace, které k vašemu požadavku nejsou
+Pokud nám pošlete e-mail s žádostí o podporu, dostaneme vaši e-mailovou adresu, vaši zprávu
+a veškeré informace o zařízení a verzi aplikace, snímky obrazovky nebo další údaje, které se
+rozhodnete uvést. Použijeme je jen k tomu, abychom odpověděli, problém prošetřili a
+vylepšili WristFishing. Neposílejte prosím informace, které k vašemu požadavku nejsou
 potřeba.
 
-Tam, kde platí GDPR nebo GDPR Spojeného království, zpracováváme poštu pro podporu na
-základě našeho oprávněného zájmu odpovídat lidem, kteří nám píší, a opravovat problémy,
-které nahlásí.
+Tam, kde platí GDPR nebo UK GDPR, zpracováváme poštu pro podporu na základě našeho
+oprávněného zájmu odpovídat lidem, kteří nám píší, a odstraňovat problémy, které nahlásí.
 
-E-mail na podporu je dobrovolný a probíhá mimo WristFishing. Zpracovává ho váš
+E-mail pro podporu je dobrovolný a probíhá mimo WristFishing. Zpracovává ho váš
 poskytovatel e-mailu a společnost Google, která hostuje naši schránku podpory, podle
-[Zásad ochrany soukromí společnosti Google](https://policies.google.com/privacy).
-Poštovní servery Googlu se nacházejí ve Spojených státech, takže zpráva, kterou nám na
-podporu pošlete, se zpracovává tam. Zprávy pro podporu uchováváme nejvýše 24 měsíců, a
-déle jen tehdy, vyžaduje-li to právní, bezpečnostní nebo evidenční povinnost. O smazání
+dokumentu [Google Privacy Policy](https://policies.google.com/privacy). Poštovní servery
+společnosti Google se nacházejí ve Spojených státech, takže zpráva pro podporu, kterou nám
+pošlete, se zpracovává tam. Zprávy pro podporu uchováváme nejvýše 24 měsíců, déle jen
+tehdy, vyžaduje-li to právní povinnost, bezpečnost nebo povinnost vést záznamy. O smazání
 své korespondence s podporou nás můžete požádat e-mailem na níže uvedenou adresu.
 
 ## Externí odkazy
 
 WristFishing odkazuje na tyto zásady ochrany osobních údajů a na svou stránku podpory z
-**Settings → About**. Každá adresa je tam zobrazena také jako text, takže ji můžete
-zadat na jiném zařízení. Tyto stránky poskytuje služba GitHub Pages, která návštěvu
-zpracovává podle
-[Prohlášení o ochraně osobních údajů společnosti GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+**Nastavení → O aplikaci**. Každá adresa je tam zobrazena i jako text, takže ji můžete
+opsat na jiném zařízení. Tyto stránky poskytuje služba GitHub Pages, která návštěvu
+zpracovává podle dokumentu
+[GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 WristFishing k těmto odkazům nepřidává žádný identifikátor vás ani vaší kopie aplikace.
 
 ## Co NEDĚLÁME
 
-Abychom to řekli výslovně, WristFishing **ne**provádí nic z následujícího:
+Abychom to řekli výslovně, WristFishing **nedělá** následující:
 
-- neodesílá nikam vaše úlovky, skóre, nastavení, údaje o pohybu ani nic jiného —
+- neposílá nikam vaše úlovky, skóre, nastavení, pohybové hodnoty ani nic jiného —
   neobsahuje žádný vlastní síťový kód
-- nepoužívá služby analytiky, hlášení pádů ani telemetrie
-- neobsahuje reklamu ani reklamní identifikátory
-- nesleduje vás napříč aplikacemi či weby a nesdílí údaje se zprostředkovateli dat
-- nevytváří uživatelské účty a nevyžaduje e-mailovou adresu, telefonní číslo ani
-  přihlášení
+- nepoužívá služby pro analytiku, hlášení pádů ani telemetrii
+- neobsahuje reklamy ani reklamní identifikátory
+- nesleduje vás napříč aplikacemi či weby a nesdílí data se zprostředkovateli dat
+- nevytváří uživatelské účty a nevyžaduje e-mailovou adresu, telefonní číslo ani přihlášení
 - nesynchronizuje přes iCloud ani žádnou jinou vlastní cloudovou službu
 - nečte váš fotoaparát, fotky, mikrofon, kontakty, polohu, kalendář ani údaje o zdraví
-- nepoužívá vaše údaje k trénování modelů strojového učení
+- nepoužívá vaše data k trénování modelů strojového učení
 - neobsahuje žádné SDK třetích stran
 
-Štítek o ochraně soukromí aplikace WristFishing v App Storu to odráží: **Data Not
-Collected (žádné údaje se neshromažďují)**.
+Štítek ochrany soukromí aplikace WristFishing v App Store tomu odpovídá:
+**Data Not Collected (Žádné údaje se neshromažďují)**.
 
-## Uchovávání a mazání údajů
+## Uchovávání a mazání dat
 
-WristFishing uchovává vaše údaje, dokud je nesmažete.
+WristFishing uchovává vaše data, dokud je nesmažete.
 
-- **Vaše akvárium a rekordy:** použijte **Settings → Reset progress** a poté **Erase**.
-  Tím se smažou ryby, součty a nejlepší skóre. Nastavení zůstanou.
-- **Všechno:** smažte aplikaci z hodinek. Tím se odstraní data aplikace včetně nastavení
-  a případného souboru odloženého stranou jako nečitelný.
+- **Vaše akvárium a rekordy:** použijte **Nastavení → Smazat postup** a poté **Smazat**.
+  Tím se vymažou ryby, součty, nejlepší skóre, body a úrovně vybavení. Vaše nastavení
+  zůstane.
+- **Všechno:** smažte aplikaci z hodinek. Tím se odstraní data aplikace včetně vašeho
+  nastavení a všech souborů odložených stranou jako nečitelné.
 
-Žádná kopie na serveru nikde neexistuje. Zálohy zařízení spravujete samostatně vy a
-Apple a mohou stále obsahovat data aplikace; Apple vysvětluje, jak
+Žádná kopie na serveru nikde neexistuje. Zálohy zařízení spravujete odděleně vy a
+společnost Apple a mohou data aplikace stále obsahovat; Apple vysvětluje, jak
 [spravovat zálohy na iCloudu](https://support.apple.com/en-us/108922).
 
-E-maily na podporu jsou oddělené od dat aplikace. O smazání korespondence s podporou
-můžete požádat výše popsaným způsobem, s výjimkou informací, které musíme uchovat z
-právních, bezpečnostních nebo evidenčních důvodů.
+E-maily pro podporu jsou oddělené od dat aplikace. O smazání korespondence s podporou
+můžete požádat výše popsaným způsobem, s výhradou informací, které musíme uchovat z
+právních či bezpečnostních důvodů nebo kvůli vedení záznamů.
 
 ## Vaše práva
 
-Podle toho, kde žijete, můžete mít práva podle GDPR, GDPR Spojeného království,
-CCPA/CPRA nebo podobných zákonů — včetně práva na přístup ke svým osobním údajům, jejich
-opravu, export či smazání a práva nebýt diskriminováni za jejich uplatnění.
+V závislosti na tom, kde žijete, můžete mít práva podle GDPR, UK GDPR, CCPA/CPRA nebo
+podobných zákonů — včetně práva na přístup ke svým osobním údajům, jejich opravu, export
+nebo výmaz a práva nebýt za jejich uplatnění diskriminováni.
 
-U všeho uvnitř aplikace WristFishing uplatňujete tato práva přímo: vaše údaje jsou v
-úložišti aplikace ve vašich hodinkách, své akvárium v aplikaci vidíte a můžete ho
-smazat, a smazáním aplikace se odstraní. Nemáme žádnou kopii, kterou bychom mohli vaším
-jménem předložit, upravit nebo smazat. U korespondence s podporou, kterou jste nám
-poslali, nás kontaktujte a požádejte o přístup, opravu nebo smazání. Neprodáváme ani
-nesdílíme osobní údaje pro reklamní účely a nikdy jsme to nedělali.
+U všeho, co je uvnitř aplikace WristFishing, tato práva uplatňujete přímo: vaše data jsou v
+úložišti aplikace v hodinkách, své akvárium si můžete v aplikaci prohlédnout a vymazat a
+smazáním aplikace ho odstraníte. Nemáme žádnou kopii, kterou bychom mohli vaším jménem
+poskytnout, upravit nebo vymazat. U korespondence s podporou, kterou jste nám poslali, nás
+kontaktujte se žádostí o přístup, opravu nebo smazání. Osobní údaje neprodáváme ani
+nesdílíme pro reklamní účely a nikdy jsme to nedělali.
 
 Pokud se domníváte, že jsme nesplnili své povinnosti, můžete nás kontaktovat na výše
 uvedené adrese a máte právo podat stížnost u místního úřadu pro ochranu osobních údajů.
@@ -186,19 +184,18 @@ uvedené adrese a máte právo podat stížnost u místního úřadu pro ochranu
 
 WristFishing je hra pro širokou veřejnost, nikoli hra zaměřená na děti. Aplikace vědomě
 neshromažďuje osobní údaje od nikoho, včetně dětí mladších 13 let (nebo odpovídajícího
-minimálního věku v jejich zemi) — neshromažďuje je od nikoho. Není zde žádný chat,
-sdílení, sociální funkce, nákup v aplikaci ani reklama, jejichž prostřednictvím by bylo
-možné dítě oslovit. E-mail na podporu by měl jménem dítěte poslat rodič nebo zákonný
+minimálního věku v jejich zemi) — neshromažďuje je od nikoho. Není tu žádný chat, sdílení,
+sociální funkce, nákupy v aplikaci ani reklamy, jejichž prostřednictvím by bylo možné dítě
+oslovit. Jakýkoli e-mail pro podporu by měl jménem dítěte poslat rodič nebo zákonný
 zástupce.
 
 ## Změny těchto zásad
 
 Pokud se tyto zásady změní, aktualizujeme tuto stránku a upravíme výše uvedené datum
-„Poslední aktualizace“. Podstatné změny budou uvedeny také v poznámkách k vydání
-aplikace.
+„Poslední aktualizace“. Podstatné změny uvedeme také v poznámkách k vydání aplikace.
 
 ## Kontakt
 
-Dotazy, obavy nebo žádosti:
+Otázky, obavy nebo žádosti:
 
 **ivnsjdev@gmail.com**

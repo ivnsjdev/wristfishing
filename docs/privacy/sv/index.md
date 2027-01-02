@@ -1,202 +1,201 @@
 # Integritetspolicy för WristFishing
 
-**Gäller från:** 31 december 2026
+**Ikraftträdandedatum:** 31 december 2026
 
-**Senast uppdaterad:** 31 december 2026
+**Senast uppdaterad:** 3 januari 2027
 
 ## Kortversionen
 
-WristFishing samlar inte in eller överför dina data. Det är ett spel för Apple Watch utan
-någon egen nätverkskod: ingen server, inget konto, ingen analys, ingen reklam, ingen
-spårning och inget SDK från tredje part. Dina fångster och inställningar sparas på din
-klocka och stannar där. Appen kan läsa klockans rörelsesensorer så att en knyck med
-handleden kastar ut linan; den avläsningen sker på klockan och skickas aldrig någonstans.
-Appen är en betald nedladdning som säljs av Apple, utan något att köpa inuti den.
-Webbsidorna som den länkar till är den här integritetspolicyn och supportsidan, och de
+WristFishing samlar inte in och överför inte dina data. Det är ett spel för Apple Watch
+utan egen nätverkskod: ingen server, inget konto, ingen analys, ingen reklam, ingen
+spårning och inget SDK från tredje part. Dina fångster och inställningar sparas på
+klockan och stannar där. Appen kan läsa klockans rörelsesensorer så att en knyck med
+handleden kastar ut linan; den avläsningen sker på klockan och skickas aldrig
+någonstans. Appen är en betald hämtning som säljs av Apple, utan något att köpa inne i
+den. Webbsidorna den länkar till är den här integritetspolicyn och supportsidan, och de
 öppnas bara om du trycker på dem.
 
 ## Vilka vi är
 
 WristFishing (”appen”) är utvecklad av **IVAN CAYABYAB** (”vi”, ”oss”).
 
-Om du har någon fråga om den här policyn eller din integritet kan du kontakta oss på
-**ivnsjdev@gmail.com**.
+Om du har frågor om den här policyn eller din integritet, kontakta oss på **ivnsjdev@gmail.com**.
 
 ## Vad WristFishing lagrar, och var
 
 För att behålla dina framsteg sparar WristFishing följande i appens egen lagring på din
-klocka. Vi får aldrig något av det.
+klocka. Vi får aldrig del av något av det.
 
 | Vad WristFishing lagrar | Primär lagring | Skickas automatiskt till oss? |
 | --- | --- | --- |
-| Ditt akvarium — för varje fångad fisksort: antal, största storleken samt datum och tid för den första fångsten | På din klocka | Nej |
-| Dina totaler — antal fångster, antal fiskepass och ditt bästa Timed-resultat | På din klocka | Nej |
-| Dina inställningar — Sound, Haptics, Controls, Sensitivity, Twist to reel och om du har sett genomgången | På din klocka | Nej |
-| Kalibrering — ett enda tal: hur mycket din handled rörde sig medan du höll den stilla | På din klocka | Nej |
+| Ditt akvarium, sparat separat för Avslappnat, Tid och Fångststapel — för varje fångad fiskart: antal, största storlek samt datum och tid för första fångsten | På din klocka | Nej |
+| Dina totaler — antal fångster i vart och ett av de lägena, antal fisketurer och ditt bästa resultat i Tid | På din klocka | Nej |
+| Din utrustning — oanvända poäng samt nivåerna på ditt spö och bete | På din klocka | Nej |
+| Dina inställningar — Språk, Ljud, Haptik, Reglage, Känslighet, Vrid för att veva, det läge du senast valde och om du har sett introduktionen | På din klocka | Nej |
 
 Det är hela listan. Om appen någon gång upptäcker att de sparade framstegen inte går att
-läsa behåller den filen åt sidan på din klocka i stället för att skriva över den. Det finns
+läsa, lägger den undan filen på klockan i stället för att skriva över den. Det finns
 ingen profil om dig, ingen identifierare och ingen användningslogg. Vi samlar inte in,
 säljer, hyr ut eller delar något av detta. Säkerhetskopior av enheten styrs av
 operativsystemet och initieras inte av WristFishing.
 
 ## Rörelsesensorer
 
-När **Controls** är inställt på **Wrist + Crown** läser WristFishing klockans
-rörelsesensorer (rotation, lutning och rörelse) enbart för följande:
+Med **Reglage** inställt på **Handled + krona** läser WristFishing klockans
+rörelsesensorer (rotation, lutning och rörelse) endast för detta:
 
 - att märka en knyck när du är redo att kasta
-- att märka att du lyfter handleden när en fisk nappar
-- att mäta handledens vridning medan du vevar in, om **Twist to reel** är på
-- att kalibrera, medan du håller handleden stilla
+- att märka att du lyfter handleden när en fisk nappar eller hoppar
+- att mäta hur du vrider handleden medan du vevar, om **Vrid för att veva** är på
 
-Avläsningarna används direkt och kasseras. De registreras inte, sparas inte och överförs
-inte. Det enda som behålls är kalibreringstalet i tabellen ovan. Sensorerna stoppas när
-spelet är pausat och när ingen gest väntas.
+Avläsningarna används direkt och kastas sedan. De registreras inte, sparas inte och
+överförs inte. Sensorerna stoppas när spelet är pausat och när ingen gest väntas.
 
-När **Controls** är inställt på **Crown + touch** läser spelet inte rörelsesensorerna.
+Med **Reglage** inställt på **Krona + tryck** läser spelet inte rörelsesensorerna.
 
-WristFishing läser inte hälso-, konditions- eller träningsdata, och räknar inte steg och
-spårar inte din aktivitet.
+WristFishing läser inte hälso-, tränings- eller träningspassdata, och räknar inte steg
+eller spårar din aktivitet.
 
 ## Övningsläget
 
-Fiskar som fångas i **Practice** sparas inte. De visas inte i ditt akvarium och räknas inte
+Fisk som fångas i **Övning** sparas inte. Den visas inte i ditt akvarium och räknas inte
 in i dina totaler.
 
 ## Inget konto, ingen inloggning, inget moln
 
-WristFishing har inga användarkonton och det finns inget att registrera sig för. Appen ber
-inte om e-postadress, telefonnummer, födelsedatum eller någon annan kontoidentitet. Den
-använder inte iCloud, CloudKit eller någon annan egen synkroniseringstjänst, så ditt
-akvarium följer inte med mellan enheter. Det är en fristående klockapp utan någon
-tillhörande iPhone-app. Operativsystemets säkerhetskopia av enheten kan innehålla
-WristFishings data om du har valt att säkerhetskopiera enheten.
+WristFishing har inga användarkonton och det finns inget att registrera sig för. Appen
+ber inte om e-postadress, telefonnummer, födelsedatum eller någon annan kontoidentitet.
+Den använder inte iCloud, CloudKit eller någon annan egen synkroniseringstjänst, så ditt
+akvarium följer inte med mellan enheter. Det är en fristående klockapp utan tillhörande
+iPhone-app. Operativsystemets säkerhetskopia av enheten kan innehålla WristFishings data
+om du har valt att säkerhetskopiera enheten.
 
 ## Behörigheter
 
-WristFishing visar **inga behörighetsförfrågningar**. Appen har inte åtkomst till din
-kamera, ditt bildbibliotek, din mikrofon, plats, kontakter, kalender, hälso- eller
+WristFishing visar **inga behörighetsfrågor**. Appen kommer inte åt din kamera, ditt
+bildbibliotek, din mikrofon, din plats, dina kontakter, din kalender, dina hälso- eller
 träningsdata, notiser eller Siri. Rörelseavläsningarna som beskrivs ovan är de enda
 sensordata den använder.
 
 ## Köp
 
-WristFishing är en **betald nedladdning**: du betalar priset som visas i App Store, en
-gång, innan appen installeras. Det finns inga köp inuti appen, ingen prenumeration, ingen
+WristFishing är en **betald hämtning**: du betalar priset som visas på App Store, en
+gång, innan appen installeras. Det finns inga köp inom appen, ingen prenumeration, ingen
 provperiod, ingen reklam och inget som förnyas eller debiteras senare.
 
 Köpet hanteras helt av Apple via App Store. Själva appen innehåller ingen köpkod. Vi får
-aldrig uppgifterna till ditt Apple-konto, dina betalningsuppgifter, kortnummer eller
-faktureringsadress, och vi driver ingen köpserver. Apples behandling omfattas av Apples
-meddelande [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
+aldrig dina inloggningsuppgifter till Apple-kontot, betalningsuppgifter, kortnummer
+eller faktureringsadress, och vi driver ingen köpserver. Apples behandling omfattas av
+deras information
+[App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Användningen av appen regleras av Apples
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/),
-och köpet i App Store av
+och köpet på App Store av
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Slumpmässiga fångster är inte spel om pengar
 
-Vilken fisk som nappar, och dess storlek, väljs slumpmässigt på din klocka. Inga pengar,
-ingen valuta och inga föremål satsas någonsin, ingenting kan köpas och ingenting har något
-penningvärde.
+Vilken fisk som nappar, hur stor den är och hur den kämpar väljs slumpmässigt på din
+klocka. Ingenting satsas någonsin. Poängen du använder i **Fiskebutik** tjänas bara
+genom att fånga fisk: de kan inte köpas, bytas eller växlas in mot pengar, och ingenting
+i spelet har något penningvärde.
 
-## Kontakt med supporten
+## Supportkontakter
 
-Om du mejlar oss för support får vi din e-postadress, ditt meddelande och den information om
-enhet och appversion, de skärmbilder eller andra uppgifter som du väljer att ta med. Vi
-använder dem bara för att svara, undersöka problemet och förbättra WristFishing. Skicka
+Om du mejlar oss för support får vi din e-postadress, ditt meddelande och all
+information om enhet, appversion, skärmbilder eller annat som du väljer att ta med. Vi
+använder den bara för att svara, undersöka problemet och förbättra WristFishing. Skicka
 inte information som inte behövs för ditt ärende.
 
-Där GDPR eller UK GDPR gäller behandlar vi supportmejl med stöd av vårt berättigade intresse
-av att svara dem som skriver till oss och att åtgärda de problem de rapporterar.
+Där GDPR eller UK GDPR gäller hanterar vi supportmejl med stöd av vårt berättigade
+intresse av att svara dem som skriver till oss och att rätta till problemen de
+rapporterar.
 
 Att mejla supporten är frivilligt och sker utanför WristFishing. Mejlet behandlas av din
-e-postleverantör och av Google, som är värd för vår supportbrevlåda, enligt
+e-postleverantör och av Google, som driver vår supportbrevlåda, enligt
 [Googles integritetspolicy](https://policies.google.com/privacy). Googles e-postservrar
 finns i USA, så ett supportmeddelande som du skickar till oss behandlas där. Vi sparar
-supportmeddelanden i upp till 24 månader, och längre endast när en skyldighet som rör
-juridik, säkerhet eller dokumentation kräver det. Du kan be oss radera din
+supportmeddelanden i högst 24 månader, och längre endast när ett krav på grund av lag,
+säkerhet eller arkivering gör det nödvändigt. Du kan be oss radera din
 supportkorrespondens genom att mejla adressen nedan.
 
 ## Externa länkar
 
-WristFishing länkar till den här integritetspolicyn och till sin supportsida från
-**Settings → About**. Varje adress visas även som text där, så att du kan skriva in den på
-en annan enhet. Sidorna levereras av GitHub Pages, som hanterar besöket enligt
-[GitHubs integritetsmeddelande](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+WristFishing länkar till den här integritetspolicyn och till sin supportsida från **Inställningar → Om**.
+Varje adress visas även som text där, så att du kan skriva in den på en annan enhet.
+Sidorna visas via GitHub Pages, som hanterar besöket enligt
+[GitHubs sekretesspolicy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 WristFishing lägger inte till någon identifierare för dig eller ditt exemplar av appen i
-dessa länkar.
+länkarna.
 
 ## Vad vi INTE gör
 
-För att vara tydliga: WristFishing gör **inte** följande:
+För att vara tydliga: WristFishing gör **inte** något av följande:
 
-- skickar inte dina fångster, resultat, inställningar, rörelseavläsningar eller något annat
+- skickar dina fångster, resultat, inställningar, rörelseavläsningar eller något annat
   någonstans — appen innehåller ingen egen nätverkskod
-- använder inga tjänster för analys, kraschrapportering eller telemetri
-- innehåller ingen reklam och inga annonsidentifierare
-- spårar dig inte mellan appar eller webbplatser och delar inte data med datamäklare
-- skapar inga användarkonton och kräver ingen e-postadress, inget telefonnummer och ingen
-  inloggning
-- synkroniserar inte via iCloud eller någon annan egen molntjänst
-- läser inte din kamera, dina bilder, din mikrofon, dina kontakter, din plats, din kalender
+- använder tjänster för analys, kraschrapportering eller telemetri
+- innehåller reklam eller reklamidentifierare
+- spårar dig mellan appar eller webbplatser, eller delar data med datamäklare
+- skapar användarkonton eller kräver e-postadress, telefonnummer eller inloggning
+- synkroniserar via iCloud eller någon annan egen molntjänst
+- läser din kamera, dina bilder, din mikrofon, dina kontakter, din plats, din kalender
   eller dina hälsodata
-- använder inte dina data för att träna maskininlärningsmodeller
-- innehåller inget SDK från tredje part
+- använder dina data för att träna maskininlärningsmodeller
+- innehåller något SDK från tredje part
 
-WristFishings integritetsetikett i App Store speglar detta:
-**Data Not Collected (data samlas inte in)**.
+WristFishings integritetsetikett på App Store speglar detta: **Data Not Collected (inga data samlas in)**.
 
 ## Lagring och radering av data
 
 WristFishing behåller dina data tills du raderar dem.
 
-- **Ditt akvarium och dina rekord:** använd **Settings → Reset progress** och sedan
-  **Erase**. Det raderar fiskar, totaler och bästa resultat. Dina inställningar finns kvar.
-- **Allt:** ta bort appen från din klocka. Då tas appens data bort, inklusive dina
-  inställningar och eventuella filer som lagts åt sidan för att de inte gick att läsa.
+- **Ditt akvarium och dina rekord:** använd **Inställningar → Nollställ** och sedan **Radera**.
+  Det raderar fiskar, totaler, bästa resultat, poäng och utrustningsnivåer. Dina
+  inställningar finns kvar.
+- **Allt:** radera appen från klockan. Det tar bort appens data, inklusive dina
+  inställningar och eventuella filer som lagts undan som oläsliga.
 
-Det finns ingen kopia på någon server. Säkerhetskopior av enheten styrs separat av dig och
-Apple och kan fortfarande innehålla appdata; Apple förklarar hur du
-[hanterar säkerhetskopior i iCloud](https://support.apple.com/en-us/108922).
+Det finns ingen serverkopia någonstans. Säkerhetskopior av enheten styrs separat av dig
+och Apple och kan fortfarande innehålla appdata; Apple förklarar hur du
+[hanterar iCloud-säkerhetskopior](https://support.apple.com/en-us/108922).
 
-Supportmejl hålls åtskilda från appdata. Du kan begära att supportkorrespondens raderas
-enligt beskrivningen ovan, med undantag för information som vi måste behålla av juridiska
-skäl, säkerhetsskäl eller dokumentationsskäl.
+Supportmejl är separata från appdata. Du kan begära att supportkorrespondens raderas
+enligt beskrivningen ovan, med undantag för information som vi måste spara av juridiska
+skäl, säkerhetsskäl eller arkiveringsskäl.
 
 ## Dina rättigheter
 
-Beroende på var du bor kan du ha rättigheter enligt GDPR, UK GDPR, CCPA/CPRA eller liknande
-lagar — däribland rätten att få tillgång till, rätta, exportera eller radera dina
-personuppgifter, och rätten att inte diskrimineras för att du utövar dem.
+Beroende på var du bor kan du ha rättigheter enligt GDPR, UK GDPR, CCPA/CPRA eller
+liknande lagar — bland annat rätten att få tillgång till, rätta, exportera eller radera
+dina personuppgifter, och rätten att inte diskrimineras för att du utövar dem.
 
-För allt som finns i WristFishing utövar du dessa rättigheter direkt: dina data finns i
-appens lagring på din klocka, du kan se ditt akvarium i appen och radera det, och om du tar
-bort appen försvinner det. Vi har ingen kopia som vi kan ta fram, ändra eller radera åt
-dig. När det gäller supportkorrespondens som du har skickat till oss kan du kontakta oss för
-att begära tillgång, rättelse eller radering. Vi säljer eller delar inte personuppgifter för
-reklamändamål, och vi har aldrig gjort det.
+För allt inuti WristFishing utövar du dessa rättigheter direkt: dina data finns i appens
+lagring på klockan, du kan se ditt akvarium i appen och radera det, och om du raderar
+appen tas det bort. Vi har ingen kopia som vi kan lämna ut, ändra eller radera åt dig.
+När det gäller supportkorrespondens som du har skickat till oss, kontakta oss för att
+begära tillgång, rättelse eller radering. Vi säljer eller delar inte personuppgifter för
+reklam, och har aldrig gjort det.
 
-Om du anser att vi inte har uppfyllt våra skyldigheter kan du kontakta oss på adressen ovan,
-och du har rätt att lämna in ett klagomål till din lokala dataskyddsmyndighet.
+Om du anser att vi inte har uppfyllt våra skyldigheter kan du kontakta oss på adressen
+ovan, och du har rätt att lämna in ett klagomål till din lokala dataskyddsmyndighet.
 
 ## Barn
 
-WristFishing är ett spel för en allmän publik snarare än ett som riktar sig till barn. Appen
-samlar inte medvetet in personuppgifter från någon, inte heller från barn under 13 år (eller
-motsvarande lägsta ålder i deras land) — den samlar inte in några från någon alls. Det finns
-ingen chatt, delning, social funktion, köp inuti appen eller reklam genom vilka ett barn
-skulle kunna nås. En förälder eller vårdnadshavare bör skicka eventuella supportmejl åt ett
-barn.
+WristFishing är ett spel för en allmän publik och riktar sig inte särskilt till barn.
+Appen samlar inte medvetet in personuppgifter från någon, inklusive barn under 13 år
+(eller motsvarande lägsta ålder i deras land) — den samlar inte in några från någon. Det
+finns ingen chatt, delning, social funktion, köp inom appen eller reklam genom vilka ett
+barn skulle kunna nås. En förälder eller vårdnadshavare bör skicka eventuella
+supportmejl åt ett barn.
 
 ## Ändringar av den här policyn
 
-Om den här policyn ändras uppdaterar vi den här sidan och ändrar datumet för ”Senast
-uppdaterad” ovan. Väsentliga ändringar nämns även i appens versionsinformation.
+Om policyn ändras uppdaterar vi den här sidan och ändrar datumet ”Senast uppdaterad”
+ovan. Väsentliga ändringar nämns också i appens versionsinformation.
 
 ## Kontakt
 
-Frågor, funderingar eller förfrågningar:
+Frågor, synpunkter eller förfrågningar:
 
 **ivnsjdev@gmail.com**

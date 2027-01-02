@@ -2,7 +2,7 @@
 
 **Date d’entrée en vigueur :** 31 décembre 2026
 
-**Dernière mise à jour :** 31 décembre 2026
+**Dernière mise à jour :** 3 janvier 2027
 
 ## En bref
 
@@ -29,12 +29,12 @@ Pour conserver votre progression, WristFishing enregistre les éléments suivant
 l’espace de stockage propre à l’application, sur votre montre. Nous n’en recevons jamais
 aucun.
 
-| Ce que WristFishing enregistre | Stockage principal | Envoyé automatiquement à nous ? |
+| Ce que WristFishing enregistre | Stockage principal | Envoyé automatiquement à nous ? |
 | --- | --- | --- |
-| Votre aquarium — pour chaque espèce de poisson attrapée : le nombre, la plus grande taille, ainsi que la date et l’heure de la première prise | Sur votre montre | Non |
-| Vos totaux — nombre de prises, nombre de parties de pêche et votre meilleur score Timed | Sur votre montre | Non |
-| Vos réglages — Sound, Haptics, Controls, Sensitivity, Twist to reel, et le fait que vous ayez vu ou non le tutoriel | Sur votre montre | Non |
-| Étalonnage — un seul nombre : l’amplitude des mouvements de votre poignet pendant que vous le teniez immobile | Sur votre montre | Non |
+| Votre aquarium, conservé séparément pour Détente, Chrono et Barre de prise — pour chaque espèce de poisson attrapée : le nombre, la plus grande taille, ainsi que la date et l’heure de la première prise | Sur votre montre | Non |
+| Vos totaux — nombre de prises dans chacun de ces modes, nombre de parties de pêche et votre meilleur score Chrono | Sur votre montre | Non |
+| Votre matériel de pêche — les points non dépensés et les niveaux de votre canne et de votre appât | Sur votre montre | Non |
+| Vos réglages — Langue, Son, Retour haptique, Commandes, Sensibilité, Pivoter pour mouliner, le dernier mode que vous avez choisi, et le fait que vous ayez vu ou non le tutoriel | Sur votre montre | Non |
 
 La liste est complète. Si l’application constate un jour que votre progression enregistrée
 est illisible, elle met ce fichier de côté sur votre montre au lieu d’écrire par-dessus.
@@ -45,29 +45,27 @@ WristFishing.
 
 ## Capteurs de mouvement
 
-Lorsque **Controls** est réglé sur **Wrist + Crown**, WristFishing lit les capteurs de
-mouvement de votre montre (rotation, inclinaison et déplacement) uniquement pour :
+Lorsque **Commandes** est réglé sur **Poignet + couronne**, WristFishing lit les capteurs
+de mouvement de votre montre (rotation, inclinaison et déplacement) uniquement pour :
 
 - détecter un coup de poignet lorsque vous êtes prêt à lancer
-- détecter que vous levez le poignet lorsqu’un poisson mord
-- mesurer la torsion de votre poignet pendant que vous moulinez, si **Twist to reel** est
-  activé
-- effectuer l’étalonnage, pendant que vous tenez votre poignet immobile
+- détecter que vous levez le poignet lorsqu’un poisson mord ou saute
+- mesurer la torsion de votre poignet pendant que vous moulinez, si **Pivoter pour
+  mouliner** est activé
 
 Les mesures sont utilisées sur le moment puis supprimées. Elles ne sont ni consignées, ni
-enregistrées, ni transmises. La seule chose conservée est le nombre d’étalonnage du tableau
-ci-dessus. Les capteurs sont arrêtés lorsque le jeu est en pause et lorsqu’aucun geste
-n’est attendu.
+enregistrées, ni transmises. Les capteurs sont arrêtés lorsque le jeu est en pause et
+lorsqu’aucun geste n’est attendu.
 
-Lorsque **Controls** est réglé sur **Crown + touch**, le jeu ne lit pas les capteurs de
+Lorsque **Commandes** est réglé sur **Couronne + écran**, le jeu ne lit pas les capteurs de
 mouvement.
 
 WristFishing ne lit aucune donnée de santé, de forme ou d’entraînement, et ne compte pas
 vos pas ni ne suit votre activité.
 
-## Mode d’entraînement
+## Mode Entraînement
 
-Les poissons attrapés en mode **Practice** ne sont pas enregistrés. Ils n’apparaissent pas
+Les poissons attrapés en mode **Entraînement** ne sont pas enregistrés. Ils n’apparaissent pas
 dans votre aquarium et ne comptent pas dans vos totaux.
 
 ## Aucun compte, aucune connexion, aucun cloud
@@ -107,9 +105,10 @@ d’Apple, et l’achat sur l’App Store par les
 
 ## Les prises aléatoires ne sont pas un jeu d’argent
 
-Le poisson qui mord, ainsi que sa taille, sont choisis au hasard sur votre montre. Aucun
-argent, aucune monnaie ni aucun objet n’est jamais misé, rien ne peut être acheté et rien
-n’a de valeur monétaire.
+Le poisson qui mord, sa taille et la façon dont il se débat sont choisis au hasard sur
+votre montre. Rien n’est jamais misé. Les points que vous dépensez dans la **Boutique
+pêche** se gagnent uniquement en attrapant des poissons : ils ne peuvent pas être achetés,
+échangés ni convertis en argent, et rien dans le jeu n’a de valeur monétaire.
 
 ## Communications avec l’assistance
 
@@ -136,7 +135,7 @@ l’assistance en écrivant à l’adresse ci-dessous.
 ## Liens externes
 
 WristFishing contient un lien vers la présente politique de confidentialité et vers sa page
-d’assistance depuis **Settings → About**. Chaque adresse y est également affichée en texte,
+d’assistance depuis **Réglages → À propos**. Chaque adresse y est également affichée en texte,
 pour que vous puissiez la saisir sur un autre appareil. Ces pages sont hébergées par GitHub
 Pages, qui traite la visite selon la
 [Déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
@@ -168,9 +167,9 @@ L’étiquette de confidentialité de WristFishing sur l’App Store le reflète
 
 WristFishing conserve vos données jusqu’à ce que vous les supprimiez.
 
-- **Votre aquarium et vos records :** utilisez **Settings → Reset progress**, puis
-  **Erase**. Cela efface les poissons, les totaux et le meilleur score. Vos réglages sont
-  conservés.
+- **Votre aquarium et vos records :** utilisez **Réglages → Réinitialiser**, puis
+  **Effacer**. Cela efface les poissons, les totaux, le meilleur score, les points et les
+  niveaux de votre matériel de pêche. Vos réglages sont conservés.
 - **Tout :** supprimez l’application de votre montre. Cela supprime les données de
   l’application, y compris vos réglages et tout fichier mis de côté parce qu’il était
   illisible.

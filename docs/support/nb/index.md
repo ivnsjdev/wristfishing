@@ -1,10 +1,11 @@
 # Støtte for WristFishing
 
-**Sist oppdatert:** 31. desember 2026
+**Sist oppdatert:** 3. januar 2027
 
-WristFishing er et fiskespill for Apple Watch: kast ut, vent på napp, krok fisken og sveiv
-den inn. Det kjører på klokken alene og virker uten nett. Fangstene dine blir på klokken
-din — det er ingen konto, ingen server, ingen reklame, ingen analyse og ingen sporing.
+WristFishing er et fiskespill for Apple Watch: kast, vent på napp, sett kroken og kjør
+fisken inn. Det kjører på klokken alene og virker uten nett. Fangstene dine blir på
+klokken din — det finnes ingen konto, ingen server, ingen reklame, ingen analyse og
+ingen sporing.
 
 <a id="contact"></a>
 ## Kontakt
@@ -13,152 +14,195 @@ Den raskeste måten å nå oss på er e-post:
 
 **ivnsjdev@gmail.com**
 
-Vi prøver å svare innen 2–3 virkedager. Hjelp oss å hjelpe deg raskere ved å oppgi:
+Vi tar sikte på å svare innen 2–3 virkedager. For at vi skal kunne hjelpe deg raskere,
+ta gjerne med:
 
-- Apple Watch-modellen og watchOS-versjonen din (**Innstillinger → Generelt → Om** på
+- Apple Watch-modellen din og watchOS-versjonen (**Innstillinger → Generelt → Om** på
   klokken)
-- WristFishing-versjonen, som vises nederst i **Settings** i appen
-- innstillingen din for **Controls**, og hvilken modus og dam du var i
+- WristFishing-versjonen, som vises nederst i **Innstillinger** i appen
+- innstillingen din for **Styring**, ditt **Språk**, modusen og dammen du var i
 - hva du forventet skulle skje, og hva som skjedde i stedet
 
-## Vanlige spørsmål
+## Ofte stilte spørsmål
 
 ### Hva er inkludert?
 
-- Tolv fisker, fire i hver av tre dammer: **Lily Pond**, **Moss Lake** og **Moon Lagoon**
-- Fisk av typene **Common**, **Rare** og **Legendary**
-- Modusene **Relaxed**, **Timed 90s** og **Practice**
-- Et **Aquarium** som viser hva du har fanget, og den største fisken din
+- 21 fisker, sju i hver av tre dammer: **Vannliljedammen**, **Mosesjøen** og
+  **Månelagunen**
+- **Vanlig**, **Sjelden** og **Legendarisk** fisk
+- Modusene **Avslappet**, **På tid 90 s**, **Øving** og **Fangstfelt**
+- Et **Akvarium** som viser hva du har fanget, og den største fisken din
+- En **Fiskebutikk** der poeng fra fangstene dine kjøper bedre stang og agn
 
-### Hvilke enheter kreves?
+### Hvilke enheter trengs?
 
-En Apple Watch med **watchOS 10 eller nyere**. Ingen iPhone-app er nødvendig, og du kan
+Apple Watch med **watchOS 10 eller nyere**. Ingen iPhone-app er nødvendig, og du kan
 fiske uten telefonen eller internettforbindelse.
 
-### Hva koster det, og blir jeg belastet igjen?
+### Hva koster det, og vil jeg bli belastet igjen?
 
-Det er en betalt nedlasting til prisen som vises i App Store for landet ditt. Du betaler én
-gang. Det finnes ingen kjøp i appen, intet abonnement og ingen reklame. Du kan laste den ned
-igjen uten kostnad med den samme Apple-kontoen.
+Det er en betalt nedlasting, til prisen som vises i App Store for landet ditt. Du
+betaler én gang. Det finnes ingen kjøp i appen, intet abonnement og ingen reklame. Du
+kan laste det ned igjen uten kostnad med den samme Apple-kontoen.
 
 ### Hvordan får jeg refusjon?
 
-Apple håndterer all betaling i App Store, så vi kan ikke refundere selv. Hvis du har
-spørsmål om en belastning eller vil be om refusjon, bruker du
+Apple håndterer all fakturering i App Store, så vi kan ikke gi refusjon selv. Hvis du
+har spørsmål om en belastning eller vil be om refusjon, bruk
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
-## Fiske
+## Fisking
 
 ### Hvordan fanger jeg en fisk?
 
-1. **Kast:** trykk på **Cast** eller vannet, eller gi håndleddet et lite vrikk.
-2. **Vent** på napp. Du kjenner et prikk hvis **Haptics** er på.
-3. **Krok:** trykk på **Hook** eller vannet, eller løft håndleddet. Gjør du det for tidlig,
-   skremmer du bort fisken, og venter du for lenge, slipper den unna.
-4. **Sveiv inn:** vri på Digital Crown, eller trykk på **Reel**.
+1. **Kast:** trykk på **Kast** eller vannet, eller gjør et lite rykk med håndleddet.
+2. **Vent** på nappet. Du kjenner et prikk hvis **Haptikk** er på.
+3. **Krok:** trykk på **Krok** eller vannet, eller løft håndleddet. Gjør du det for
+   tidlig, skremmer du bort fisken, og venter du for lenge, slipper den unna.
+4. **Sveiv inn:** fyll ringen rundt skjermen. Vri på Digital Crown, hold på skjermen,
+   tegn sirkler på den med en finger, eller trykk på **Sveiv inn**.
 
-På klokker som støtter Dobbelttrykk med watchOS 11 eller nyere, trykker bevegelsen på
-hovedknappen.
+På klokker som støtter Double Tap med watchOS 11 eller nyere, trykker det på hovedknappen.
 
-### Hva betyr de to søylene?
+### Fisken kjemper imot. Hva skal jeg gjøre?
 
-Søylen med fisken viser hvor langt du har sveivet inn. Søylen med lynet viser spenningen i
-snøret. Når den blir rød, bør du ta det med ro: ved svært høy spenning gir sveivingen
-ingenting, og i **Timed 90s** kan snøret ryke. Snøret glir også sakte tilbake mens du hviler.
+| På skjermen | Hva du skal gjøre |
+| --- | --- |
+| **Hold eller vri på kronen** | Sveiv jevnt |
+| **Sveiv hardt!** | Sveiv raskere til feltet fylles og blir grønt |
+| **Stopp! La den løpe** | Slutt å sveive |
+| **Den hopper! Trykk!** | Trykk, eller løft håndleddet |
+| **For fort!** | Slakk av før snøret ryker |
 
-### Hva er forskjellen på modusene?
+Vanlig fisk trekker. Sjelden fisk løper også. Legendarisk fisk hopper også, og kan gå
+rett fra ett trekk til det neste.
 
-- **Relaxed** gir deg omtrent 2 sekunder til å kroke et napp, og snøret ryker ikke.
-- **Timed 90s** er en 90-sekunders runde om poeng, med raskere napp, kortere tid til å kroke
-  og et snøre som kan ryke. Den beste poengsummen din lagres.
-- **Practice** gir deg 4 sekunder til å kroke. Ingenting du fanger, lagres.
+### Hvorfor røk snøret mitt?
+
+Å sveive mens en fisk løper, eller å sveive for fort mens den blir sliten, belaster
+snøret. En rød stolpe viser belastningen, og når den er full, ryker snøret. I **Øving**
+ryker snøret aldri. En bedre stang bremser belastningen.
+
+### Hvordan virker Fangstfelt?
+
+Velg **Fangstfelt** under **Modus** på skjermen **Dammer**. Hold på skjermen for å heve
+feltet og slipp for å senke det, eller vri på Digital Crown. Hold feltet på fisken til
+sidemåleren er full; tømmes måleren, slipper fisken unna. Sjeldnere fisk svømmer raskere
+og gir deg et mindre felt.
+
+### Hvordan skiller modusene seg?
+
+| Modus | Tid til å sette kroken ved napp | Merknader |
+| --- | --- | --- |
+| **Avslappet** | omtrent 2 sekunder | Et bommet hopp koster deg litt snøre |
+| **På tid 90 s** | 1,5 sekunder | En runde på 90 sekunder om poeng, med raskere napp og kortere kamper. Et bommet hopp gjør at du mister fisken. Din beste poengsum lagres |
+| **Øving** | 4 sekunder | Ingenting du fanger, lagres |
+| **Fangstfelt** | omtrent 2 sekunder | En annen type kamp, beskrevet ovenfor |
+
+**Avslappet**, **På tid 90 s** og **Fangstfelt** har hvert sitt akvarium og låser opp
+sine egne dammer. Poeng og fiskeutstyr deles mellom dem.
 
 ### Hvordan låser jeg opp de andre dammene?
 
-**Moss Lake** åpnes etter 5 lagrede fangster og **Moon Lagoon** etter 12. Fangster i Practice
-teller ikke.
+**Mosesjøen** åpnes etter 5 fangster og **Månelagunen** etter 12, telt separat i
+**Avslappet**, **På tid 90 s** og **Fangstfelt**. Fangster i Øving teller ikke, men
+Øving åpner alle dammer du allerede har låst opp i en annen modus.
 
-### Hvordan velges fiskene? Hjelper det å kaste hardere?
+### Hva gjør Fiskebutikk?
 
-Fisken velges tilfeldig når den napper. Et kraftigere vrikk forbedrer oddsen litt:
+Hver fangst gir poeng: sjeldnere og større fisk gir mer. Bruk dem på tre nivåer hver av
+**Stang** (kortere kamper, mindre belastning på snøret, større fangstfelt) og **Agn**
+(sjelden og legendarisk fisk biter oftere). Poeng kan ikke kjøpes for penger.
 
-| Kast | Common | Rare | Legendary |
+### Hvordan velges fisken? Hjelper det å kaste hardere?
+
+Fisken trekkes tilfeldig når den biter. Et kraftigere rykk forbedrer oddsen litt. Uten
+oppgraderinger av agnet:
+
+| Kast | Vanlig | Sjelden | Legendarisk |
 | --- | --- | --- | --- |
-| Lett vrikk | 84% | 14% | 2% |
-| Middels vrikk, eller et trykk | 76% | 20% | 4% |
-| Kraftig vrikk | 68% | 25% | 7% |
+| Svakt rykk | 84% | 14% | 2% |
+| Middels rykk, eller et trykk | 76% | 20% | 4% |
+| Kraftig rykk | 68% | 25% | 7% |
 
-Størrelsen er tilfeldig innenfor intervallet for den fisken. Å se samme fisk flere ganger på
-rad er normalt med tilfeldige valg. Ingenting kan kjøpes for å endre oddsen.
+Hvert **Agn**-nivå flytter 9 poeng fra Vanlig til de andre: 6 til Sjelden og 3 til
+Legendarisk. Størrelsen på en fisk er tilfeldig innenfor artens spenn.
 
 ## Styring
 
 ### Må jeg bevege håndleddet?
 
-Nei. Crown og berøring virker alltid. For å slå av bevegelsesstyring setter du
-**Settings → Controls** til **Crown + touch**.
+Nei. Kronen og berøring virker alltid. Slå av bevegelse ved å sette
+**Innstillinger → Styring** til **Krone + trykk**.
 
-### Vrikket eller løftet mitt blir ikke registrert
+### Rykket eller løftet mitt registreres ikke
 
-- Sjekk at **Settings → Controls** er **Wrist + Crown**.
-- Øk **Settings → Sensitivity** til **High**.
-- Trykk på **Recalibrate** og hold håndleddet i ro til det står **All set**.
-- Gjør vrikket kort, og stopp så. Gange eller en langsom vending tolkes ikke som et kast.
+- Sjekk at **Innstillinger → Styring** er **Håndledd + krone**.
+- Øk **Innstillinger → Følsomhet** til **Høy**.
+- Gjør rykket kort og stopp deretter. Gange eller en langsom vridning leses ikke som et
+  kast.
 
-### Den kaster eller kroker ved et uhell
+### Det kaster eller setter kroken ved et uhell
 
-Sett **Sensitivity** til **Low**, eller velg **Crown + touch**.
+Sett **Følsomhet** til **Lav**, eller velg **Krone + trykk**.
 
-### Kan jeg sveive inn ved å vri håndleddet?
+### Kan jeg sveive ved å vri håndleddet?
 
-Ja. Slå på **Settings → Twist to reel**, som vises med **Wrist + Crown**.
+Ja. Slå på **Innstillinger → Vri for å sveive**, som vises med **Håndledd + krone**.
 
-### Hvordan setter jeg spillet på pause?
+### Hvordan setter jeg på pause?
 
-Trykk på pauseknappen øverst til venstre. Spillet settes også på pause når appen ikke lenger
-er i forgrunnen. Pauseskjermen har **Resume**, **Restart** og **Quit**.
+Trykk på pauseknappen øverst til venstre. Spillet settes også på pause når appen ikke
+lenger er i forgrunnen. Pauseskjermen har **Fortsett**, **Start på nytt** og
+**Avslutt**.
 
 ## Innstillinger, lyd og tilgjengelighet
 
 ### Jeg hører ingen lyd
 
-Sjekk at **Sound** er på i appen, og at klokken ikke er i Stille modus.
+Sjekk at **Lyd** er på i appen, og at klokken ikke er i stille modus.
 
 ### Kan jeg slå av vibrasjonen?
 
-Ja: **Settings → Haptics**.
+Ja: **Innstillinger → Haptikk**.
 
 ### Støttes Reduser bevegelse?
 
-Når Reduser bevegelse er på, står dammen stille der den ellers ville drevet, og fangstkortet
+Med Reduser bevegelse på står dammen stille der den ellers ville drevet, og fangstkortet
 vises uten bobler eller hopp.
 
 ### Hvilke språk støttes?
 
-Engelsk.
+32: engelsk, kinesisk (forenklet og tradisjonell), hindi, spansk, fransk, arabisk,
+bengali, russisk, portugisisk, urdu, japansk, tysk, hebraisk, nederlandsk, tyrkisk,
+svensk, dansk, norsk, ukrainsk, koreansk, italiensk, polsk, vietnamesisk, thai,
+indonesisk, gresk, tsjekkisk, finsk, rumensk, ungarsk og malayisk.
+
+Appen starter på klokkens språk. Bytt språk under **Innstillinger → Språk**.
+Knappenavnene på denne siden er de appen bruker på dette språket.
 
 ## Dataene dine
 
 ### Er WristFishing privat?
 
-Ja. Fangstene og innstillingene dine blir på klokken din, og bevegelsesavlesninger lagres
-eller sendes aldri. Se [personvernerklæringen](../../privacy/nb/).
+Ja. Fangstene og innstillingene dine blir på klokken din, og bevegelsesavlesninger
+lagres eller sendes aldri. Se [Personvernerklæringen](../../privacy/nb/).
 
 ### Hvordan begynner jeg på nytt?
 
-**Settings → Reset progress**, og deretter **Erase**. Fiskene og rekordene dine slettes;
-innstillingene dine beholdes.
+**Innstillinger → Nullstill fremdrift**, og deretter **Slett**. Fisk, rekorder, poeng og
+fiskeutstyr slettes; innstillingene dine blir værende.
 
 ### Jeg installerte på nytt, og fiskene mine er borte
 
-Fremgangen ligger på klokken, uten noen konto eller iCloud-synkronisering bak, så når du
-sletter appen, fjernes den. En sikkerhetskopi av enheten kan få den tilbake når du
-gjenoppretter en hel klokke.
+Fremdriften ligger på klokken, uten konto eller iCloud-synkronisering bak, så når du
+sletter appen, fjernes den. En sikkerhetskopi av enheten kan hente den tilbake når du
+gjenoppretter hele klokken.
 
 ## Feil og ønsker om funksjoner
 
-Send en e-post til **ivnsjdev@gmail.com**. Feilrapporter med opplysningene som er nevnt under
-[Kontakt](#contact) ovenfor, er mest nyttige.
+Send e-post til **ivnsjdev@gmail.com**. Feilrapporter med opplysningene listet opp under
+[Kontakt](#contact) ovenfor er de mest nyttige.
 
 ## Vilkår for bruk
 

@@ -2,212 +2,209 @@
 
 **Hatálybalépés dátuma:** 2026. december 31.
 
-**Utolsó frissítés:** 2026. december 31.
+**Utolsó frissítés:** 2027. január 3.
 
 ## Röviden
 
-A WristFishing nem gyűjti és nem továbbítja az Ön adatait. Apple Watchra készült játék,
-amelynek nincs saját hálózati kódja: nincs szerver, nincs fiók, nincs analitika, nincs
-hirdetés, nincs követés, és nincs harmadik féltől származó SDK. A fogásai és a
-beállításai az órájára kerülnek mentésre, és ott is maradnak. Az alkalmazás olvashatja
-az óra mozgásérzékelőit, hogy egy csuklórándítás bedobja a zsinórt; ez a kiolvasás az
-órán történik, és soha nem küldi el sehová. Az alkalmazás az Apple által értékesített
-fizetős letöltés, amelyen belül nincs semmi megvásárolható. Az általa hivatkozott
-weboldalak a jelen adatvédelmi irányelvek és a támogatási oldal, és csak akkor nyílnak
-meg, ha rájuk koppint.
+A WristFishing nem gyűjti és nem továbbítja az adataidat. Apple Watchra készült játék,
+saját hálózati kód nélkül: nincs szerver, nincs fiók, nincs analitika, nincs hirdetés,
+nincs követés, és nincs harmadik féltől származó SDK. A fogásaid és a beállításaid az
+órádon tárolódnak, és ott is maradnak. Az app olvashatja az órád mozgásérzékelőit, hogy
+egy csuklómozdulattal bedobhasd a zsinórt; ez a beolvasás az órán történik, és soha nem
+küldjük el sehová. Az app az Apple által értékesített fizetős letöltés, amelyen belül
+nincs mit megvásárolni. Az appból hivatkozott weboldalak ez az adatvédelmi irányelv és a
+támogatási oldal, és csak akkor nyílnak meg, ha rájuk koppintasz.
 
 ## Kik vagyunk
 
-A WristFishing (a továbbiakban: „az alkalmazás”) fejlesztője **IVAN CAYABYAB** („mi”,
-„minket”).
+A WristFishing („az app”) fejlesztője: **IVAN CAYABYAB** („mi”).
 
-Ha kérdése van az irányelvekkel vagy az adatai védelmével kapcsolatban, írjon nekünk az
+Ha kérdésed van ezzel az irányelvvel vagy az adataid védelmével kapcsolatban, írj nekünk a
 **ivnsjdev@gmail.com** címre.
 
 ## Mit tárol a WristFishing, és hol
 
-Az előrehaladása megőrzéséhez a WristFishing a következőket menti az alkalmazás saját
-tárhelyére az óráján. Ezekből soha semmit nem kapunk meg.
+Hogy megmaradjon a haladásod, a WristFishing a következőket menti az app saját tárhelyére
+az órádon. Ezek közül soha semmit nem kapunk meg.
 
-| Amit a WristFishing tárol | Elsődleges tárolóhely | Automatikusan elküldi nekünk? |
+| Mit tárol a WristFishing | Elsődleges tárhely | Automatikusan elküldi nekünk? |
 | --- | --- | --- |
-| Az akváriuma — minden kifogott halfajnál: a darabszám, a legnagyobb méret, valamint az első fogás dátuma és időpontja | Az óráján | Nem |
-| Az összesítései — a fogások száma, a horgászatok száma és a legjobb Timed pontszáma | Az óráján | Nem |
-| A beállításai — Sound, Haptics, Controls, Sensitivity, Twist to reel, valamint az, hogy látta-e az oktatóanyagot | Az óráján | Nem |
-| Kalibrálás — egyetlen szám: mennyit mozgott a csuklója, miközben mozdulatlanul tartotta | Az óráján | Nem |
+| Az akváriumod, külön a Nyugodt, az Időre és a Fogósáv módhoz — minden kifogott halfajnál: hány darab, a legnagyobb méret, valamint az első fogás dátuma és időpontja | Az órádon | Nem |
+| Az összesítéseid — a fogások száma az egyes módokban, a horgászatok száma és a legjobb Időre pontszámod | Az órádon | Nem |
+| A felszerelésed — az el nem költött pontok, valamint a botod és a csalid szintje | Az órádon | Nem |
+| A beállításaid — Nyelv, Hang, Haptika, Irányítás, Érzékenység, Csavarással tekerés, a legutóbb választott mód, és hogy láttad-e már az oktatóprogramot | Az órádon | Nem |
 
-Ez a teljes lista. Ha az alkalmazás valaha olvashatatlannak találja a mentett
-előrehaladást, azt a fájlt félreteszi az óráján, ahelyett hogy felülírná. Nincs Önről
-profil, azonosító vagy használati napló. Mindezekből semmit nem gyűjtünk, nem adunk el,
-nem adunk bérbe és nem osztunk meg. Az eszköz biztonsági mentéseit az operációs rendszer
-kezeli, nem a WristFishing indítja el őket.
+Ez a teljes lista. Ha az app valaha olvashatatlannak találja a mentett haladást, azt a
+fájlt félreteszi az órádon, ahelyett hogy felülírná. Nincs rólad profil, nincs azonosító,
+és nincs használati napló. Mindebből semmit nem gyűjtünk, nem adunk el, nem adunk bérbe és
+nem osztunk meg. Az eszköz biztonsági mentéseit az operációs rendszer kezeli, nem a
+WristFishing indítja.
 
 ## Mozgásérzékelők
 
-Ha a **Controls** beállítása **Wrist + Crown**, a WristFishing kizárólag az alábbiakhoz
-olvassa az óra mozgásérzékelőit (elforgatás, döntés és mozgás):
+Ha az **Irányítás** beállítása **Csukló + korona**, a WristFishing kizárólag a következő
+célokra olvassa az órád mozgásérzékelőit (elforgatás, döntés és mozgás):
 
-- a csuklórándítás észlelése, amikor készen áll a bedobásra
-- a csukló felemelésének észlelése, amikor kapása van
-- a csukló csavarásának mérése tekerés közben, ha a **Twist to reel** be van kapcsolva
-- kalibrálás, miközben mozdulatlanul tartja a csuklóját
+- a csuklómozdulat észlelése, amikor készen állsz a dobásra
+- a csukló felemelésének észlelése, amikor a hal harap vagy ugrik
+- a csuklód csavarásának mérése tekerés közben, ha a **Csavarással tekerés** be van
+  kapcsolva
 
-A mért értékeket azonnal felhasználja, majd elveti. Nem rögzíti, nem menti és nem
-továbbítja őket. Az egyetlen megőrzött adat a fenti táblázatban szereplő kalibrációs
-szám. Az érzékelők leállnak, amikor a játék szünetel, és amikor nem vár semmilyen
+A mért értékeket az app azonnal felhasználja, majd eldobja. Nem rögzíti, nem menti és nem
+továbbítja őket. Az érzékelők leállnak, amikor a játék szünetel, és amikor az app nem vár
 mozdulatra.
 
-Ha a **Controls** beállítása **Crown + touch**, a játék nem olvassa a mozgásérzékelőket.
+Ha az **Irányítás** beállítása **Korona + érintés**, a játék nem olvassa a
+mozgásérzékelőket.
 
 A WristFishing nem olvas egészségügyi, fitnesz- vagy edzésadatokat, nem számolja a
-lépéseit, és nem követi a tevékenységét.
+lépéseidet, és nem követi a tevékenységedet.
 
-## Practice mód
+## Gyakorlás mód
 
-A **Practice** módban fogott halak nem kerülnek mentésre. Nem jelennek meg az
-akváriumában, és nem számítanak bele az összesítésekbe.
+A **Gyakorlás** módban fogott halak nem mentődnek el. Nem jelennek meg az akváriumodban, és
+nem számítanak bele az összesítéseidbe.
 
 ## Nincs fiók, nincs bejelentkezés, nincs felhő
 
 A WristFishingben nincsenek felhasználói fiókok, és nincs mire regisztrálni. Nem kér
-e-mail-címet, telefonszámot, születési dátumot vagy más fiókazonosító adatot. Nem
-használ iCloudot, CloudKitet vagy más saját szinkronizálási szolgáltatást, így az
-akváriuma nem kerül át az eszközök között. Önálló óraalkalmazás, társ iPhone-alkalmazás
-nélkül. Az operációs rendszer által készített eszközmentés tartalmazhatja a WristFishing
-adatait, ha úgy döntött, hogy biztonsági mentést készít az eszközről.
+e-mail-címet, telefonszámot, születési dátumot vagy más, fiókhoz tartozó azonosító adatot.
+Nem használ iCloudot, CloudKitet vagy bármilyen más saját szinkronizálási szolgáltatást,
+így az akváriumod nem kerül át egyik eszközről a másikra. Önálló óraalkalmazás, kísérő
+iPhone-app nélkül. Az eszközöd operációs rendszer által készített biztonsági mentése
+tartalmazhatja a WristFishing adatait, ha úgy döntöttél, hogy biztonsági mentést készítesz
+az eszközről.
 
 ## Engedélyek
 
-A WristFishing **semmilyen engedélykérést nem jelenít meg**. Nem fér hozzá a
-kamerájához, fotótárához, mikrofonjához, tartózkodási helyéhez, névjegyeihez,
-naptárához, egészségügyi vagy edzésadataihoz, értesítéseihez vagy a Sirihez. A fent
-leírt mozgásadatok az egyetlen érzékelőadatok, amelyeket használ.
+A WristFishing **nem jelenít meg engedélykérő üzenetet**. Nem fér hozzá a kamerádhoz, a
+fotótáradhoz, a mikrofonodhoz, a tartózkodási helyedhez, a névjegyeidhez, a naptáradhoz, az
+egészségügyi vagy edzésadataidhoz, az értesítésekhez vagy Sirihez. Az app csak a fent
+leírt mozgásadatokat használja az érzékelők adatai közül.
 
 ## Vásárlások
 
-A WristFishing **fizetős letöltés**: az App Store-ban feltüntetett árat egyszer fizeti
-ki, az alkalmazás telepítése előtt. Nincs alkalmazáson belüli vásárlás, előfizetés,
-próbaidőszak, hirdetés, és semmi, ami megújulna vagy később kerülne felszámításra.
+A WristFishing **fizetős letöltés**: az App Store-ban feltüntetett árat egyszer fizeted
+ki, az app telepítése előtt. Nincs appon belüli vásárlás, nincs előfizetés, nincs
+próbaidőszak, nincs hirdetés, és nincs semmi, ami megújulna vagy később kerülne
+felszámításra.
 
-A vásárlást teljes egészében az Apple dolgozza fel az App Store-on keresztül. Maga az
-alkalmazás nem tartalmaz vásárlási kódot. Soha nem kapjuk meg az Apple-fiókja
-bejelentkezési adatait, fizetési adatait, kártyaszámát vagy számlázási címét, és nem
-üzemeltetünk vásárlási szervert. Az Apple általi adatkezelésre az Apple
-[App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
-tájékoztatója vonatkozik. Az alkalmazás használatára az Apple
+A vásárlást teljes egészében az Apple dolgozza fel az App Store-on keresztül. Maga az app
+nem tartalmaz vásárlási kódot. Soha nem kapjuk meg az Apple-fiókod hitelesítő adatait, a
+fizetési adataidat, a kártyaszámodat vagy a számlázási címedet, és nem üzemeltetünk
+vásárlási szervert. Az Apple adatkezelésére az
+[App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/) tájékoztató
+vonatkozik. Az app használatára az Apple
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 dokumentuma, az App Store-beli vásárlásra pedig az
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
-irányadó.
+az irányadó.
 
 ## A véletlenszerű fogás nem szerencsejáték
 
-Hogy melyik hal kap rá, és mekkora, azt az óráján véletlenszerűen sorsolja ki az
-alkalmazás. Soha nem tesznek fel tétként pénzt, fizetőeszközt vagy tárgyat, semmit nem
-lehet vásárolni, és semminek nincs pénzbeli értéke.
+Azt, hogy melyik hal harap, mekkora, és hogyan küzd, véletlenszerűen dönti el az órád.
+Soha semmit nem teszel fel tétként. A **Horgászboltban** elkölthető pontokat kizárólag
+halfogással lehet megszerezni: nem lehet őket megvenni, elcserélni vagy pénzre váltani, és
+a játékban semminek nincs pénzbeli értéke.
 
-## Kapcsolattartás a támogatással
+## Kapcsolattartás az ügyfélszolgálattal
 
-Ha támogatásért e-mailt küld nekünk, megkapjuk az e-mail-címét, az üzenetét, valamint az
-Ön által mellékelni kívánt eszközadatokat, alkalmazásverziót, képernyőképet vagy egyéb
-információt. Ezeket kizárólag a válaszadásra, a probléma kivizsgálására és a
-WristFishing fejlesztésére használjuk. Kérjük, ne küldjön olyan információt, amely a
-kéréséhez nem szükséges.
+Ha e-mailben kérsz támogatást, megkapjuk az e-mail-címedet, az üzenetedet, valamint az
+eszközre és az app verziójára vonatkozó adatokat, képernyőfotókat vagy más információkat,
+amelyeket úgy döntesz, hogy mellékelsz. Ezeket kizárólag arra használjuk, hogy
+válaszoljunk, kivizsgáljuk a problémát és fejlesszük a WristFishinget. Kérjük, ne küldj
+olyan információt, amely nem szükséges a kérésedhez.
 
 Ahol a GDPR vagy az egyesült királyságbeli GDPR alkalmazandó, a támogatási leveleket
-azon jogos érdekünk alapján kezeljük, hogy válaszoljunk a nekünk íróknak, és kijavítsuk
-az általuk jelzett problémákat.
+azon jogos érdekünk alapján kezeljük, hogy válaszoljunk a nekünk íróknak, és kijavítsuk az
+általuk jelzett problémákat.
 
-A támogatási e-mail küldése nem kötelező, és a WristFishingen kívül történik. Az
-üzenetet az Ön e-mail-szolgáltatója és a támogatási postafiókunkat üzemeltető Google
-dolgozza fel a [Google Adatvédelmi irányelvei](https://policies.google.com/privacy)
-szerint. A Google levelezőszerverei az Egyesült Államokban találhatók, ezért a nekünk
-küldött támogatási üzenetet ott dolgozzák fel. A támogatási üzeneteket legfeljebb 24
-hónapig őrizzük meg, ennél tovább csak akkor, ha jogi, biztonsági vagy nyilvántartási
-kötelezettség megköveteli. Az alábbi címre küldött e-mailben kérheti támogatási
-levelezésének törlését.
+A támogatási e-mail nem kötelező, és a WristFishingen kívül történik. Az e-mail-szolgáltatód
+és a Google dolgozza fel, amely a támogatási postafiókunkat üzemelteti, a
+[Google adatvédelmi irányelvei](https://policies.google.com/privacy) szerint. A Google
+levelezőszerverei az Egyesült Államokban találhatók, így a nekünk küldött támogatási
+üzenetet ott dolgozzák fel. A támogatási üzeneteket legfeljebb 24 hónapig őrizzük meg, és
+csak akkor tovább, ha jogi, biztonsági vagy nyilvántartási kötelezettség ezt megköveteli. A
+támogatási levelezésed törlését az alábbi címre küldött e-mailben kérheted.
 
 ## Külső hivatkozások
 
-A WristFishing a **Settings → About** menüpontból hivatkozik a jelen adatvédelmi
-irányelvekre és a támogatási oldalára. Mindkét cím szövegként is megjelenik ott, így
-beírhatja egy másik eszközön. Ezeket az oldalakat a GitHub Pages szolgálja ki, amely a
+A WristFishing a **Beállítások → Névjegy** menüből hivatkozik erre az adatvédelmi
+irányelvre és a támogatási oldalára. Mindkét cím ott szövegként is látható, így egy másik
+eszközön is beírhatod. Ezeket az oldalakat a GitHub Pages szolgálja ki, amely a
 látogatást a
 [GitHub adatvédelmi nyilatkozata](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
-szerint kezeli. A WristFishing nem fűz ezekhez a hivatkozásokhoz semmilyen, Önre vagy az
-alkalmazás Ön által használt példányára vonatkozó azonosítót.
+szerint kezeli. A WristFishing nem ad ezekhez a hivatkozásokhoz sem rád, sem az app általad
+használt példányára vonatkozó azonosítót.
 
 ## Amit NEM teszünk
 
 Hogy egyértelmű legyen, a WristFishing **nem**:
 
-- küldi el sehová a fogásait, pontszámait, beállításait, mozgásadatait vagy bármi mást —
-  nincs benne saját hálózati kód
-- használ analitikai, összeomlás-jelentő vagy telemetriai szolgáltatásokat
-- tartalmaz hirdetéseket vagy hirdetési azonosítókat
-- követi Önt alkalmazásokon vagy weboldalakon át, és nem oszt meg adatokat
-  adatkereskedőkkel
-- hoz létre felhasználói fiókokat, és nem kér e-mail-címet, telefonszámot vagy
-  bejelentkezést
-- szinkronizál iCloudon vagy más saját felhőszolgáltatáson keresztül
-- olvassa a kameráját, fotóit, mikrofonját, névjegyeit, tartózkodási helyét, naptárát
-  vagy egészségügyi adatait
-- használja az adatait gépi tanulási modellek betanítására
+- küldi el sehová a fogásaidat, pontszámaidat, beállításaidat, a mozgásérzékelők adatait
+  vagy bármi mást — nem tartalmaz saját hálózati kódot
+- használ analitikai, összeomlás-jelentő vagy telemetriai szolgáltatást
+- tartalmaz hirdetést vagy hirdetési azonosítót
+- követ téged appokon vagy weboldalakon át, és nem oszt meg adatot adatkereskedőkkel
+- hoz létre felhasználói fiókot, és nem kér e-mail-címet, telefonszámot vagy bejelentkezést
+- szinkronizál iCloudon vagy bármely más saját felhőszolgáltatáson keresztül
+- olvassa a kamerádat, fotóidat, mikrofonodat, névjegyeidet, tartózkodási helyedet,
+  naptáradat vagy egészségügyi adataidat
+- használja az adataidat gépi tanulási modellek betanítására
 - tartalmaz harmadik féltől származó SDK-t
 
-A WristFishing App Store-beli adatvédelmi címkéje ezt tükrözi: **Data Not Collected (nem
-történik adatgyűjtés)**.
+A WristFishing App Store-beli adatvédelmi címkéje ezt tükrözi:
+**Data Not Collected (nem gyűjt adatokat)**.
 
 ## Adatmegőrzés és törlés
 
-A WristFishing addig őrzi meg az adatait, amíg nem törli őket.
+A WristFishing addig őrzi meg az adataidat, amíg nem törlöd őket.
 
-- **Az akváriuma és a rekordjai:** használja a **Settings → Reset progress**, majd az
-  **Erase** lehetőséget. Ez törli a halakat, az összesítéseket és a legjobb pontszámot.
-  A beállításai megmaradnak.
-- **Minden:** törölje az alkalmazást az órájáról. Ez eltávolítja az alkalmazás adatait,
-  a beállításait és az olvashatatlanként félretett fájlokat is.
+- **Az akváriumod és a rekordjaid:** használd a **Beállítások → Haladás törlése**, majd a
+  **Törlés** lehetőséget. Ez törli a halakat, az összesítéseket, a legjobb pontszámot, a
+  pontokat és a felszerelés szintjeit. A beállításaid megmaradnak.
+- **Minden:** töröld az appot az órádról. Ez eltávolítja az app adatait, beleértve a
+  beállításaidat és az olvashatatlanként félretett fájlokat is.
 
-Szerveren sehol nem létezik másolat. Az eszköz biztonsági mentéseit Ön és az Apple külön
-kezeli, és ezek továbbra is tartalmazhatnak alkalmazásadatokat; az Apple leírja, hogyan
-lehet [kezelni az iCloud biztonsági mentéseket](https://support.apple.com/en-us/108922).
+Sehol nem létezik szerveren tárolt másolat. Az eszköz biztonsági mentéseit te és az Apple
+külön kezelitek, és ezek még tartalmazhatják az app adatait; az Apple leírja, hogyan lehet
+[kezelni az iCloud biztonsági mentéseket](https://support.apple.com/en-us/108922).
 
-A támogatási e-mailek elkülönülnek az alkalmazás adataitól. A támogatási levelezés
-törlését a fent leírtak szerint kérheti, kivéve azokat az információkat, amelyeket jogi,
-biztonsági vagy nyilvántartási okokból meg kell őriznünk.
+A támogatási e-mailek elkülönülnek az app adataitól. A támogatási levelezés törlését a fent
+leírt módon kérheted, az olyan információk kivételével, amelyeket jogi, biztonsági vagy
+nyilvántartási okokból meg kell őriznünk.
 
-## Az Ön jogai
+## A jogaid
 
-Lakóhelyétől függően jogai lehetnek a GDPR, az egyesült királyságbeli GDPR, a CCPA/CPRA
-vagy hasonló jogszabályok alapján — ideértve a személyes adataihoz való hozzáférés, azok
-helyesbítése, exportálása vagy törlése jogát, valamint azt a jogot, hogy e jogok
-gyakorlása miatt ne érje hátrányos megkülönböztetés.
+Lakóhelyedtől függően jogaid lehetnek a GDPR, az egyesült királyságbeli GDPR, a CCPA/CPRA
+vagy hasonló törvények alapján — beleértve a jogot a személyes adataidhoz való
+hozzáféréshez, azok helyesbítéséhez, exportálásához vagy törléséhez, valamint azt a jogot,
+hogy ne érjen hátrányos megkülönböztetés e jogok gyakorlása miatt.
 
-Mindazzal kapcsolatban, ami a WristFishingben található, ezeket a jogokat közvetlenül
-gyakorolja: az adatai az alkalmazás tárhelyén, az óráján vannak, az akváriumát
-megtekintheti és törölheti az alkalmazásban, az alkalmazás törlése pedig eltávolítja
-azt. Nincs nálunk olyan másolat, amelyet az Ön nevében kiadhatnánk, módosíthatnánk vagy
-törölhetnénk. A nekünk küldött támogatási levelezés esetében forduljon hozzánk, ha
-hozzáférést, helyesbítést vagy törlést kér. Nem adunk el és nem osztunk meg személyes
-adatokat hirdetési célból, és soha nem is tettünk ilyet.
+Mindannál, ami a WristFishingen belül van, ezeket a jogokat közvetlenül gyakorolhatod: az
+adataid az app tárhelyén, az órádon vannak, az akváriumodat megtekintheted az appban és
+törölheted, az app törlése pedig eltávolítja. Nincs nálunk olyan másolat, amelyet a
+nevedben kiadhatnánk, módosíthatnánk vagy törölhetnénk. A nekünk küldött támogatási
+levelezés esetén vedd fel velünk a kapcsolatot, ha hozzáférést, helyesbítést vagy törlést
+szeretnél kérni. Nem adunk el és nem osztunk meg személyes adatokat hirdetési célból, és
+soha nem is tettük.
 
-Ha úgy gondolja, hogy nem teljesítettük kötelezettségeinket, a fenti címen kapcsolatba
-léphet velünk, és joga van panaszt tenni a helyi adatvédelmi hatóságnál.
+Ha úgy gondolod, hogy nem teljesítettük a kötelezettségeinket, a fenti címen
+kapcsolatba léphetsz velünk, és jogod van panaszt tenni a helyi adatvédelmi hatóságnál.
 
 ## Gyermekek
 
-A WristFishing általános közönségnek szóló játék, nem kifejezetten gyermekeknek készült.
-Az alkalmazás tudatosan senkitől nem gyűjt személyes adatokat, a 13 év alatti (vagy az
-országukban ennek megfelelő alsó korhatár alatti) gyermekektől sem — senkitől nem gyűjt
-ilyet. Nincs benne csevegés, megosztás, közösségi funkció, alkalmazáson belüli vásárlás
-vagy hirdetés, amelyen keresztül egy gyermek elérhető lenne. A gyermek nevében a
-támogatási e-mailt szülőnek vagy gondviselőnek kell elküldenie.
+A WristFishing az általános közönségnek szóló játék, nem kifejezetten gyermekeknek készült.
+Az app tudatosan senkitől nem gyűjt személyes adatot, a 13 év alatti (vagy az országukban
+érvényes, ennek megfelelő alsó korhatár alatti) gyermekektől sem — senkitől sem gyűjt.
+Nincs csevegés, megosztás, közösségi funkció, appon belüli vásárlás vagy hirdetés, amelyen
+keresztül egy gyermeket el lehetne érni. A gyermek nevében a támogatási e-mailt egy szülő
+vagy gondviselő küldje el.
 
-## Az irányelvek módosításai
+## Az irányelv módosításai
 
-Ha ezek az irányelvek megváltoznak, frissítjük ezt az oldalt, és módosítjuk a fenti
-„Utolsó frissítés” dátumot. A lényeges változásokat az alkalmazás kiadási
-megjegyzéseiben is jelezzük.
+Ha ez az irányelv változik, frissítjük ezt az oldalt, és módosítjuk a fenti „Utolsó
+frissítés” dátumát. A lényeges változásokat az app kiadási megjegyzéseiben is jelezzük.
 
 ## Kapcsolat
 

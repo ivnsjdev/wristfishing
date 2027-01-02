@@ -1,9 +1,9 @@
-# WristFishing-tuki
+# WristFishingin tuki
 
-**Päivitetty viimeksi:** 31. joulukuuta 2026
+**Päivitetty viimeksi:** 3. tammikuuta 2027
 
 WristFishing on kalastuspeli Apple Watchille: heitä, odota tärppiä, tartuta kala ja
-kelaa se ylös. Se toimii pelkässä kellossa ja ilman verkkoyhteyttä. Saaliisi pysyvät
+väsytä se ylös. Se toimii pelkässä kellossa ja ilman verkkoyhteyttä. Saaliisi pysyvät
 kellossasi — ei tiliä, ei palvelinta, ei mainontaa, ei analytiikkaa eikä seurantaa.
 
 <a id="contact"></a>
@@ -13,165 +13,205 @@ Nopeimmin tavoitat meidät sähköpostilla:
 
 **ivnsjdev@gmail.com**
 
-Pyrimme vastaamaan 2–3 arkipäivän kuluessa. Jotta voimme auttaa sinua nopeammin, kerro:
+Pyrimme vastaamaan 2–3 arkipäivän kuluessa. Jotta voimme auttaa nopeammin, liitä mukaan:
 
 - Apple Watchisi malli ja watchOS-versio (kellossa **Asetukset → Yleiset → Tietoja**)
-- WristFishingin versio, joka näkyy sovelluksessa **Settings**-näkymän alareunassa
-- **Controls**-asetuksesi sekä tila ja lampi, jossa olit
+- WristFishingin versio, joka näkyy sovelluksessa **Asetukset**-näkymän alareunassa
+- **Ohjaus**-asetuksesi, **Kieli**, tila ja lampi, jossa olit
 - mitä odotit tapahtuvan ja mitä tapahtui sen sijaan
 
 ## Usein kysytyt kysymykset
 
 ### Mitä peli sisältää?
 
-- Kaksitoista kalaa, neljä kussakin kolmesta lammesta: **Lily Pond**, **Moss Lake** ja
-  **Moon Lagoon**
-- **Common**-, **Rare**- ja **Legendary**-kaloja
-- **Relaxed**-, **Timed 90s**- ja **Practice**-tilat
-- **Aquarium**, joka näyttää pyytämäsi kalat ja suurimman kalasi
+- 21 kalaa, seitsemän kussakin kolmesta lammesta: **Lummelampi**, **Sammaljärvi** ja
+  **Kuulaguuni**
+- **Yleinen**-, **Harvinainen**- ja **Legendaarinen**-kaloja
+- Tilat **Rento**, **Aika 90 s**, **Harjoitus** ja **Saalispalkki**
+- **Akvaario**, joka näyttää, mitä olet saanut, ja suurimman kalasi
+- **Kalastuskauppa**, jossa saaliista saaduilla pisteillä ostetaan parempi vapa ja
+  syötti
 
 ### Mitä laitteita se vaatii?
 
 Apple Watchin, jossa on **watchOS 10 tai uudempi**. iPhone-sovellusta ei tarvita, ja
 voit kalastaa ilman puhelinta tai internetyhteyttä.
 
-### Paljonko se maksaa, ja veloitetaanko minua uudelleen?
+### Mitä se maksaa, ja veloitetaanko minulta uudelleen?
 
-Se on maksullinen lataus maasi App Storessa näkyvään hintaan. Maksat kerran. Sovelluksen
-sisäisiä ostoja, tilausta tai mainontaa ei ole. Voit ladata sen uudelleen maksutta
-samalla Apple-tilillä.
+Se on maksullinen lataus, jonka hinta näkyy maasi App Storessa. Maksat kerran.
+Sovelluksen sisäisiä ostoja, tilausta tai mainontaa ei ole. Voit ladata sen uudelleen
+maksutta samalla Apple-tilillä.
 
 ### Miten saan hyvityksen?
 
-Apple hoitaa kaiken App Store -laskutuksen, joten emme voi itse antaa hyvityksiä. Jos
-haluat selvittää veloitusta tai pyytää hyvitystä, käytä osoitetta
+Apple hoitaa kaiken App Storen laskutuksen, joten emme voi itse myöntää hyvityksiä. Jos
+haluat kysyä veloituksesta tai pyytää hyvitystä, käytä osoitetta
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 ## Kalastus
 
 ### Miten saan kalan?
 
-1. **Heitä:** napauta **Cast**-painiketta tai vettä, tai heilauta rannettasi kevyesti.
-2. **Odota** tärppiä. Tunnet napautuksen, jos **Haptics** on päällä.
-3. **Tartuta:** napauta **Hook**-painiketta tai vettä, tai nosta rannettasi. Liian
-   aikaisin tehtynä kala säikähtää pois, ja liian pitkään odottaessa se pääsee karkuun.
-4. **Kelaa:** kierrä Digital Crownia tai napauta **Reel**.
+1. **Heitto:** napauta **Heitä** tai vettä, tai näpäytä kevyesti rannettasi.
+2. **Odota** tärppiä. Tunnet napautuksen, jos **Haptiikka** on päällä.
+3. **Vastaisku:** napauta **Tartu** tai vettä, tai nosta rannettasi. Liian aikainen isku
+   säikäyttää kalan, ja liian pitkä odotus päästää sen karkuun.
+4. **Kelaus:** täytä näyttöä kiertävä rengas. Kierrä Digital Crownia, pidä näyttöä
+   painettuna, pyöritä sormea näytöllä tai napauta **Kelaa**.
 
-Kelloissa, jotka tukevat Double Tapia watchOS 11:ssä tai uudemmassa, ele painaa
-pääpainiketta.
+Kelloissa, jotka tukevat kaksoisnapautusta ja joissa on watchOS 11 tai uudempi, se
+painaa pääpainiketta.
 
-### Mitä kaksi palkkia tarkoittavat?
+### Kala pistää vastaan. Mitä teen?
 
-Kalapalkki näyttää, kuinka pitkälle olet kelannut. Salamapalkki on siiman kireys. Kun se
-muuttuu punaiseksi, hellitä: hyvin suurella kireydellä kelaaminen ei tuota mitään, ja
-**Timed 90s** -tilassa siima voi katketa. Siima myös luisuu hitaasti takaisin, kun
-lepäät.
+| Näytöllä | Mitä tehdä |
+| --- | --- |
+| **Pidä tai kierrä kruunua** | Kelaa tasaisesti |
+| **Kelaa lujaa!** | Kelaa nopeammin, kunnes palkki täyttyy ja muuttuu vihreäksi |
+| **Seis! Anna uida** | Lopeta kelaaminen |
+| **Se hyppäsi! Napauta!** | Napauta tai nosta rannettasi |
+| **Liian nopeasti!** | Hellitä ennen kuin siima katkeaa |
+
+Yleiset kalat vetävät. Harvinaiset kalat myös ryntäävät. Legendaariset kalat myös
+hyppäävät, ja ne voivat siirtyä suoraan liikkeestä seuraavaan.
+
+### Miksi siimani katkesi?
+
+Kelaaminen kalan rynnätessä tai liian nopea kelaaminen kalan väsyessä rasittaa siimaa.
+Punainen palkki näyttää rasituksen, ja kun se täyttyy, siima katkeaa.
+**Harjoitus**-tilassa siima ei katkea koskaan. Parempi vapa hidastaa rasitusta.
+
+### Miten Saalispalkki toimii?
+
+Valitse **Saalispalkki** kohdassa **Tila** **Lammet**-näkymässä. Pidä näyttöä painettuna
+nostaaksesi palkkia ja päästä irti laskeaksesi sitä, tai kierrä Digital Crownia. Pidä
+palkki kalan kohdalla, kunnes sivumittari on täynnä; jos mittari tyhjenee, kala pääsee
+karkuun. Harvinaisemmat kalat uivat nopeammin ja jättävät sinulle pienemmän palkin.
 
 ### Miten tilat eroavat toisistaan?
 
-- **Relaxed** antaa noin 2 sekuntia aikaa tartuttaa kala, eikä siima katkea.
-- **Timed 90s** on 90 sekunnin pistekierros, jossa tärpit tulevat nopeammin,
-  tartutusaika on lyhyempi ja siima voi katketa. Paras pistemääräsi säilytetään.
-- **Practice** antaa 4 sekuntia aikaa tartuttaa. Mitään pyytämääsi ei tallenneta.
+| Tila | Aika tartuttaa tärpin jälkeen | Huomioita |
+| --- | --- | --- |
+| **Rento** | noin 2 sekuntia | Huomaamatta jäänyt hyppy maksaa hieman siimaa |
+| **Aika 90 s** | 1,5 sekuntia | 90 sekunnin pistekierros, jossa tärpit tulevat nopeammin ja taistelut ovat lyhyempiä. Huomaamatta jääneeseen hyppyyn menetät kalan. Paras tuloksesi säilytetään |
+| **Harjoitus** | 4 sekuntia | Mitään saalista ei tallenneta |
+| **Saalispalkki** | noin 2 sekuntia | Erilainen taistelu, kuvattu yllä |
+
+Tiloilla **Rento**, **Aika 90 s** ja **Saalispalkki** on kullakin oma akvaarionsa, ja ne
+avaavat omat lampensa. Pisteet ja varusteet ovat niiden yhteisiä.
 
 ### Miten avaan muut lammet?
 
-**Moss Lake** avautuu 5 tallennetun saaliin jälkeen ja **Moon Lagoon** 12 jälkeen.
-Practice-saaliita ei lasketa.
+**Sammaljärvi** aukeaa 5 saaliin ja **Kuulaguuni** 12 saaliin jälkeen, laskettuina
+erikseen tiloissa **Rento**, **Aika 90 s** ja **Saalispalkki**. Harjoitus-tilan saaliita
+ei lasketa, mutta Harjoitus avaa kaikki lammet, jotka olet jo avannut toisessa tilassa.
+
+### Mitä Kalastuskaupassa tehdään?
+
+Jokainen saalis tuottaa pisteitä: harvinaisemmista ja suuremmista kaloista saa enemmän.
+Käytä ne kolmeen **Vapa**-tasoon (lyhyemmät taistelut, vähemmän siiman rasitusta,
+suurempi saalispalkki) ja kolmeen **Syötti**-tasoon (harvinaiset ja legendaariset kalat
+nappaavat useammin). Pisteitä ei voi ostaa rahalla.
 
 ### Miten kalat valitaan? Auttaako kovempi heitto?
 
-Kala arvotaan sillä hetkellä, kun se nappaa. Voimakkaampi heilautus parantaa
-mahdollisuuksia hieman:
+Kala arvotaan, kun se nappaa. Voimakkaampi näpäytys parantaa todennäköisyyksiä hieman.
+Ilman syöttipäivityksiä:
 
-| Heitto | Common | Rare | Legendary |
+| Heitto | Yleinen | Harvinainen | Legendaarinen |
 | --- | --- | --- | --- |
-| Kevyt heilautus | 84% | 14% | 2% |
-| Keskivahva heilautus tai napautus | 76% | 20% | 4% |
-| Voimakas heilautus | 68% | 25% | 7% |
+| Kevyt näpäytys | 84% | 14% | 2% |
+| Keskivahva näpäytys tai napautus | 76% | 20% | 4% |
+| Voimakas näpäytys | 68% | 25% | 7% |
 
-Kalan koko on satunnainen kyseisen lajin vaihteluvälillä. Saman kalan näkeminen useita
-kertoja peräkkäin on satunnaisissa arvonnoissa tavallista. Mitään ei voi ostaa
-todennäköisyyksien muuttamiseksi.
+Jokainen **Syötti**-taso siirtää 9 prosenttiyksikköä Yleinen-luokasta muille: 6
+Harvinainen-luokkaan ja 3 Legendaarinen-luokkaan. Kalan koko arvotaan sen kokohaarukan
+sisältä.
 
 ## Ohjaus
 
-### Täytyykö minun liikuttaa rannettani?
+### Täytyykö minun liikuttaa rannetta?
 
-Ei. Crown ja kosketus toimivat aina. Voit poistaa liikkeen käytöstä asettamalla
-**Settings → Controls** -asetukseksi **Crown + touch**.
+Ei. Kruunu ja kosketus toimivat aina. Poista liikeohjaus käytöstä valitsemalla
+**Asetukset → Ohjaus** -kohdassa **Kruunu + kosketus**.
 
-### Heilautustani tai nostoani ei havaita
+### Näpäytystäni tai nostoani ei huomata
 
-- Tarkista, että **Settings → Controls** on **Wrist + Crown**.
-- Nosta **Settings → Sensitivity** -asetus arvoon **High**.
-- Napauta **Recalibrate** ja pidä rannettasi paikallaan, kunnes näkyy **All set**.
-- Tee heilautus lyhyesti ja pysähdy sitten. Kävelyä tai hidasta kääntöä ei tulkita
+- Varmista, että **Asetukset → Ohjaus** on **Ranne + kruunu**.
+- Nosta **Asetukset → Herkkyys** arvoon **Korkea**.
+- Tee näpäytys lyhyenä ja pysäytä sitten. Kävelyä tai hidasta kääntöä ei tulkita
   heitoksi.
 
-### Se heittää tai tartuttaa vahingossa
+### Se heittää tai tarttuu vahingossa
 
-Aseta **Sensitivity** arvoon **Low** tai valitse **Crown + touch**.
+Aseta **Herkkyys** arvoon **Matala** tai valitse **Kruunu + kosketus**.
 
-### Voinko kelata kiertämällä rannettani?
+### Voinko kelata kiertämällä rannetta?
 
-Kyllä. Ota käyttöön **Settings → Twist to reel**, joka näkyy **Wrist + Crown**
--asetuksen kanssa.
+Kyllä. Ota käyttöön **Asetukset → Kelaa kiertämällä**, joka näkyy, kun valittuna on
+**Ranne + kruunu**.
 
 ### Miten keskeytän pelin?
 
-Napauta taukopainiketta vasemmassa yläkulmassa. Peli menee tauolle myös, kun sovellus ei
-ole enää etualalla. Taukonäytössä ovat **Resume**, **Restart** ja **Quit**.
+Napauta taukopainiketta vasemmassa yläkulmassa. Peli keskeytyy myös, kun sovellus ei
+enää ole etualalla. Taukonäytössä ovat **Jatka**, **Aloita alusta** ja **Lopeta**.
 
 ## Asetukset, ääni ja käyttöapu
 
 ### En kuule ääntä
 
-Tarkista, että **Sound** on päällä sovelluksessa ja että kellosi ei ole äänettömässä
+Varmista, että **Äänet** on päällä sovelluksessa ja että kellosi ei ole äänettömässä
 tilassa.
 
 ### Voinko poistaa värinän käytöstä?
 
-Kyllä: **Settings → Haptics**.
+Kyllä: **Asetukset → Haptiikka**.
 
 ### Tuetaanko Vähennä liikettä -asetusta?
 
-Kun Vähennä liikettä on päällä, lampimaisema pysyy paikallaan siellä, missä se muuten
-liikkuisi, ja saaliskortti ilmestyy ilman kuplia tai hyppyä.
+Kun Vähennä liikettä on päällä, lampinäkymä pysyy paikallaan siinä, missä se muuten
+lipuisi, ja saaliskortti ilmestyy ilman kuplia tai hyppyä.
 
 ### Mitä kieliä se tukee?
 
-Englantia.
+32: englanti, kiina (yksinkertaistettu ja perinteinen), hindi, espanja, ranska, arabia,
+bengali, venäjä, portugali, urdu, japani, saksa, heprea, hollanti, turkki, ruotsi,
+tanska, norja, ukraina, korea, italia, puola, vietnam, thai, indonesia, kreikka, tšekki,
+suomi, romania, unkari ja malaiji.
+
+Sovellus käynnistyy kellosi kielellä. Voit vaihtaa sen kohdassa **Asetukset → Kieli**.
+Tämän sivun painikkeiden nimet ovat samat kuin sovelluksessa tällä kielellä.
 
 ## Tietosi
 
 ### Onko WristFishing yksityinen?
 
 Kyllä. Saaliisi ja asetuksesi pysyvät kellossasi, eikä liikelukemia koskaan tallenneta
-tai lähetetä. Katso [tietosuojakäytäntö](../../privacy/fi/).
+tai lähetetä. Katso [Tietosuojakäytäntö](../../privacy/fi/).
 
 ### Miten aloitan alusta?
 
-**Settings → Reset progress** ja sitten **Erase**. Kalasi ja ennätyksesi poistetaan;
-asetuksesi säilyvät.
+**Asetukset → Nollaa edistyminen** ja sitten **Poista**. Kalasi, ennätyksesi, pisteesi
+ja varusteesi poistetaan; asetuksesi säilyvät.
 
 ### Asensin sovelluksen uudelleen, ja kalani ovat poissa
 
-Edistyminen on tallennettu kelloon ilman tiliä tai iCloud-synkronointia, joten
-sovelluksen poistaminen poistaa sen. Laitteen varmuuskopio voi tuoda sen takaisin, kun
-palautat koko kellon.
+Edistyminen säilyy kellossa ilman tiliä tai iCloud-synkronointia, joten sovelluksen
+poistaminen poistaa sen. Laitteen varmuuskopio voi palauttaa sen, kun palautat koko
+kellon.
 
-## Virheet ja toiveet
+## Virheet ja ominaisuustoiveet
 
 Lähetä sähköpostia osoitteeseen **ivnsjdev@gmail.com**. Hyödyllisimpiä ovat
-virheilmoitukset, joissa on edellä kohdassa [Yhteystiedot](#contact) luetellut tiedot.
+virheilmoitukset, joissa on yllä kohdassa [Yhteystiedot](#contact) luetellut tiedot.
 
 ## Käyttöehdot
 
-WristFishing lisensoidaan sopimuksen
-[Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
-mukaisesti. App Store -ostoon sovelletaan lisäksi ehtoja
-[Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
+WristFishing on lisensoitu [Apple Standard End User License
+Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+-sopimuksen mukaisesti. App Store -ostoa koskevat lisäksi [Apple Media Services Terms
+and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Tietosuojakäytäntö
 
